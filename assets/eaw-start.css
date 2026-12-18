@@ -1,0 +1,41 @@
+/* Europe at War - launch buttons for the two game pages only. */
+.eaw-start .game-intro{padding-top:23px}
+.eaw-start .game-page-heading{display:flex;align-items:center;justify-content:start;gap:22px;padding:24px 0 28px}
+.eaw-start .game-page-heading img{width:98px;height:98px;border-radius:22%;box-shadow:0 0 0 1px #ffffff25}
+.eaw-start .game-page-heading h1{font-size:clamp(38px,5vw,64px);line-height:1.04;margin:0;letter-spacing:-.02em}
+.eaw-start .game-subtitle{font:400 16px/1.35 var(--body);color:#c2c7c2;margin-top:8px}
+.eaw-start .quick-play{gap:12px;margin-bottom:28px}
+.eaw-start .quick-play-link{display:flex;align-items:center;justify-content:center;flex-direction:row;padding:18px 14px;gap:15px;border-radius:14px;min-height:84px;text-align:left}
+.eaw-start .quick-play-link:focus-visible{outline:3px solid white;outline-offset:4px}
+.eaw-start .quick-play-link svg{width:32px;height:32px;flex:none}
+.eaw-start .quick-play-link strong,.eaw-start .quick-play-note{display:block;line-height:1.18}
+.eaw-start .quick-play-link strong{font:700 clamp(19px,2.3vw,27px)/1.18 var(--body);letter-spacing:-.025em}
+.eaw-start .quick-play-note{color:inherit;font-size:14px;margin-top:4px}
+.eaw-start .eaw-android strong{color:#111312}
+.eaw-start .eaw-browser{background:#202623;border-color:#53605a}
+.eaw-start .eaw-browser>*{color:var(--fg)}
+.eaw-start .eaw-browser:hover{background:#2d3630}
+.eaw-start .eaw-browser .quick-play-note{color:#d1dad4}
+.eaw-start .quick-play-link:active{filter:brightness(.92)}
+@media(max-width:760px){
+ .eaw-start .game-intro{padding-top:0}
+ .eaw-start .back-link{display:none}
+ .eaw-start .game-page-heading{gap:13px;padding-block:19px}
+ .eaw-start .game-page-heading img{width:clamp(55px,16vw,76px);height:auto}
+ .eaw-start .game-page-heading h1{font-size:clamp(25px,7.1vw,42px)}
+ .eaw-start .game-subtitle{font-size:clamp(12px,3.4vw,15px);margin-top:5px}
+ .eaw-start .quick-play{gap:9px;margin-bottom:20px}
+ .eaw-start .quick-play-link{min-height:72px;padding:12px 9px;gap:11px;border-radius:12px}
+ .eaw-start .quick-play-link strong{font-size:clamp(17px,5.35vw,22px)}
+ .eaw-start .quick-play-link svg{width:26px;height:26px}
+ .eaw-start .quick-play-note{font-size:13px;margin-top:3px}
+ .eaw-start .eaw-browser{min-height:62px;padding-block:9px}
+ .eaw-start .eaw-browser strong{font-size:clamp(16px,4.8vw,20px)}
+ .eaw-start .eaw-browser svg{width:23px;height:23px}
+ .eaw-start .game-hero-image{border-radius:12px;overflow:hidden}
+}
+@media(max-height:620px) and (max-width:760px){
+ .eaw-header .header-inner{height:54px}
+ .eaw-start .game-page-heading{padding-block:11px}
+ .eaw-start .quick-play-link{min-height:58px;padding-block:8px}
+}
