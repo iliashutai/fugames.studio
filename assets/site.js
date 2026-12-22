@@ -26,8 +26,20 @@ const countLabel = document.querySelector('#filter-count');
 const russianPage = document.documentElement?.lang === 'ru';
 const russianPlural = russianPage ? new Intl.PluralRules('ru') : null;
 document.querySelectorAll('[data-language-link]').forEach(link => link.addEventListener('click', () => {
+  link.search = window.location.search;
   link.hash = window.location.hash;
 }));
+const languageMenu = document.querySelector('[data-language-menu]');
+if (languageMenu) {
+  document.addEventListener('click', event => {
+    if (!languageMenu.contains(event.target)) languageMenu.open = false;
+  });
+  languageMenu.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !languageMenu.open) return;
+    languageMenu.open = false;
+    languageMenu.querySelector('summary').focus();
+  });
+}
 filterButtons.forEach(button => button.addEventListener('click', () => {
   const selected = button.dataset.filter;
   filterButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
@@ -37,7 +49,7 @@ filterButtons.forEach(button => button.addEventListener('click', () => {
     card.hidden = !visible;
     if (visible) count++;
   });
-  if (countLabel) countLabel.textContent = russianPage
+  if (countLabel) countLabel.textContent = countLabel.dataset.count ? countLabel.dataset.count.replace('{n}', count) : russianPage
     ? `${count} ${{one:'игра',few:'игры',many:'игр',other:'игры'}[russianPlural.select(count)]} в коллекции`
     : `${count} ${count === 1 ? 'game' : 'games'} to explore`;
 }));

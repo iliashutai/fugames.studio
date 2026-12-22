@@ -1,4 +1,4 @@
-/* Europe at War - the two game pages only. Which buttons to show is decided in eaw-start.js. */
+/* Europe at War - the game pages only. Which buttons to show is decided in eaw-start.js. */
 .eaw-start .game-intro{padding-top:23px}
 .eaw-start .back-link{margin-bottom:20px}
 .eaw-hero{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(350px,1fr);grid-template-areas:"video head" "video launch" "info info";grid-template-rows:auto 1fr auto;column-gap:36px;padding-bottom:20px}
@@ -8,7 +8,7 @@
 .eaw-start .game-subtitle{font:400 15px/1.35 var(--body);color:#c2c7c2;margin-top:6px}
 
 .eaw-start .quick-play{grid-area:launch;grid-template-columns:1fr;gap:12px;margin:0;align-content:start}
-.eaw-start .quick-play-link{display:flex;align-items:center;justify-content:start;flex-direction:row;padding:14px 22px;gap:16px;border-radius:14px;min-height:82px;text-align:left}
+.eaw-start .quick-play-link{display:flex;align-items:center;justify-content:start;flex-direction:row;padding:14px 22px;gap:16px;border-radius:14px;min-height:82px;text-align:start}
 .eaw-start .quick-play-link:focus-visible{outline:3px solid white;outline-offset:4px}
 .eaw-start .quick-play-link svg{width:32px;height:32px;flex:none}
 .eaw-start .quick-play-link strong,.eaw-start .quick-play-note{display:block;line-height:1.18}
@@ -20,11 +20,11 @@
 .eaw-pc .eaw-start .eaw-android,html:not(.eaw-pc):not(.eaw-ios) .eaw-start .eaw-browser{background:#202623;border-color:#53605a}
 .eaw-pc .eaw-start .eaw-android:hover,html:not(.eaw-pc):not(.eaw-ios) .eaw-start .eaw-browser:hover{background:#2d3630}
 .eaw-pc .eaw-start .eaw-android *,html:not(.eaw-pc):not(.eaw-ios) .eaw-start .eaw-browser *{color:var(--fg)}
-/* Кому что не показываем. Без скриптов: русская страница - Яндекс Игры, английская - Playhop. */
+/* Кому что не показываем. Без скриптов: русская страница - Яндекс Игры, остальные - Playhop. */
 .eaw-ios .eaw-start .eaw-android,.eaw-ios .eaw-only-android,
 .eaw-rb .eaw-start .eaw-playhop,.eaw-world .eaw-start .eaw-yandex,.eaw-rb .eaw-only-world,
 html[lang=ru]:not(.eaw-rb):not(.eaw-world) .eaw-start .eaw-playhop,
-html[lang=en]:not(.eaw-rb):not(.eaw-world) .eaw-start .eaw-yandex{display:none}
+html:not([lang=ru]):not(.eaw-rb):not(.eaw-world) .eaw-start .eaw-yandex{display:none}
 
 .eaw-qr{display:none}
 .eaw-pc .eaw-qr{display:flex;align-items:center;gap:18px;margin-top:6px}
