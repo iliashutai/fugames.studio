@@ -1,0 +1,118 @@
+site.title: Confidentialité du site
+site.desc: Comment le site du studio FuGames gère la confidentialité et les liens vers les plateformes de jeu externes.
+site.back: Retour à FuGames
+site.01: Informations sur le site
+site.02: Confidentialité du site
+site.03: Cette page concerne le site du studio FuGames. Chaque jeu et les plateformes qui l’hébergent ont leurs propres informations de confidentialité.
+site.04: Navigation sur ce site
+site.05: Ce site est un site d’information. Son propre code n’ajoute ni publicité, ni formulaires de contact, ni comptes utilisateur, ni vidéos tierces intégrées. Les polices et les images des jeux sont fournies avec le site.
+site.06: Statistiques facultatives du site
+site.07: Avec votre autorisation, Google Analytics 4 mesure les pages vues, le défilement et les clics sur les liens vers d’autres sites. Google reçoit les URL des pages et les URL de provenance, des informations sur le navigateur et l’appareil, des identifiants de cookies et des informations techniques sur le réseau afin de produire des rapports. Nous utilisons ces rapports pour comprendre l’intérêt porté à nos jeux et améliorer ce site. La personnalisation des publicités et Google Signals sont désactivés dans la balise du site.
+site.08: Votre choix et les cookies
+site.09: Google Analytics n’est chargé qu’après votre autorisation. Si vous refusez, les statistiques facultatives restent désactivées. Nous enregistrons votre choix dans le stockage local de cet appareil pendant 180 jours. Si vous autorisez les statistiques, Google utilise des cookies statistiques, configurés pour expirer après 180 jours et renouvelés lors des visites. Vous pouvez modifier votre choix avec « Choix des statistiques » en bas de page. Le retrait de votre consentement supprime les cookies statistiques de ce site et met fin à toute collecte ultérieure ; il n’efface pas les données déjà reçues par Google.
+site.10: Hébergement
+site.11: L’hébergeur peut traiter des informations techniques sur les requêtes, comme les adresses IP et les journaux du serveur, afin de fournir le site et de le sécuriser.
+site.12: Plateformes externes
+site.13: Les liens vers les boutiques de jeux, les plateformes de jeux par navigateur, les réseaux sociaux et le portfolio du développeur vous mènent vers d’autres sites. Leurs propres règles s’appliquent lorsque vous les consultez ou que vous jouez à un jeu.
+site.14: Contact
+site.15: Si vous nous écrivez par e-mail, les informations que vous envoyez servent à traiter votre demande. Pour toute question sur la confidentialité du site, contactez {mail}.
+site.16: [[Comment Google utilise les informations provenant des sites qui utilisent ses services]]
+site.17: Dernière mise à jour : 21 octobre 2026.
+priv.title: Europe at War - Politique de confidentialité
+priv.desc: Quelles données Europe at War utilise, pourquoi, et comment les contrôler ou les supprimer : connexion à Google Play Jeux, sauvegardes, achats, publicités et statistiques.
+priv.back: Retour à Europe at War
+priv.01: Politique de confidentialité
+priv.02: Cette politique explique quelles données Europe at War (Европа в огне) utilise, pourquoi, et comment vous pouvez les contrôler. Le jeu est créé par FuGames, un studio indépendant d’Ilia Shutai à Subotica, en Serbie. Questions : {mail}.
+priv.03: En bref
+priv.04: La connexion à Google Play Jeux est facultative pour jouer et requise pour les commandes Robokassa. Lors de la connexion, nous recevons votre identifiant de joueur, votre nom et votre image. Votre adresse e-mail et vos contacts restent privés.
+priv.05: Votre sauvegarde se trouve sur votre appareil et, si vous vous connectez, dans votre propre compte Google Play Jeux.
+priv.06: Notre serveur ne conserve que ce qui est nécessaire pour les achats, les récompenses et le classement.
+priv.07: Les publicités proviennent d’Unity Ads et de Google AdMob ; en Europe, le jeu vous demande d’abord votre consentement.
+priv.08: Nous ne vendons pas de données. Nous supprimons les données de votre compte de jeu dans les 30 jours suivant votre demande. Les documents relatifs aux paiements ont des durées de conservation distinctes.
+priv.09: Ce que couvre cette politique
+priv.10: Cette politique couvre l’application Android Europe at War publiée sur Google Play (com.heartsofworld.europeatwar). Les versions pour navigateur sont hébergées par des plateformes de jeux. Sur celles-ci, votre compte, vos paiements et les sauvegardes dans le cloud de la plateforme sont gérés par la plateforme selon sa propre politique de confidentialité, et la présente politique couvre ce que fait le jeu lui-même.
+priv.11: Connexion avec Google Play Jeux
+priv.12: Vous pouvez jouer sans vous connecter. Pour passer une commande via Robokassa, connectez-vous à Google Play Jeux. Lorsque vous vous connectez, Google Play Jeux transmet au jeu votre identifiant de joueur Play Jeux, votre nom affiché et votre image de profil. Nous les utilisons pour reconnaître votre compte de jeu, restaurer vos achats et votre progression, et afficher votre nom et votre image dans le classement du jeu.
+priv.13: Pour confirmer qu’une connexion est authentique, l’application reçoit de Google Play Jeux un code d’autorisation à usage unique, et notre serveur l’envoie à Google pour vérifier votre identifiant de joueur. Lors de la connexion, le jeu ne demande ni votre adresse e-mail, ni vos contacts, ni vos fichiers Google Drive, ni aucune autre donnée de votre compte Google, et les données de connexion Google ne sont pas utilisées pour la publicité.
+priv.14: Sauvegardes
+priv.15: Votre campagne est enregistrée sur votre appareil. Si vous êtes connecté, une copie de votre sauvegarde est aussi stockée dans les parties enregistrées de Google Play Jeux, dans votre compte Google, afin que vous puissiez continuer sur un autre appareil. Vous pouvez la supprimer dans les paramètres de Google Play Jeux.
+priv.16: Notre serveur de jeu
+priv.17: Notre serveur de jeu fonctionne sur Google Firebase (Cloud Functions et Cloud Firestore). Il stocke, en les associant à votre identifiant de joueur Play Jeux, vos achats et déblocages permanents, votre solde de monnaie du jeu, votre progression dans le passe de combat et les quêtes, les récompenses pour les publicités regardées et votre entrée dans le classement (nom affiché, lien vers l’image de profil et score). Nous utilisons ces données pour vous livrer ce que vous avez acheté ou gagné, le conserver après une réinstallation du jeu et empêcher les récompenses en double et la fraude.
+priv.18: Achats
+priv.19: Lorsque vous payez via Google Play, le jeu reçoit un jeton d’achat et les détails de la commande pour vérifier le paiement et livrer votre achat.
+priv.20: Pour une nouvelle commande Robokassa sur Android, le jeu vérifie que vous êtes connecté à Google Play Jeux et que Google Play a confirmé la Russie comme pays de votre compte. Le jeu utilise votre pays Google Play pour déterminer le moyen de paiement à proposer.
+priv.21: Le serveur de jeu sur Google Firebase associe votre commande à votre identifiant de joueur Google Play Jeux. Le vendeur utilise le numéro et la date de la commande, l’article, le montant et les informations sur le paiement, la livraison et le remboursement pour livrer ou restaurer votre achat, traiter un remboursement ou régler un litige. Si vous contactez le support, le vendeur reçoit également votre adresse e-mail et votre message.
+priv.22: Vous saisissez vos données de paiement sur la page de paiement Robokassa ou dans votre application bancaire. Le jeu ne reçoit ni le numéro de votre carte, ni sa date d’expiration, ni son code de sécurité. Le formulaire de paiement peut demander une adresse e-mail pour votre reçu. Robokassa et le service « Mon impôt » (Мой налог) traitent les informations du reçu pour l’établir et vous l’envoyer.
+priv.23: [[Conditions d’achat via Robokassa (en russe)]].
+priv.24: Publicité
+priv.25: Le jeu affiche des publicités, y compris des publicités facultatives avec récompense, via Unity Ads et Google AdMob. Ces services peuvent utiliser l’identifiant publicitaire de votre appareil, l’adresse IP, des informations sur l’appareil et l’application et les interactions avec les publicités pour afficher, limiter et mesurer les publicités et pour prévenir la fraude. Dans l’EEE, au Royaume-Uni et en Suisse, les publicités ne sont personnalisées qu’avec votre consentement : le jeu vous le demande dans une fenêtre séparée, et vous pouvez modifier votre réponse dans les paramètres du jeu. Ailleurs, les publicités peuvent être personnalisées lorsque la loi le permet. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire, ou désactiver les publicités personnalisées, dans les paramètres Android. L’icône de confidentialité sur une publicité Unity ouvre les choix de confidentialité propres à Unity.
+priv.26: Statistiques et notifications
+priv.27: Nous utilisons Google Analytics for Firebase pour comprendre comment le jeu est joué, par exemple à travers les événements de jeu, la durée des sessions, le modèle de l’appareil, la version d’Android et de l’application et le pays approximatif. Firebase Cloud Messaging envoie les notifications du jeu. Vous pouvez désactiver les notifications dans les paramètres Android.
+priv.28: Dans les versions pour navigateur, le jeu peut envoyer des événements de jeu, comme le début et la fin d’une partie, les leçons terminées et les visites de la boutique, au compteur statistique de la plateforme. Il n’y ajoute ni votre nom, ni votre identifiant de joueur, ni votre sauvegarde.
+priv.29: Ce que nous ne collectons pas
+priv.30: Le jeu ne collecte ni la position précise, ni les contacts, ni les photos, ni les fichiers, ni les données du microphone ou de l’appareil photo. Nous ne vendons pas de données personnelles.
+priv.31: Pourquoi nous avons le droit d’utiliser des données
+priv.32: Lorsque la loi exige une base juridique, par exemple dans l’UE, au Royaume-Uni et en Serbie : nous utilisons les données du compte de jeu, des sauvegardes et des achats pour fournir le jeu que vous avez demandé ; les statistiques, la prévention de la fraude et le maintien de la stabilité du jeu constituent nos intérêts légitimes ; les publicités personnalisées dans l’EEE, au Royaume-Uni et en Suisse reposent sur votre consentement, que vous pouvez retirer à tout moment.
+priv.33: Où les données sont stockées et comment elles sont protégées
+priv.34: Les données de notre serveur sont stockées dans les centres de données Google Cloud (Firebase). Google peut les traiter dans d’autres pays, y compris aux États-Unis, selon ses conditions de traitement des données. L’application ne communique avec Google et avec notre serveur que par des connexions chiffrées, les achats et les récompenses sont vérifiés sur le serveur avant que quoi que ce soit ne soit accordé, et seul le développeur a accès aux données du serveur.
+priv.35: Enfants
+priv.36: Le jeu ne s’adresse pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment leurs données personnelles. Si vous pensez qu’un enfant nous a transmis des données personnelles, contactez-nous et nous les supprimerons.
+priv.37: Conservation et suppression de vos données
+priv.38: Nous conservons les données du compte de jeu tant que vous jouez et pendant une durée raisonnable ensuite, afin que les achats puissent être restaurés. Pour faire supprimer vos données, écrivez à {mail} avec pour objet « Europe at War - data deletion request » et indiquez votre nom affiché dans Play Jeux. Nous les supprimons dans un délai de 30 jours. Cela efface les achats et la progression stockés sur notre serveur. La désinstallation du jeu met fin à toute collecte de données par l’application.
+priv.39: Le vendeur peut conserver les documents relatifs aux commandes Robokassa après que vous avez supprimé votre compte de jeu. Le vendeur conserve ces documents aussi longtemps que nécessaire pour livrer ou restaurer les achats, traiter les remboursements et protéger les droits des deux parties, ainsi que pendant les éventuelles durées de conservation obligatoires. Pour demander l’accès, la rectification ou la suppression, écrivez à {mail}.
+priv.40: Vos droits
+priv.41: Vous pouvez nous demander une copie de vos données, nous demander de les rectifier, de les supprimer ou de cesser de les utiliser, et vous pouvez retirer à tout moment votre consentement aux publicités personnalisées. Écrivez à {mail} ; nous répondons dans un délai de 30 jours. Vous pouvez aussi adresser une réclamation à votre autorité de protection des données ; en Serbie, il s’agit du Commissaire à l’information d’importance publique et à la protection des données personnelles.
+priv.42: Services que nous utilisons
+priv.43: Ces services traitent les données selon leurs propres règles :
+priv.44: [[Règles de confidentialité de Google]]
+priv.45: [[Services de jeux Google Play]]
+priv.46: [[Google AdMob et sites partenaires]]
+priv.47: [[Politique de confidentialité d’Unity Ads pour les joueurs]]
+priv.48: [[Confidentialité et sécurité dans Firebase]]
+priv.49: [[Robokassa]]
+priv.50: Modifications de cette politique
+priv.51: Nous mettons à jour cette page lorsque la manière dont le jeu traite les données change. La date ci-dessous indique la version actuelle.
+priv.52: Date d’entrée en vigueur : 17 décembre 2026.
+terms.title: Europe at War - Conditions d’utilisation
+terms.desc: Les règles pour jouer à Europe at War : comptes, achats et monnaie du jeu, publicités, jeu loyal et responsabilité.
+terms.back: Retour à Europe at War
+terms.01: Conditions d’utilisation
+terms.02: Ces conditions s’appliquent lorsque vous jouez à Europe at War (Европа в огне), un jeu de FuGames, un studio indépendant d’Ilia Shutai à Subotica, en Serbie. En installant le jeu ou en y jouant, vous les acceptez. Questions : {mail}.
+terms.03: En bref
+terms.04: Le jeu est gratuit ; certains suppléments peuvent être achetés.
+terms.05: Les déblocages permanents que vous achetez restent sur votre compte et ne sont pas un abonnement.
+terms.06: La monnaie du jeu n’a aucune valeur en argent réel et ne peut être ni convertie en argent ni transférée.
+terms.07: Jouez loyalement : pas de triche, pas de piratage, pas d’exploitation de bugs pour obtenir des récompenses.
+terms.08: C’est un jeu de stratégie sur une période 1936-1945 alternative, pas un manuel d’histoire ni de la propagande.
+terms.09: Le jeu et votre licence
+terms.10: Nous vous accordons une licence personnelle, non exclusive et non transférable pour installer le jeu et y jouer à des fins non commerciales. Le jeu, son code, ses graphismes, sa musique et ses textes appartiennent à FuGames ou à ses concédants de licence. Vous êtes libre de réaliser des vidéos et des streams de vos parties et de les monétiser ; merci de mentionner le nom du jeu.
+terms.11: Comptes
+terms.12: Vous pouvez jouer sans compte. Si vous vous connectez avec Google Play Jeux ou avec le compte d’une plateforme de jeux par navigateur, votre progression et vos achats sont associés à ce compte. Conservez-en l’accès : les achats ne peuvent être restaurés que sur le compte avec lequel ils ont été effectués.
+terms.13: Achats
+terms.14: Les déblocages permanents, par exemple des pays supplémentaires, sont des achats uniques, pas des abonnements, et restent disponibles sur votre compte. Les articles consommables et la monnaie du jeu sont épuisés une fois dépensés. Les passes de saison donnent des récompenses pour la saison à laquelle ils appartiennent.
+terms.15: Si Google Play ou la plateforme sur laquelle vous jouez traite votre achat, les conditions de sa boutique s’appliquent. Pour un remboursement, contactez cette boutique.
+terms.16: Sur Android, le jeu peut proposer le paiement via Robokassa. Pour passer une nouvelle commande, connectez-vous au profil Google Play Jeux que vous souhaitez utiliser. Google Play doit confirmer la Russie comme pays de votre compte.
+terms.17: Vérifiez l’article et le montant en roubles russes sur la page de paiement Robokassa. Il s’agit d’un paiement unique, sans abonnement ni renouvellement automatique. En payant la facture, vous acceptez l’offre du vendeur. Une fois que le serveur de jeu a vérifié la confirmation de paiement de Robokassa, vous recevez votre achat sur le profil que vous avez utilisé pour passer la commande.
+terms.18: Si vous avez été débité mais que l’achat est absent, ne payez pas une nouvelle fois. Vérifiez votre profil et votre connexion Internet, puis utilisez l’option de restauration des achats par facture dans les paramètres du jeu. Si cela ne suffit pas ou si vous souhaitez un remboursement, écrivez au vendeur à {mail}. Indiquez le numéro, la date et le montant de la facture Robokassa si vous les avez. N’envoyez pas de données de carte, de mots de passe ni de codes bancaires.
+terms.19: Pour ces commandes, l’offre du vendeur prévaut sur les conditions générales du jeu en matière de paiement, de livraison et de remboursement. Consultez les [[conditions d’achat via Robokassa (en russe)]].
+terms.20: Les droits que vous accorde la législation sur la protection des consommateurs de votre pays ne sont pas affectés.
+terms.21: Monnaie et objets du jeu
+terms.22: La monnaie et les objets du jeu n’ont aucune valeur monétaire en dehors du jeu. Ils ne peuvent être ni échangés contre de l’argent réel, ni vendus, ni transférés à d’autres joueurs. À mesure que le jeu évolue, nous pouvons rééquilibrer les prix et les récompenses, mais nous ne retirons pas les déblocages permanents que vous avez achetés.
+terms.23: Publicité
+terms.24: Le jeu affiche des publicités, y compris des publicités facultatives avec récompense, qui donnent des récompenses dans le jeu. Une récompense est accordée une fois que la publicité est terminée et confirmée par notre serveur.
+terms.25: Jeu loyal
+terms.26: N’utilisez pas de logiciels de triche, de fichiers de jeu modifiés, de bots ni d’outils qui changent le fonctionnement du jeu, n’exploitez pas de bugs pour obtenir de la monnaie, des objets ou des récompenses, et n’attaquez ni nos serveurs ni les comptes d’autres joueurs. Si vous trouvez un bug, merci de nous le signaler. Nous pouvons annuler les récompenses obtenues de cette manière et, en cas d’abus graves ou répétés, limiter des fonctions en ligne comme la restauration des achats et le classement pour le compte concerné.
+terms.27: Contenu historique
+terms.28: Europe at War est un jeu de stratégie qui se déroule dans une période 1936-1945 alternative. Les pays, drapeaux, dirigeants et événements apparaissent pour les besoins du jeu et du contexte historique. Leur présence ne signifie l’approbation d’aucune idéologie, d’aucun régime ni d’aucun crime. Les pays du jeu sont joués par une IA, et leurs répliques et leurs décisions relèvent de la fiction.
+terms.29: Mises à jour et disponibilité
+terms.30: Le jeu est régulièrement mis à jour. Nous pouvons modifier l’équilibrage et modifier, ajouter ou supprimer des fonctions et du contenu. Si nous cessons un jour de proposer le jeu, nous l’annoncerons à l’avance dans le jeu et sur ce site.
+terms.31: Responsabilité
+terms.32: Le jeu est fourni en l’état. Nous travaillons à sa stabilité, mais nous ne pouvons pas garantir qu’il soit toujours disponible ou exempt d’erreurs. Dans la mesure où la loi le permet, FuGames n’est pas responsable des pertes indirectes ni de la perte de progression causée par des circonstances indépendantes de notre volonté. Rien dans ces conditions ne limite les droits que vous accorde la législation sur la protection des consommateurs de votre pays.
+terms.33: Droit applicable
+terms.34: Ces conditions sont régies par le droit de la République de Serbie. Cela ne vous prive pas des règles impératives de protection des consommateurs du pays où vous vivez.
+terms.35: Confidentialité
+terms.36: La manière dont le jeu traite les données est décrite dans la [[politique de confidentialité]].
+terms.37: Contact et modifications
+terms.38: Écrivez à {mail}. Nous pouvons mettre à jour ces conditions lorsque le jeu change ; la date ci-dessous indique la version actuelle.
+terms.39: Date d’entrée en vigueur : 17 décembre 2026.
+note: Cette page est une traduction. [[Lire l’original en anglais]].

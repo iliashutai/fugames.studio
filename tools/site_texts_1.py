@@ -31,14 +31,14 @@ g7: Kugel-Shooter · Arcade
 g8: Kugel-Shooter · Casual
 g9: Visual Novel · Krimi und Romantik
 d1: Übernehmen Sie 1936 das Kommando über eine Nation. Bauen Sie Ihre Wirtschaft auf, verhandeln Sie und planen Sie den nächsten Zug in einer rundenbasierten Strategie zum Zweiten Weltkrieg.
-d2: Halten Sie Ihre Stellung gegen anrückende Wellen. Verbessern Sie die Verteidigung, setzen Sie Fähigkeiten im richtigen Moment ein und bauen Sie zwischen den Kämpfen dauerhaften Fortschritt auf.
+d2: Halten Sie Ihre Stellung gegen anrückende Wellen. Verbessern Sie die Verteidigung, setzen Sie Fähigkeiten im richtigen Moment ein und werden Sie von Kampf zu Kampf stärker.
 d3: Fahren Sie Ihren Panzer auf ein 2D-Schlachtfeld, auf dem Stellung, Panzerung und Steuerung zählen. Wanne und Turm bewegen Sie unabhängig voneinander.
 d4: Bauen Sie eine Basis, stellen Sie Verteidiger auf und halten Sie Zombiewellen zurück. Verbessern Sie Türme und Mauern, damit Ihre Überlebenden durchhalten.
 d5: Finden Sie passende Paare und bauen Sie Ihren eigenen Hof auf. Halten Sie Tiere, verpacken Sie Waren und machen Sie aus kleinen Belohnungen ein großes Gut.
 d6: Decken Sie Karten auf, finden Sie Paare und verdienen Sie Münzen in einem mittelalterlichen Memory. Spielen Sie Level für Level und bauen Sie nebenbei Ihre Burg.
 d7: Zielen Sie und brechen Sie durch Reihen von Himbeeren. Entdecken Sie Power-ups, jagen Sie den nächsten Rekord und bringen Sie zwischendurch Ihren Hof in Schwung.
 d8: Ein buntes Arcade-Spiel für die kurze Pause. Wählen Sie den Winkel, schießen Sie los und sehen Sie, wie weit Sie kommen.
-d9: Folgen Sie der Ermittlerin Felicia in ein Rätsel in West-Alben. Knüpfen Sie Beziehungen, treffen Sie Entscheidungen und formen Sie eine verzweigte Geschichte über Geheimnisse und Liebe.
+d9: Folgen Sie der Ermittlerin Felicia in ein Rätsel in West-Alben. Knüpfen Sie Beziehungen und formen Sie mit Ihren Entscheidungen eine Geschichte über Geheimnisse und Liebe.
 open: Zum Spiel
 indie: Unabhängiges Spielestudio
 mdesc: Entdecken Sie Europe at War und die Spiele von FuGames: Strategie, Arcade, Rätsel und Geschichten. Unabhängige Spiele von Ilia Shutai aus Subotica, Serbien.

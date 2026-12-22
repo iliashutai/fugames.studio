@@ -1,0 +1,118 @@
+site.title: Datenschutz der Website
+site.desc: Wie die Website des Studios FuGames mit Datenschutz und Links zu externen Spieleplattformen umgeht.
+site.back: Zurück zu FuGames
+site.01: Informationen zur Website
+site.02: Datenschutz der Website
+site.03: Diese Seite betrifft die Website des Studios FuGames. Für die einzelnen Spiele und die Plattformen, auf denen sie gehostet werden, gibt es eigene Datenschutzinformationen.
+site.04: Besuch dieser Website
+site.05: Dies ist eine Informationswebsite. Ihr eigener Code fügt weder Werbung noch Kontaktformulare, Benutzerkonten oder eingebettete Videos von Drittanbietern hinzu. Schriften und Spielbilder werden zusammen mit der Website ausgeliefert.
+site.06: Optionale Website-Analyse
+site.07: Mit Ihrer Erlaubnis misst Google Analytics 4 Seitenaufrufe, das Scrollen und Klicks auf Links zu anderen Websites. Google erhält Seiten- und Referrer-URLs, Browser- und Geräteinformationen, Cookie-Kennungen und technische Netzwerkinformationen, um Berichte zu erstellen. Wir nutzen diese Berichte, um das Interesse an unseren Spielen zu verstehen und diese Website zu verbessern. Personalisierte Werbung und Google Signals sind im Tag der Website deaktiviert.
+site.08: Ihre Auswahl und Cookies
+site.09: Google Analytics wird erst geladen, nachdem Sie es erlaubt haben. Wenn Sie ablehnen, bleibt die optionale Analyse aus. Wir speichern Ihre Auswahl 180 Tage lang im lokalen Speicher auf diesem Gerät. Wenn Sie die Analyse erlauben, verwendet Google Analyse-Cookies, die so eingestellt sind, dass sie nach 180 Tagen ablaufen und bei Besuchen erneuert werden. Sie können Ihre Auswahl über „Analyse-Einstellungen“ in der Fußzeile ändern. Wenn Sie Ihre Einwilligung widerrufen, werden die Analyse-Cookies dieser Website entfernt und die weitere Erfassung beendet; Daten, die Google bereits erhalten hat, werden dadurch nicht gelöscht.
+site.10: Hosting
+site.11: Der Hosting-Anbieter kann technische Informationen zu Anfragen, etwa IP-Adressen und Serverprotokolle, verarbeiten, um die Website bereitzustellen und zu schützen.
+site.12: Externe Plattformen
+site.13: Links zu Spiele-Stores, Browserspiel-Plattformen, sozialen Netzwerken und dem Portfolio des Entwicklers führen Sie zu anderen Websites. Wenn Sie diese besuchen oder ein Spiel spielen, gelten deren eigene Richtlinien.
+site.14: Kontakt
+site.15: Wenn Sie uns eine E-Mail schreiben, werden die von Ihnen gesendeten Informationen zur Bearbeitung Ihrer Anfrage verwendet. Bei Fragen zum Datenschutz der Website wenden Sie sich an {mail}.
+site.16: [[Wie Google Informationen von Websites verwendet, die seine Dienste nutzen]]
+site.17: Zuletzt aktualisiert: 21. Oktober 2026.
+priv.title: Europe at War - Datenschutzerklärung
+priv.desc: Welche Daten Europe at War verwendet, warum und wie Sie sie kontrollieren oder löschen können: Anmeldung mit Google Play Spiele, Spielstände, Käufe, Werbung und Analyse.
+priv.back: Zurück zu Europe at War
+priv.01: Datenschutzerklärung
+priv.02: Diese Datenschutzerklärung erläutert, welche Daten Europe at War (Европа в огне) verwendet, warum und wie Sie sie kontrollieren können. Das Spiel wird von FuGames entwickelt, einem unabhängigen Studio von Ilia Shutai in Subotica, Serbien. Fragen: {mail}.
+priv.03: Kurz gefasst
+priv.04: Die Anmeldung mit Google Play Spiele ist zum Spielen optional und für Bestellungen über Robokassa erforderlich. Bei der Anmeldung erhalten wir Ihre Spieler-ID, Ihren Namen und Ihr Bild. Ihre E-Mail-Adresse und Ihre Kontakte bleiben privat.
+priv.05: Ihr Spielstand liegt auf Ihrem Gerät und, wenn Sie sich anmelden, in Ihrem eigenen Konto bei Google Play Spiele.
+priv.06: Unser Server speichert nur, was für Käufe, Belohnungen und die Bestenliste nötig ist.
+priv.07: Die Werbung kommt von Unity Ads und Google AdMob; in Europa fragt das Spiel Sie zuerst nach Ihrer Einwilligung.
+priv.08: Wir verkaufen keine Daten. Die Daten Ihres Spielkontos löschen wir innerhalb von 30 Tagen nach Ihrer Anfrage. Für Zahlungsunterlagen gelten gesonderte Aufbewahrungsfristen.
+priv.09: Wofür diese Datenschutzerklärung gilt
+priv.10: Diese Datenschutzerklärung gilt für die bei Google Play veröffentlichte Android-App Europe at War (com.heartsofworld.europeatwar). Browserversionen werden von Spieleplattformen gehostet. Dort werden Ihr Konto, Ihre Zahlungen und die Cloud-Spielstände der Plattform von der Plattform nach deren eigener Datenschutzerklärung verarbeitet, und die vorliegende Datenschutzerklärung gilt für das, was das Spiel selbst tut.
+priv.11: Anmeldung mit Google Play Spiele
+priv.12: Sie können spielen, ohne sich anzumelden. Um eine Bestellung über Robokassa aufzugeben, melden Sie sich bei Google Play Spiele an. Wenn Sie sich anmelden, übermittelt Google Play Spiele dem Spiel Ihre Spieler-ID bei Play Spiele, Ihren Anzeigenamen und Ihr Profilbild. Wir verwenden diese Angaben, um Ihr Spielkonto zu erkennen, Ihre Käufe und Ihren Fortschritt wiederherzustellen und Ihren Namen und Ihr Bild in der Bestenliste des Spiels anzuzeigen.
+priv.13: Um zu bestätigen, dass eine Anmeldung echt ist, erhält die App von Google Play Spiele einen einmaligen Autorisierungscode, und unser Server sendet ihn an Google, um Ihre Spieler-ID zu überprüfen. Bei der Anmeldung fragt das Spiel nicht nach Ihrer E-Mail-Adresse, Ihren Kontakten, Ihren Dateien in Google Drive oder anderen Daten Ihres Google-Kontos, und die Daten der Google-Anmeldung werden nicht für Werbung verwendet.
+priv.14: Spielstände
+priv.15: Ihre Kampagne wird auf Ihrem Gerät gespeichert. Wenn Sie angemeldet sind, wird eine Kopie Ihres Spielstands außerdem in den gespeicherten Spielen von Google Play Spiele in Ihrem Google-Konto abgelegt, damit Sie auf einem anderen Gerät weiterspielen können. Sie können sie in den Einstellungen von Google Play Spiele löschen.
+priv.16: Unser Spielserver
+priv.17: Unser Spielserver läuft auf Google Firebase (Cloud Functions und Cloud Firestore). Verknüpft mit Ihrer Spieler-ID bei Play Spiele speichert er Ihre Käufe und dauerhaften Freischaltungen, Ihr Guthaben an Spielwährung, Ihren Fortschritt bei Battle Pass und Aufgaben, Belohnungen für angesehene Werbung und Ihren Eintrag in der Bestenliste (Anzeigename, Link zum Profilbild und Punktzahl). Wir verwenden diese Daten, um Ihnen zu liefern, was Sie gekauft oder verdient haben, es nach einer Neuinstallation des Spiels zu erhalten und doppelte Belohnungen sowie Betrug zu verhindern.
+priv.18: Käufe
+priv.19: Wenn Sie über Google Play bezahlen, erhält das Spiel ein Kauf-Token und Bestelldaten, um die Zahlung zu überprüfen und Ihren Kauf zu liefern.
+priv.20: Bei einer neuen Bestellung über Robokassa auf Android prüft das Spiel, ob Sie bei Google Play Spiele angemeldet sind und ob Google Play Russland als Land Ihres Kontos bestätigt hat. Anhand Ihres Landes bei Google Play bestimmt das Spiel, welche Zahlungsmethode angeboten wird.
+priv.21: Der Spielserver auf Google Firebase verknüpft Ihre Bestellung mit Ihrer Spieler-ID bei Google Play Spiele. Der Verkäufer verwendet Bestellnummer und Bestelldatum, Artikel, Betrag sowie Angaben zu Zahlung, Lieferung und Erstattung, um Ihren Kauf zu liefern oder wiederherzustellen, eine Erstattung zu bearbeiten oder einen Streitfall zu klären. Wenn Sie sich an den Support wenden, erhält der Verkäufer außerdem Ihre E-Mail-Adresse und Ihre Nachricht.
+priv.22: Ihre Zahlungsdaten geben Sie auf der Zahlungsseite von Robokassa oder in Ihrer Banking-App ein. Das Spiel erhält weder Ihre Kartennummer noch das Ablaufdatum oder den Sicherheitscode. Das Zahlungsformular kann nach einer E-Mail-Adresse für Ihren Beleg fragen. Robokassa und der Dienst „Meine Steuer“ (Мой налог) verarbeiten Belegdaten, um Ihren Beleg auszustellen und zu versenden.
+priv.23: [[Kaufbedingungen für Robokassa (auf Russisch)]].
+priv.24: Werbung
+priv.25: Das Spiel zeigt über Unity Ads und Google AdMob Werbung, darunter optionale Werbung mit Belohnung. Diese Dienste können die Werbe-ID Ihres Geräts, die IP-Adresse, Geräte- und App-Informationen sowie Interaktionen mit Werbung verwenden, um Werbung anzuzeigen, zu begrenzen und zu messen und um Betrug zu verhindern. Im EWR, im Vereinigten Königreich und in der Schweiz wird Werbung nur mit Ihrer Einwilligung personalisiert: Das Spiel fragt in einem separaten Fenster danach, und Sie können Ihre Antwort in den Spieleinstellungen ändern. Anderswo kann Werbung personalisiert werden, soweit das Gesetz es erlaubt. In den Android-Einstellungen können Sie Ihre Werbe-ID zurücksetzen oder löschen oder personalisierte Werbung ausschalten. Das Datenschutzsymbol auf einer Unity-Werbung öffnet die eigenen Datenschutzoptionen von Unity.
+priv.26: Analyse und Benachrichtigungen
+priv.27: Wir verwenden Google Analytics for Firebase, um zu verstehen, wie das Spiel gespielt wird, zum Beispiel anhand von Spielereignissen, Sitzungsdauer, Gerätemodell, Android- und App-Version und ungefährem Land. Firebase Cloud Messaging stellt die Benachrichtigungen des Spiels zu. Sie können Benachrichtigungen in den Android-Einstellungen ausschalten.
+priv.28: In den Browserversionen kann das Spiel Spielereignisse, etwa Beginn und Ende einer Partie, abgeschlossene Lektionen und Besuche im Shop, an den Analysezähler der Plattform senden. Ihren Namen, Ihre Spieler-ID oder Ihren Spielstand fügt es ihnen nicht hinzu.
+priv.29: Was wir nicht erfassen
+priv.30: Das Spiel erfasst weder den genauen Standort noch Kontakte, Fotos, Dateien oder Mikrofon- oder Kameradaten. Wir verkaufen keine personenbezogenen Daten.
+priv.31: Warum wir Daten verwenden dürfen
+priv.32: Soweit das Gesetz eine Rechtsgrundlage verlangt, zum Beispiel in der EU, im Vereinigten Königreich und in Serbien: Daten zu Spielkonto, Spielständen und Käufen verwenden wir, um das von Ihnen gewünschte Spiel bereitzustellen; Analyse, Betrugsprävention und ein stabiler Betrieb des Spiels sind unsere berechtigten Interessen; personalisierte Werbung im EWR, im Vereinigten Königreich und in der Schweiz beruht auf Ihrer Einwilligung, die Sie jederzeit widerrufen können.
+priv.33: Wo Daten gespeichert und wie sie geschützt werden
+priv.34: Die Daten auf unserem Server werden in Rechenzentren von Google Cloud (Firebase) gespeichert. Google kann sie gemäß seinen Datenverarbeitungsbedingungen in anderen Ländern verarbeiten, auch in den Vereinigten Staaten. Die App kommuniziert mit Google und mit unserem Server nur über verschlüsselte Verbindungen, Käufe und Belohnungen werden auf dem Server geprüft, bevor etwas gewährt wird, und nur der Entwickler hat Zugriff auf die Serverdaten.
+priv.35: Kinder
+priv.36: Das Spiel richtet sich nicht an Kinder unter 13 Jahren, und wir erfassen nicht wissentlich ihre personenbezogenen Daten. Wenn Sie glauben, dass ein Kind uns personenbezogene Daten übermittelt hat, kontaktieren Sie uns, und wir löschen sie.
+priv.37: Aufbewahrung und Löschung Ihrer Daten
+priv.38: Wir bewahren die Daten Ihres Spielkontos auf, solange Sie spielen, und für eine angemessene Zeit danach, damit Käufe wiederhergestellt werden können. Um Ihre Daten löschen zu lassen, schreiben Sie eine E-Mail an {mail} mit dem Betreff „Europe at War - data deletion request“ und geben Sie Ihren Anzeigenamen bei Play Spiele an. Wir löschen die Daten innerhalb von 30 Tagen. Damit werden die auf unserem Server gespeicherten Käufe und Fortschritte entfernt. Wenn Sie das Spiel deinstallieren, endet jede Datenerfassung durch die App.
+priv.39: Der Verkäufer kann Unterlagen zu Robokassa-Bestellungen aufbewahren, nachdem Sie Ihr Spielkonto gelöscht haben. Der Verkäufer bewahrt diese Unterlagen so lange auf, wie es nötig ist, um Käufe zu liefern oder wiederherzustellen, Erstattungen zu bearbeiten und die Rechte beider Parteien zu schützen, sowie für die Dauer etwaiger zwingender Aufbewahrungsfristen. Um Auskunft, Berichtigung oder Löschung zu verlangen, schreiben Sie an {mail}.
+priv.40: Ihre Rechte
+priv.41: Sie können von uns verlangen, dass wir Ihnen eine Kopie Ihrer Daten geben, sie berichtigen oder löschen oder sie nicht mehr verwenden, und Sie können Ihre Einwilligung in personalisierte Werbung jederzeit widerrufen. Schreiben Sie an {mail}; wir antworten innerhalb von 30 Tagen. Sie können sich auch bei Ihrer Datenschutzbehörde beschweren; in Serbien ist das der Beauftragte für Informationen von öffentlicher Bedeutung und den Schutz personenbezogener Daten.
+priv.42: Dienste, die wir nutzen
+priv.43: Diese Dienste verarbeiten Daten nach ihren eigenen Richtlinien:
+priv.44: [[Datenschutzerklärung von Google]]
+priv.45: [[Google Play-Spieldienste]]
+priv.46: [[Google AdMob und Partnerwebsites]]
+priv.47: [[Datenschutzerklärung von Unity Ads für Spieler]]
+priv.48: [[Datenschutz und Sicherheit bei Firebase]]
+priv.49: [[Robokassa]]
+priv.50: Änderungen dieser Datenschutzerklärung
+priv.51: Wir aktualisieren diese Seite, wenn sich der Umgang des Spiels mit Daten ändert. Das Datum unten zeigt die aktuelle Fassung.
+priv.52: Gültig ab: 17. Dezember 2026.
+terms.title: Europe at War - Nutzungsbedingungen
+terms.desc: Die Regeln für das Spielen von Europe at War: Konten, Käufe und Spielwährung, Werbung, faires Spiel und Haftung.
+terms.back: Zurück zu Europe at War
+terms.01: Nutzungsbedingungen
+terms.02: Diese Bedingungen gelten, wenn Sie Europe at War (Европа в огне) spielen, ein Spiel von FuGames, einem unabhängigen Studio von Ilia Shutai in Subotica, Serbien. Indem Sie das Spiel installieren oder spielen, stimmen Sie ihnen zu. Fragen: {mail}.
+terms.03: Kurz gefasst
+terms.04: Das Spiel kann kostenlos gespielt werden; einige Extras sind käuflich.
+terms.05: Dauerhafte Freischaltungen, die Sie kaufen, bleiben in Ihrem Konto und sind kein Abonnement.
+terms.06: Die Spielwährung hat keinen Echtgeldwert und kann weder ausgezahlt noch übertragen werden.
+terms.07: Spielen Sie fair: keine Cheats, keine Hacks und kein Ausnutzen von Fehlern für Belohnungen.
+terms.08: Es ist ein Strategiespiel über einen alternativen Verlauf der Jahre 1936-1945, kein Geschichtslehrbuch und keine Propaganda.
+terms.09: Das Spiel und Ihre Lizenz
+terms.10: Wir gewähren Ihnen eine persönliche, nicht ausschließliche, nicht übertragbare Lizenz, das Spiel zu nicht kommerziellen Zwecken zu installieren und zu spielen. Das Spiel, sein Code, seine Grafik, seine Musik und seine Texte gehören FuGames oder dessen Lizenzgebern. Sie dürfen gern Videos und Streams von Ihren Partien erstellen und damit Geld verdienen; bitte nennen Sie dabei den Namen des Spiels.
+terms.11: Konten
+terms.12: Sie können ohne Konto spielen. Wenn Sie sich mit Google Play Spiele oder mit dem Konto einer Browserplattform anmelden, werden Ihr Fortschritt und Ihre Käufe mit diesem Konto verknüpft. Behalten Sie den Zugang dazu: Käufe können nur in dem Konto wiederhergestellt werden, mit dem sie getätigt wurden.
+terms.13: Käufe
+terms.14: Dauerhafte Freischaltungen, zum Beispiel zusätzliche Länder, sind einmalige Käufe, keine Abonnements, und bleiben in Ihrem Konto verfügbar. Verbrauchsartikel und Spielwährung sind aufgebraucht, wenn sie ausgegeben werden. Saisonpässe geben Belohnungen für die Saison, zu der sie gehören.
+terms.15: Wenn Google Play oder die Plattform, auf der Sie spielen, Ihren Kauf abwickelt, gelten die Bedingungen des jeweiligen Stores. Für eine Erstattung wenden Sie sich an diesen Store.
+terms.16: Auf Android kann das Spiel die Zahlung über Robokassa anbieten. Um eine neue Bestellung aufzugeben, melden Sie sich mit dem Profil von Google Play Spiele an, das Sie verwenden möchten. Google Play muss Russland als Land Ihres Kontos bestätigen.
+terms.17: Prüfen Sie auf der Zahlungsseite von Robokassa den Artikel und den Betrag in russischen Rubel. Dies ist eine einmalige Zahlung ohne Abonnement und ohne automatische Verlängerung. Mit der Bezahlung der Rechnung nehmen Sie das Angebot des Verkäufers an. Sobald der Spielserver die Zahlungsbestätigung von Robokassa überprüft hat, erhalten Sie Ihren Kauf in dem Profil, mit dem Sie die Bestellung aufgegeben haben.
+terms.18: Wenn Ihnen Geld abgebucht wurde, der Kauf aber fehlt, bezahlen Sie nicht noch einmal. Prüfen Sie Ihr Profil und Ihre Internetverbindung und nutzen Sie dann in den Spieleinstellungen die Option, Käufe anhand der Rechnung wiederherzustellen. Wenn das nicht hilft oder Sie eine Erstattung möchten, schreiben Sie dem Verkäufer eine E-Mail an {mail}. Geben Sie, falls vorhanden, Nummer, Datum und Betrag der Robokassa-Rechnung an. Senden Sie keine Kartendaten, Passwörter oder Bankcodes.
+terms.19: Für diese Bestellungen hat das Angebot des Verkäufers bei Zahlung, Lieferung und Erstattung Vorrang vor den allgemeinen Bedingungen des Spiels. Siehe die [[Kaufbedingungen für Robokassa (auf Russisch)]].
+terms.20: Ihre Rechte nach dem Verbraucherschutzrecht Ihres Landes bleiben unberührt.
+terms.21: Spielwährung und Gegenstände
+terms.22: Spielwährung und Gegenstände im Spiel haben außerhalb des Spiels keinen Geldwert. Sie können nicht gegen echtes Geld eingetauscht, verkauft oder an andere Spieler übertragen werden. Im Zuge der Weiterentwicklung des Spiels können wir Preise und Belohnungen neu ausbalancieren, aber dauerhafte Freischaltungen, die Sie gekauft haben, nehmen wir Ihnen nicht weg.
+terms.23: Werbung
+terms.24: Das Spiel zeigt Werbung, darunter optionale Werbung mit Belohnung, für die Sie Belohnungen im Spiel erhalten. Eine Belohnung wird gewährt, nachdem die Werbung abgeschlossen und von unserem Server bestätigt wurde.
+terms.25: Faires Spiel
+terms.26: Verwenden Sie keine Cheats, veränderten Spieldateien, Bots oder Werkzeuge, die die Funktionsweise des Spiels verändern, nutzen Sie keine Fehler aus, um an Währung, Gegenstände oder Belohnungen zu kommen, und greifen Sie weder unsere Server noch die Konten anderer Spieler an. Wenn Sie einen Fehler finden, teilen Sie ihn uns bitte mit. Wir können auf diese Weise erlangte Belohnungen streichen und bei schwerem oder wiederholtem Missbrauch Online-Funktionen wie das Wiederherstellen von Käufen und die Bestenliste für das betroffene Konto einschränken.
+terms.27: Historische Inhalte
+terms.28: Europe at War ist ein Strategiespiel, das in einem alternativen Verlauf der Jahre 1936-1945 spielt. Länder, Flaggen, Staatsführer und Ereignisse kommen wegen des Spielgeschehens und des historischen Zusammenhangs vor. Ihr Vorkommen bedeutet keine Billigung irgendeiner Ideologie, irgendeines Regimes oder irgendeines Verbrechens. Die Länder im Spiel werden von einer KI gespielt, und ihre Äußerungen und Entscheidungen sind Fiktion.
+terms.29: Aktualisierungen und Verfügbarkeit
+terms.30: Das Spiel wird regelmäßig aktualisiert. Wir können Funktionen, Balance und Inhalte ändern, hinzufügen oder entfernen. Sollten wir das Spiel jemals nicht mehr anbieten, kündigen wir das im Voraus im Spiel und auf dieser Website an.
+terms.31: Haftung
+terms.32: Das Spiel wird so bereitgestellt, wie es ist. Wir arbeiten daran, es stabil zu halten, können aber nicht garantieren, dass es immer verfügbar oder fehlerfrei ist. Soweit das Gesetz es erlaubt, haftet FuGames nicht für indirekte Schäden oder für verlorenen Fortschritt, der durch Umstände außerhalb unserer Kontrolle verursacht wurde. Nichts in diesen Bedingungen schränkt die Rechte ein, die Sie nach dem Verbraucherschutzrecht Ihres Landes haben.
+terms.33: Anwendbares Recht
+terms.34: Diese Bedingungen unterliegen dem Recht der Republik Serbien. Die zwingenden Verbraucherschutzvorschriften des Landes, in dem Sie leben, werden Ihnen dadurch nicht entzogen.
+terms.35: Datenschutz
+terms.36: Wie das Spiel mit Daten umgeht, ist in der [[Datenschutzerklärung]] beschrieben.
+terms.37: Kontakt und Änderungen
+terms.38: Schreiben Sie an {mail}. Wir können diese Bedingungen aktualisieren, wenn sich das Spiel ändert; das Datum unten zeigt die aktuelle Fassung.
+terms.39: Gültig ab: 17. Dezember 2026.
+note: Diese Seite ist eine Übersetzung. [[Das Original auf Englisch lesen]].

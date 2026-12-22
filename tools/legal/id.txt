@@ -1,0 +1,118 @@
+site.title: Privasi situs
+site.desc: Cara situs web studio FuGames menangani privasi dan tautan ke platform game eksternal.
+site.back: Kembali ke FuGames
+site.01: Informasi situs web
+site.02: Privasi situs
+site.03: Halaman ini membahas situs web studio FuGames. Setiap game dan platform yang menghostingnya memiliki informasi privasi tersendiri.
+site.04: Menjelajahi situs web ini
+site.05: Ini adalah situs web informasi. Kode situs ini sendiri tidak menambahkan iklan, formulir kontak, akun pengguna, atau video pihak ketiga yang disematkan. Font dan gambar game disajikan bersama situs web ini.
+site.06: Statistik situs web opsional
+site.07: Dengan izin Anda, Google Analytics 4 mengukur tampilan halaman, pengguliran, dan klik pada tautan ke situs web lain. Google menerima URL halaman dan URL perujuk, informasi browser dan perangkat, pengenal cookie, serta informasi teknis jaringan untuk membuat laporan. Kami menggunakan laporan ini untuk memahami minat terhadap game kami dan memperbaiki situs web ini. Personalisasi iklan dan Google Signals dinonaktifkan di tag situs web.
+site.08: Pilihan Anda dan cookie
+site.09: Google Analytics hanya dimuat setelah Anda mengizinkannya. Jika Anda menolak, statistik opsional tetap mati. Kami menyimpan pilihan Anda di penyimpanan lokal pada perangkat ini selama 180 hari. Jika Anda mengizinkan statistik, Google menggunakan cookie statistik, yang diatur agar kedaluwarsa setelah 180 hari dan diperbarui saat ada kunjungan. Anda dapat mengubah pilihan melalui “Pilihan statistik” di bagian bawah halaman. Menarik persetujuan akan menghapus cookie statistik situs web ini dan menghentikan pengumpulan selanjutnya; tindakan ini tidak menghapus data yang sudah diterima Google.
+site.10: Hosting
+site.11: Penyedia hosting dapat memproses informasi teknis permintaan, seperti alamat IP dan log server, untuk menyajikan dan mengamankan situs web.
+site.12: Platform eksternal
+site.13: Tautan ke toko game, platform game browser, jejaring sosial, dan portofolio pengembang membawa Anda ke situs web lain. Kebijakan mereka sendiri berlaku saat Anda mengunjunginya atau memainkan game.
+site.14: Kontak
+site.15: Jika Anda mengirim email kepada kami, informasi yang Anda kirim digunakan untuk menangani permintaan Anda. Untuk pertanyaan tentang privasi situs web, hubungi {mail}.
+site.16: [[Cara Google menggunakan informasi dari situs yang menggunakan layanannya]]
+site.17: Terakhir diperbarui: 21 Oktober 2026.
+priv.title: Europe at War - Kebijakan privasi
+priv.desc: Data apa yang digunakan Europe at War, alasannya, dan cara mengontrol atau menghapusnya: login Google Play Game, game tersimpan, pembelian, iklan, dan statistik.
+priv.back: Kembali ke Europe at War
+priv.01: Kebijakan privasi
+priv.02: Kebijakan ini menjelaskan data apa yang digunakan Europe at War (Европа в огне), alasannya, dan cara Anda dapat mengontrolnya. Game ini dibuat oleh FuGames, studio independen milik Ilia Shutai di Subotica, Serbia. Pertanyaan: {mail}.
+priv.03: Ringkasnya
+priv.04: Login ke Google Play Game bersifat opsional untuk bermain dan wajib untuk pesanan melalui Robokassa. Saat login, kami menerima ID pemain, nama, dan gambar Anda. Email dan kontak Anda tetap privat.
+priv.05: Data simpanan game Anda berada di perangkat Anda dan, jika Anda login, di akun Google Play Game Anda sendiri.
+priv.06: Server kami hanya menyimpan yang diperlukan untuk pembelian, hadiah, dan papan peringkat.
+priv.07: Iklan berasal dari Unity Ads dan Google AdMob; di Eropa, game meminta persetujuan Anda terlebih dahulu.
+priv.08: Kami tidak menjual data. Kami menghapus data akun game Anda dalam waktu 30 hari sejak permintaan Anda. Catatan pembayaran memiliki jangka waktu penyimpanan tersendiri.
+priv.09: Cakupan kebijakan ini
+priv.10: Kebijakan ini mencakup aplikasi Android Europe at War yang diterbitkan di Google Play (com.heartsofworld.europeatwar). Versi browser dihosting oleh platform game. Di sana, akun, pembayaran, dan simpanan cloud platform Anda ditangani oleh platform tersebut berdasarkan kebijakan privasinya sendiri, dan kebijakan ini mencakup apa yang dilakukan oleh game itu sendiri.
+priv.11: Login dengan Google Play Game
+priv.12: Anda dapat bermain tanpa login. Untuk membuat pesanan melalui Robokassa, login ke Google Play Game. Saat Anda login, Google Play Game memberikan ID pemain Play Game, nama tampilan, dan gambar profil Anda kepada game. Kami menggunakannya untuk mengenali akun game Anda, memulihkan pembelian dan kemajuan Anda, serta menampilkan nama dan gambar Anda di papan peringkat dalam game.
+priv.13: Untuk memastikan keaslian login, aplikasi menerima kode otorisasi sekali pakai dari Google Play Game, dan server kami mengirimkannya ke Google untuk memverifikasi ID pemain Anda. Saat login, game tidak meminta alamat email, kontak, file Google Drive, atau data akun Google lainnya, dan data login Google tidak digunakan untuk iklan.
+priv.14: Game tersimpan
+priv.15: Kampanye Anda disimpan di perangkat Anda. Jika Anda login, salinan simpanan Anda juga disimpan di Game Tersimpan Google Play Game dalam akun Google Anda, sehingga Anda dapat melanjutkan di perangkat lain. Anda dapat menghapusnya di pengaturan Google Play Game Anda.
+priv.16: Server game kami
+priv.17: Server game kami berjalan di Google Firebase (Cloud Functions dan Cloud Firestore). Server ini menyimpan data yang ditautkan ke ID pemain Play Game Anda: pembelian dan konten yang dibuka secara permanen, saldo mata uang dalam game, kemajuan Battle Pass dan misi, hadiah untuk iklan yang ditonton, serta entri papan peringkat Anda (nama tampilan, tautan gambar profil, dan skor). Kami menggunakannya untuk memberikan apa yang Anda beli atau peroleh, mempertahankannya setelah Anda menginstal ulang game, serta mencegah hadiah ganda dan penipuan.
+priv.18: Pembelian
+priv.19: Saat Anda membayar melalui Google Play, game menerima token pembelian dan detail pesanan untuk memverifikasi pembayaran dan memberikan pembelian Anda.
+priv.20: Untuk pesanan Robokassa baru di Android, game memeriksa bahwa Anda sudah login ke Google Play Game dan bahwa Google Play telah mengonfirmasi Rusia sebagai negara akun Anda. Game menggunakan negara Google Play Anda untuk menentukan metode pembayaran mana yang ditawarkan.
+priv.21: Server game di Google Firebase menautkan pesanan Anda ke ID pemain Google Play Game Anda. Penjual menggunakan nomor dan tanggal pesanan, item, nominal, serta detail pembayaran, pengiriman, dan pengembalian dana untuk memberikan atau memulihkan pembelian Anda, memproses pengembalian dana, atau menyelesaikan sengketa. Jika Anda menghubungi dukungan, penjual juga menerima alamat email dan pesan Anda.
+priv.22: Anda memasukkan detail pembayaran di halaman pembayaran Robokassa atau di aplikasi perbankan Anda. Game tidak menerima nomor kartu, tanggal kedaluwarsa, atau kode keamanan Anda. Formulir pembayaran dapat meminta alamat email untuk tanda terima Anda. Robokassa dan layanan Pajak Saya (Мой налог) memproses informasi tanda terima untuk menerbitkan dan mengirimkan tanda terima Anda.
+priv.23: [[Ketentuan pembelian Robokassa (dalam bahasa Rusia)]].
+priv.24: Iklan
+priv.25: Game menampilkan iklan, termasuk iklan berhadiah opsional, melalui Unity Ads dan Google AdMob. Layanan ini dapat menggunakan ID iklan perangkat Anda, alamat IP, informasi perangkat dan aplikasi, serta interaksi dengan iklan untuk menampilkan, membatasi, dan mengukur iklan serta untuk mencegah penipuan. Di Wilayah Ekonomi Eropa (EEA), Inggris Raya, dan Swiss, iklan dipersonalisasi hanya dengan persetujuan Anda: game memintanya di jendela terpisah, dan Anda dapat mengubah jawaban Anda di pengaturan game. Di tempat lain, iklan dapat dipersonalisasi jika hukum mengizinkannya. Anda dapat mereset atau menghapus ID iklan Anda atau menonaktifkan iklan yang dipersonalisasi di pengaturan Android Anda. Ikon privasi pada iklan Unity membuka pilihan privasi milik Unity sendiri.
+priv.26: Statistik dan notifikasi
+priv.27: Kami menggunakan Google Analytics for Firebase untuk memahami bagaimana game dimainkan, misalnya peristiwa dalam game, durasi sesi, model perangkat, versi Android dan aplikasi, serta perkiraan negara. Firebase Cloud Messaging mengirimkan notifikasi game. Anda dapat menonaktifkan notifikasi di pengaturan Android Anda.
+priv.28: Di versi browser, game dapat mengirim peristiwa permainan, seperti awal dan akhir permainan, pelajaran yang diselesaikan, dan kunjungan ke toko, ke penghitung statistik milik platform. Game tidak menambahkan nama, ID pemain, atau game tersimpan Anda ke dalamnya.
+priv.29: Yang tidak kami kumpulkan
+priv.30: Game tidak mengumpulkan lokasi akurat, kontak, foto, file, atau data mikrofon maupun kamera. Kami tidak menjual data pribadi.
+priv.31: Mengapa kami boleh menggunakan data
+priv.32: Apabila undang-undang mensyaratkan dasar hukum, misalnya di Uni Eropa, Inggris Raya, dan Serbia: kami menggunakan data akun game, simpanan, dan pembelian untuk menyediakan game yang Anda minta; statistik, pencegahan penipuan, dan menjaga kestabilan game adalah kepentingan sah kami; iklan yang dipersonalisasi di EEA, Inggris Raya, dan Swiss bergantung pada persetujuan Anda, yang dapat Anda tarik kapan saja.
+priv.33: Tempat data disimpan dan cara data dilindungi
+priv.34: Data di server kami disimpan di pusat data Google Cloud (Firebase). Google dapat memprosesnya di negara lain, termasuk Amerika Serikat, berdasarkan persyaratan pemrosesan datanya. Aplikasi berkomunikasi dengan Google dan server kami hanya melalui koneksi terenkripsi, pembelian dan hadiah diperiksa di server sebelum apa pun diberikan, dan hanya pengembang yang memiliki akses ke data server.
+priv.35: Anak-anak
+priv.36: Game ini tidak ditujukan untuk anak-anak di bawah 13 tahun, dan kami tidak dengan sengaja mengumpulkan data pribadi mereka. Jika Anda yakin seorang anak telah memberikan data pribadi kepada kami, hubungi kami dan kami akan menghapusnya.
+priv.37: Penyimpanan dan penghapusan data Anda
+priv.38: Kami menyimpan data akun game selama Anda bermain dan selama waktu yang wajar setelahnya, agar pembelian dapat dipulihkan. Untuk menghapus data Anda, kirim email ke {mail} dengan subjek “Europe at War - data deletion request” dan sertakan nama tampilan Play Game Anda. Kami menghapusnya dalam waktu 30 hari. Ini menghapus pembelian dan kemajuan yang disimpan di server kami. Mencopot pemasangan game menghentikan semua pengumpulan data oleh aplikasi.
+priv.39: Penjual dapat menyimpan catatan pesanan Robokassa setelah Anda menghapus akun game Anda. Penjual menyimpan catatan ini selama diperlukan untuk memberikan atau memulihkan pembelian, memproses pengembalian dana, dan melindungi hak kedua belah pihak, serta selama jangka waktu penyimpanan wajib yang berlaku. Untuk meminta akses, koreksi, atau penghapusan, kirim email ke {mail}.
+priv.40: Hak Anda
+priv.41: Anda dapat meminta salinan data Anda kepada kami, meminta kami mengoreksi atau menghapusnya, atau meminta kami berhenti menggunakannya, dan Anda dapat menarik persetujuan untuk iklan yang dipersonalisasi kapan saja. Tulis ke {mail}; kami menjawab dalam waktu 30 hari. Anda juga dapat mengajukan keluhan kepada otoritas perlindungan data Anda; di Serbia, otoritas tersebut adalah Komisioner Informasi Kepentingan Publik dan Perlindungan Data Pribadi.
+priv.42: Layanan yang kami gunakan
+priv.43: Layanan berikut memproses data berdasarkan kebijakannya sendiri:
+priv.44: [[Kebijakan Privasi Google]]
+priv.45: [[Layanan Google Play Game]]
+priv.46: [[Google AdMob dan situs partner]]
+priv.47: [[Kebijakan privasi Unity Ads untuk pemain]]
+priv.48: [[Privasi dan keamanan Firebase]]
+priv.49: [[Robokassa]]
+priv.50: Perubahan pada kebijakan ini
+priv.51: Kami memperbarui halaman ini ketika cara game menangani data berubah. Tanggal di bawah menunjukkan versi saat ini.
+priv.52: Berlaku sejak: 17 Desember 2026.
+terms.title: Europe at War - Ketentuan penggunaan
+terms.desc: Aturan bermain Europe at War: akun, pembelian dan mata uang dalam game, iklan, permainan jujur, dan tanggung jawab.
+terms.back: Kembali ke Europe at War
+terms.01: Ketentuan penggunaan
+terms.02: Ketentuan ini berlaku saat Anda memainkan Europe at War (Европа в огне), game dari FuGames, studio independen milik Ilia Shutai di Subotica, Serbia. Dengan menginstal atau memainkan game ini, Anda menyetujuinya. Pertanyaan: {mail}.
+terms.03: Ringkasnya
+terms.04: Game ini gratis dimainkan; beberapa konten tambahan dapat dibeli.
+terms.05: Konten yang Anda beli dan buka secara permanen tetap ada di akun Anda dan bukan langganan.
+terms.06: Mata uang dalam game tidak memiliki nilai uang nyata dan tidak dapat diuangkan atau ditransfer.
+terms.07: Bermainlah dengan jujur: tanpa cheat, hack, atau penyalahgunaan bug untuk mendapatkan hadiah.
+terms.08: Ini adalah game strategi tentang versi alternatif tahun 1936-1945, bukan buku pelajaran sejarah dan bukan propaganda.
+terms.09: Game dan lisensi Anda
+terms.10: Kami memberi Anda lisensi pribadi, noneksklusif, dan tidak dapat dialihkan untuk menginstal dan memainkan game ini untuk tujuan nonkomersial. Game ini beserta kode, karya seni, musik, dan teksnya adalah milik FuGames atau para pemberi lisensinya. Anda dipersilakan membuat video dan siaran langsung permainan Anda dan memonetisasinya; harap sebutkan nama game ini.
+terms.11: Akun
+terms.12: Anda dapat bermain tanpa akun. Jika Anda login dengan Google Play Game atau dengan akun platform browser, kemajuan dan pembelian Anda ditautkan ke akun tersebut. Jaga akses Anda ke akun itu: pembelian hanya dapat dipulihkan ke akun tempat pembelian dilakukan.
+terms.13: Pembelian
+terms.14: Konten yang dibuka secara permanen, misalnya negara tambahan, adalah pembelian satu kali, bukan langganan, dan tetap tersedia di akun Anda. Item habis pakai dan mata uang dalam game akan habis ketika digunakan. Season pass memberikan hadiah untuk musim yang bersangkutan.
+terms.15: Jika Google Play atau platform tempat Anda bermain memproses pembelian Anda, ketentuan tokonya berlaku. Hubungi toko tersebut untuk pengembalian dana.
+terms.16: Di Android, game dapat menawarkan pembayaran melalui Robokassa. Untuk membuat pesanan baru, login ke profil Google Play Game yang ingin Anda gunakan. Google Play harus mengonfirmasi Rusia sebagai negara akun Anda.
+terms.17: Periksa item dan nominal dalam rubel Rusia di halaman pembayaran Robokassa. Ini adalah pembayaran satu kali tanpa langganan atau perpanjangan otomatis. Dengan membayar invoice, Anda menyetujui penawaran penjual. Setelah server game memverifikasi konfirmasi pembayaran dari Robokassa, Anda menerima pembelian Anda di profil yang Anda gunakan untuk membuat pesanan.
+terms.18: Jika dana Anda sudah terpotong tetapi pembelian tidak muncul, jangan membayar lagi. Periksa profil dan koneksi internet Anda, lalu gunakan opsi untuk memulihkan pembelian berdasarkan invoice di pengaturan game. Jika ini tidak membantu atau Anda menginginkan pengembalian dana, kirim email ke penjual di {mail}. Sertakan nomor, tanggal, dan nominal invoice Robokassa jika tersedia. Jangan mengirim detail kartu, kata sandi, atau kode bank.
+terms.19: Untuk pesanan ini, penawaran penjual lebih diutamakan daripada ketentuan umum game dalam hal pembayaran, pengiriman, dan pengembalian dana. Lihat [[ketentuan pembelian Robokassa (dalam bahasa Rusia)]].
+terms.20: Hak Anda berdasarkan hukum perlindungan konsumen di negara Anda tidak terpengaruh.
+terms.21: Mata uang dan item dalam game
+terms.22: Mata uang dan item dalam game tidak memiliki nilai uang di luar game. Keduanya tidak dapat ditukar dengan uang nyata, dijual, atau ditransfer ke pemain lain. Seiring perkembangan game, kami dapat menyeimbangkan ulang harga dan hadiah, tetapi kami tidak mengambil kembali konten yang Anda beli dan buka secara permanen.
+terms.23: Iklan
+terms.24: Game menampilkan iklan, termasuk iklan berhadiah opsional yang memberikan hadiah dalam game. Hadiah diberikan setelah iklan selesai dan dikonfirmasi oleh server kami.
+terms.25: Permainan jujur
+terms.26: Jangan menggunakan cheat, file game yang dimodifikasi, bot, atau alat yang mengubah cara kerja game, jangan menyalahgunakan bug untuk mendapatkan mata uang, item, atau hadiah, dan jangan menyerang server kami atau akun pemain lain. Jika Anda menemukan bug, harap beri tahu kami. Kami dapat membatalkan hadiah yang diperoleh dengan cara ini dan, untuk penyalahgunaan yang serius atau berulang, membatasi fitur online seperti pemulihan pembelian dan papan peringkat untuk akun yang terlibat.
+terms.27: Konten sejarah
+terms.28: Europe at War adalah game strategi yang berlatar versi alternatif tahun 1936-1945. Negara, bendera, pemimpin, dan peristiwa ditampilkan untuk keperluan permainan dan konteks sejarah. Kehadirannya tidak berarti persetujuan terhadap ideologi, rezim, atau kejahatan apa pun. Negara-negara dalam game dimainkan oleh AI, dan ucapan serta keputusannya adalah fiksi.
+terms.29: Pembaruan dan ketersediaan
+terms.30: Game ini diperbarui secara berkala. Kami dapat mengubah, menambah, atau menghapus fitur, keseimbangan, dan konten. Jika suatu saat kami berhenti menawarkan game ini, kami akan mengumumkannya terlebih dahulu di dalam game dan di situs web ini.
+terms.31: Tanggung jawab
+terms.32: Game ini disediakan sebagaimana adanya. Kami berupaya menjaganya tetap stabil, tetapi tidak dapat menjamin bahwa game selalu tersedia atau bebas dari kesalahan. Sejauh diizinkan oleh hukum, FuGames tidak bertanggung jawab atas kerugian tidak langsung atau atas hilangnya kemajuan yang disebabkan oleh keadaan di luar kendali kami. Tidak ada satu pun dalam ketentuan ini yang membatasi hak yang Anda miliki berdasarkan hukum perlindungan konsumen di negara Anda.
+terms.33: Hukum yang berlaku
+terms.34: Ketentuan ini diatur oleh hukum Republik Serbia. Hal ini tidak menghilangkan aturan wajib perlindungan konsumen di negara tempat Anda tinggal.
+terms.35: Privasi
+terms.36: Cara game menangani data dijelaskan dalam [[Kebijakan privasi]].
+terms.37: Kontak dan perubahan
+terms.38: Tulis ke {mail}. Kami dapat memperbarui ketentuan ini ketika game berubah; tanggal di bawah menunjukkan versi saat ini.
+terms.39: Berlaku sejak: 17 Desember 2026.
+note: Halaman ini adalah terjemahan. [[Baca versi asli dalam bahasa Inggris]].

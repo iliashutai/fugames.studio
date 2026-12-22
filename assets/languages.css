@@ -1,4 +1,4 @@
-/* Меню языков и правки шрифтов для 12 языков. Подключается на главной и на странице «Европы в огне». */
+/* Меню языков и правки шрифтов для 12 языков. Подключается на всех страницах, кроме условий покупок на русском. */
 .language-menu{position:relative}
 .language-menu summary{display:flex;align-items:center;gap:7px;min-height:40px;padding:0 11px;border:1px solid #46513f;background:#20271f;color:var(--fg);font-size:12px;font-weight:600;list-style:none;cursor:pointer}
 .language-menu summary::-webkit-details-marker{display:none}
@@ -20,6 +20,11 @@
 [data-script=latin] .hero h1{font-size:clamp(48px,5.9vw,92px)}
 [data-script=latin] .contact-section h2{font-size:clamp(48px,6vw,86px)}
 [data-script=latin] .section-heading h2{font-size:clamp(46px,4.9vw,64px)}
+[data-script=latin] :is(.legal-page,.not-found) :is(h1,h2){line-height:1.1}
+html[lang=ru] .legal-page h2{font-size:clamp(26px,8.6vw,34px)}
+[data-script=latin] .legal-page h2{font-size:clamp(25px,8vw,34px)}
+[data-script=latin] .legal-page h1{font-size:clamp(28px,8vw,66px)}
+[data-script=latin] .not-found h1{font-size:clamp(36px,10vw,88px)}
 [data-script] :is(h1,h2,h3){overflow-wrap:break-word}
 @media(max-width:760px){
  [data-script=latin] .hero h1{font-size:clamp(36px,12.5vw,88px)}
@@ -41,6 +46,11 @@ html:is([data-script=tall],[data-script=cjk]) .section-heading h2{font-size:clam
 html:is([data-script=tall],[data-script=cjk]) .studio-copy h2{font-size:clamp(32px,3.6vw,46px)}
 html:is([data-script=tall],[data-script=cjk]) .details-heading h2{font-size:clamp(30px,3.2vw,42px)}
 html:is([data-script=tall],[data-script=cjk]) .small-section-heading h2{font-size:clamp(28px,3vw,38px)}
+html:is([data-script=tall],[data-script=cjk]) .legal-page h1{font-size:clamp(28px,7vw,54px)}
+html:is([data-script=tall],[data-script=cjk]) .legal-page h2{font-size:26px}
+html:is([data-script=tall],[data-script=cjk]) .not-found h1{font-size:clamp(34px,8vw,68px)}
+[data-script=cjk] :is(.legal-page,.not-found) :is(h1,h2){line-height:1.25}
+[data-script=tall] :is(.legal-page,.not-found) :is(h1,h2){line-height:1.4}
 [data-script=cjk] :is(.hero,.contact-section,.section-heading,.studio-copy,.details-heading,.small-section-heading) :is(h1,h2){line-height:1.16}
 [data-script=tall] :is(.hero,.contact-section,.section-heading,.studio-copy,.details-heading,.small-section-heading) :is(h1,h2){line-height:1.36}
 @media(max-width:760px){
@@ -50,11 +60,15 @@ html:is([data-script=tall],[data-script=cjk]) .small-section-heading h2{font-siz
  html:is([data-script=tall],[data-script=cjk]) .studio-copy h2{font-size:clamp(28px,8.6vw,46px)}
 }
 /* Иероглифы, вязь и деванагари мельче 12 точек не прочитать. */
-html:is([data-script=tall],[data-script=cjk]) :is(.eyebrow,.hero-copy>.eyebrow,.label,.ticker .shell,.section-heading>p,.filters button,.filter-count,.card-meta,.card-platforms,.spotlight .feature-topline,.feature-caption>span,.feature-destination,.studio-coordinate,.studio-details strong,.contact-help,.footer-top p,.back-top,.footer-bottom,.hero-actions .text-link,.small-section-heading p,.platform-note,.feature-grid p){font-size:12px}
+html:is([data-script=tall],[data-script=cjk]) :is(.eyebrow,.hero-copy>.eyebrow,.label,.ticker .shell,.section-heading>p,.filters button,.filter-count,.card-meta,.card-platforms,.spotlight .feature-topline,.feature-caption>span,.feature-destination,.studio-coordinate,.studio-details strong,.contact-help,.footer-top p,.back-top,.footer-bottom,.hero-actions .text-link,.small-section-heading p,.platform-note,.feature-grid p,.play-options-label,.platform-list-label,.platform-list small,.legal-note,.legal-date){font-size:12px}
 html:is([data-script=tall],[data-script=cjk]) :is(.feature-grid p,.details-heading>p:last-child){font-size:14px}
 html:is([data-script=tall],[data-script=cjk]) .studio-coordinate{font-family:var(--body)}
 html[lang=ko] body{word-break:keep-all}
 html[lang=ja] :is(h1,h2,h3,p){word-break:auto-phrase}
+
+/* Пометка «это перевод» под политикой и условиями. */
+.legal-page .legal-note{margin-top:40px;font-size:12px;color:var(--muted)}
+.legal-page .legal-note+.legal-date{margin-top:6px}
 
 /* Арабский: страница справа налево, стрелки смотрят в другую сторону. */
 [dir=rtl] :is(.back-link,.button,.text-link,.header-contact,.platform-link,.card-platforms a,.contact-email,.social-links a) span[aria-hidden],
@@ -65,4 +79,14 @@ html[lang=ja] :is(h1,h2,h3,p){word-break:auto-phrase}
 [dir=rtl] :is(.hero-copy,.feature-topline) .status-mark{margin-left:0}
 [dir=rtl] .footer-bottom>span:first-child{direction:ltr;unicode-bidi:isolate}
 [dir=rtl] .analytics-settings{text-align:right}
-@media(max-width:760px){[dir=rtl] .footer-bottom a{margin-left:0;margin-right:auto}}
+[dir=rtl] .legal-links a span[aria-hidden]{display:inline-block;transform:scaleX(-1)}
+[dir=rtl] .platform-summary{text-align:left}
+[dir=rtl] .more-platforms summary>span{margin-left:0;margin-right:6px}
+[dir=rtl] .legal-page .legal-summary{border-left:1px solid var(--line);border-right:3px solid var(--accent)}
+[dir=rtl] .legal-summary li{padding-left:0;padding-right:22px}
+[dir=rtl] .legal-summary li::before{left:auto;right:0}
+@media(max-width:760px){
+ [dir=rtl] .footer-bottom a{margin-left:0;margin-right:auto}
+ [dir=rtl] .platform-summary{text-align:right}
+ [dir=rtl] .platform-summary .label{margin-right:0;margin-left:13px}
+}
