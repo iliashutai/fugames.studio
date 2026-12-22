@@ -1,38 +1,81 @@
-/* Europe at War - launch buttons for the two game pages only. */
+/* Europe at War - the two game pages only. Which buttons to show is decided in eaw-start.js. */
 .eaw-start .game-intro{padding-top:23px}
-.eaw-start .game-page-heading{display:flex;align-items:center;justify-content:start;gap:22px;padding:24px 0 28px}
-.eaw-start .game-page-heading img{width:98px;height:98px;border-radius:22%;box-shadow:0 0 0 1px #ffffff25}
-.eaw-start .game-page-heading h1{font-size:clamp(38px,5vw,64px);line-height:1.04;margin:0;letter-spacing:-.02em}
-.eaw-start .game-subtitle{font:400 16px/1.35 var(--body);color:#c2c7c2;margin-top:8px}
-.eaw-start .quick-play{gap:12px;margin-bottom:28px}
-.eaw-start .quick-play-link{display:flex;align-items:center;justify-content:center;flex-direction:row;padding:18px 14px;gap:15px;border-radius:14px;min-height:84px;text-align:left}
+.eaw-start .back-link{margin-bottom:20px}
+.eaw-hero{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(350px,1fr);grid-template-areas:"video head" "video launch" "info info";grid-template-rows:auto 1fr auto;column-gap:36px;padding-bottom:20px}
+.eaw-start .game-page-heading{grid-area:head;display:flex;align-items:center;justify-content:start;gap:18px;padding:0 0 22px}
+.eaw-start .game-page-heading img{width:82px;height:82px;border-radius:22%;box-shadow:0 0 0 1px #ffffff25}
+.eaw-start .game-page-heading h1{font-size:clamp(34px,3.5vw,50px);line-height:1.04;margin:0;letter-spacing:-.02em}
+.eaw-start .game-subtitle{font:400 15px/1.35 var(--body);color:#c2c7c2;margin-top:6px}
+
+.eaw-start .quick-play{grid-area:launch;grid-template-columns:1fr;gap:12px;margin:0;align-content:start}
+.eaw-start .quick-play-link{display:flex;align-items:center;justify-content:start;flex-direction:row;padding:14px 22px;gap:16px;border-radius:14px;min-height:82px;text-align:left}
 .eaw-start .quick-play-link:focus-visible{outline:3px solid white;outline-offset:4px}
 .eaw-start .quick-play-link svg{width:32px;height:32px;flex:none}
 .eaw-start .quick-play-link strong,.eaw-start .quick-play-note{display:block;line-height:1.18}
-.eaw-start .quick-play-link strong{font:700 clamp(19px,2.3vw,27px)/1.18 var(--body);letter-spacing:-.025em}
+.eaw-start .quick-play-link strong{font:700 clamp(19px,1.8vw,24px)/1.18 var(--body);letter-spacing:-.025em}
 .eaw-start .quick-play-note{color:inherit;font-size:14px;margin-top:4px}
-.eaw-start .eaw-android strong{color:#111312}
-.eaw-start .eaw-browser{background:#202623;border-color:#53605a}
-.eaw-start .eaw-browser>*{color:var(--fg)}
-.eaw-start .eaw-browser:hover{background:#2d3630}
-.eaw-start .eaw-browser .quick-play-note{color:#d1dad4}
 .eaw-start .quick-play-link:active{filter:brightness(.92)}
+/* Первая кнопка оранжевая, вторая тёмная: на Android первый Google Play, на остальных браузер. */
+.eaw-start .quick-play-link *{color:#111312}
+.eaw-pc .eaw-start .eaw-android,html:not(.eaw-pc):not(.eaw-ios) .eaw-start .eaw-browser{background:#202623;border-color:#53605a}
+.eaw-pc .eaw-start .eaw-android:hover,html:not(.eaw-pc):not(.eaw-ios) .eaw-start .eaw-browser:hover{background:#2d3630}
+.eaw-pc .eaw-start .eaw-android *,html:not(.eaw-pc):not(.eaw-ios) .eaw-start .eaw-browser *{color:var(--fg)}
+/* Кому что не показываем. Без скриптов: русская страница - Яндекс Игры, английская - Playhop. */
+.eaw-ios .eaw-start .eaw-android,.eaw-ios .eaw-only-android,
+.eaw-rb .eaw-start .eaw-playhop,.eaw-world .eaw-start .eaw-yandex,.eaw-rb .eaw-only-world,
+html[lang=ru]:not(.eaw-rb):not(.eaw-world) .eaw-start .eaw-playhop,
+html[lang=en]:not(.eaw-rb):not(.eaw-world) .eaw-start .eaw-yandex{display:none}
+
+.eaw-qr{display:none}
+.eaw-pc .eaw-qr{display:flex;align-items:center;gap:18px;margin-top:6px}
+.eaw-qr img{width:112px;height:112px;border-radius:10px;flex:none}
+.eaw-qr p{font-size:13px;line-height:1.55;color:#c2c7c2}
+.eaw-qr strong{display:block;font-size:16px;color:var(--fg);margin-bottom:3px}
+
+.eaw-video{grid-area:video;position:relative;aspect-ratio:16/9;align-self:start;overflow:hidden;border-radius:14px;background:#0b1826;box-shadow:0 0 0 1px #3b4737}
+.eaw-video video,.eaw-video noscript img{display:block;width:100%;height:100%;object-fit:cover;cursor:pointer}
+.eaw-video-controls{position:absolute;right:12px;bottom:12px;display:flex;gap:8px}
+.eaw-video-controls[hidden]{display:none}
+.eaw-video-controls button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid #ffffff40;background:#0d1210cc;color:#fff;cursor:pointer}
+.eaw-video-controls button:hover{background:#0d1210;border-color:#fff}
+.eaw-video-controls button:focus-visible{outline:3px solid white;outline-offset:2px}
+.eaw-video-controls svg{width:20px;height:20px}
+.eaw-video.is-paused .eaw-icon-pause,.eaw-video:not(.is-paused) .eaw-icon-play,
+.eaw-video.is-muted .eaw-icon-loud,.eaw-video:not(.is-muted) .eaw-icon-muted{display:none}
+
+.eaw-start .game-summary{grid-area:info;display:grid;grid-template-columns:minmax(0,1.68fr) minmax(350px,1fr);column-gap:36px;align-items:start;margin-top:30px}
+.eaw-start .game-summary p.eaw-pitch{font-size:18px;line-height:1.7;color:#d9dfd4;margin-top:10px;max-width:620px}
+.eaw-start .play-options{margin-top:0}
+.eaw-start .more-platforms{margin-top:0}
+.eaw-start .more-platforms summary{font-size:14px;padding-block:15px}
+.eaw-start .platform-link{font-size:13px}
+.eaw-start .platform-note{margin-top:12px}
+.eaw-start .game-privacy-link{margin-top:14px}
+
+@media(max-width:1000px){
+ .eaw-hero,.eaw-start .game-summary{grid-template-columns:minmax(0,1.25fr) minmax(300px,1fr);column-gap:24px}
+ .eaw-start .quick-play-link{padding:12px 15px;gap:12px}
+ .eaw-qr img{width:92px;height:92px}
+}
 @media(max-width:760px){
  .eaw-start .game-intro{padding-top:0}
  .eaw-start .back-link{display:none}
+ .eaw-hero{display:flex;flex-direction:column;padding-bottom:0}
  .eaw-start .game-page-heading{gap:13px;padding-block:19px}
  .eaw-start .game-page-heading img{width:clamp(55px,16vw,76px);height:auto}
  .eaw-start .game-page-heading h1{font-size:clamp(25px,7.1vw,42px)}
  .eaw-start .game-subtitle{font-size:clamp(12px,3.4vw,15px);margin-top:5px}
- .eaw-start .quick-play{gap:9px;margin-bottom:20px}
- .eaw-start .quick-play-link{min-height:72px;padding:12px 9px;gap:11px;border-radius:12px}
+ .eaw-start .quick-play{gap:9px;margin-bottom:18px}
+ .eaw-start .quick-play-link{min-height:72px;padding:12px 16px;gap:13px;border-radius:12px;justify-content:center}
  .eaw-start .quick-play-link strong{font-size:clamp(17px,5.35vw,22px)}
  .eaw-start .quick-play-link svg{width:26px;height:26px}
  .eaw-start .quick-play-note{font-size:13px;margin-top:3px}
- .eaw-start .eaw-browser{min-height:62px;padding-block:9px}
- .eaw-start .eaw-browser strong{font-size:clamp(16px,4.8vw,20px)}
- .eaw-start .eaw-browser svg{width:23px;height:23px}
- .eaw-start .game-hero-image{border-radius:12px;overflow:hidden}
+ .eaw-droid .eaw-start .eaw-browser{min-height:62px;padding-block:9px}
+ .eaw-video{align-self:stretch;border-radius:12px}
+ .eaw-video-controls{right:8px;bottom:8px}
+ .eaw-start .game-summary{display:block;margin-top:26px}
+ .eaw-start .game-summary p.eaw-pitch{font-size:16px}
+ .eaw-start .play-options{margin-top:20px}
 }
 @media(max-height:620px) and (max-width:760px){
  .eaw-header .header-inner{height:54px}

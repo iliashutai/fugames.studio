@@ -101,32 +101,3 @@ if (spotlight) {
   }, true);
   spotlight.querySelector('[data-spotlight-controls]').hidden = false;
 }
-
-const quickPlay = document.querySelector('[data-quick-play]');
-if (quickPlay) {
-  const googlePlay = quickPlay.querySelector('[data-platform="Google Play"]');
-  const yandex = quickPlay.querySelector('[data-platform="Yandex Games"]');
-  // Метка ролика из QR (utm_campaign=ep1...) уходит в ссылку, чтобы магазин показал, с какой серии пришли.
-  const query = new URLSearchParams(window.location.search);
-  const source = query.get('utm_source');
-  const campaign = query.get('utm_campaign');
-  if ([source, campaign].every(value => /^[\w-]{1,40}$/.test(value || ''))) {
-    const label = `utm_source=${source}&utm_campaign=${campaign}`;
-    googlePlay.href += `&referrer=${encodeURIComponent(label)}`;
-    yandex.href += `?${label}`;
-  }
-  // В РФ и Беларуси покупки Google Play не работают: там обе кнопки, Яндекс Игры первыми.
-  // Всем остальным главная кнопка одна, Google Play, а Яндекс Игры лежат в «Других площадках».
-  const noGooglePurchases = /^(Europe\/(Kaliningrad|Moscow|Simferopol|Samara|Saratov|Ulyanovsk|Astrakhan|Volgograd|Kirov|Minsk)|Asia\/(Yekaterinburg|Omsk|Novosibirsk|Barnaul|Tomsk|Novokuznetsk|Krasnoyarsk|Irkutsk|Chita|Yakutsk|Khandyga|Vladivostok|Ust-Nera|Magadan|Sakhalin|Srednekolymsk|Kamchatka|Anadyr))$/;
-  const others = document.querySelector('.more-platforms');
-  if (others && !noGooglePurchases.test(Intl.DateTimeFormat().resolvedOptions().timeZone || '')) {
-    const list = others.querySelector('.platform-list');
-    const item = list.firstElementChild.cloneNode(true);
-    const link = item.querySelector('a');
-    link.href = yandex.href;
-    link.firstChild.textContent = `${yandex.querySelector('.quick-play-platform').textContent} `;
-    list.append(item);
-    others.querySelector('summary span').textContent = list.children.length;
-    yandex.remove();
-  }
-}
