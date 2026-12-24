@@ -1,4 +1,4 @@
-/* Europe at War - the game pages only. Which buttons to show is decided in eaw-start.js. */
+/* Europe at War and Sweet Raspberry - the game pages only. Which buttons to show is decided in eaw-start.js. */
 .eaw-start .game-intro{padding-top:23px}
 .eaw-start .back-link{margin-bottom:20px}
 .eaw-hero{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(350px,1fr);grid-template-areas:"video head" "video launch" "info info";grid-template-rows:auto 1fr auto;column-gap:36px;padding-bottom:20px}
@@ -20,6 +20,10 @@
 .eaw-pc .eaw-start .eaw-android,html:not(.eaw-pc):not(.eaw-ios) .eaw-start .eaw-browser{background:#202623;border-color:#53605a}
 .eaw-pc .eaw-start .eaw-android:hover,html:not(.eaw-pc):not(.eaw-ios) .eaw-start .eaw-browser:hover{background:#2d3630}
 .eaw-pc .eaw-start .eaw-android *,html:not(.eaw-pc):not(.eaw-ios) .eaw-start .eaw-browser *{color:var(--fg)}
+/* «Ягодки»: первая площадка оранжевая, вторая тёмная. */
+.eaw-start .eaw-second{background:#202623;border-color:#53605a}
+.eaw-start .eaw-second:hover{background:#2d3630}
+.eaw-start .eaw-second *{color:var(--fg)}
 /* Кому что не показываем. Без скриптов: русская страница - Яндекс Игры, остальные - Playhop. */
 .eaw-ios .eaw-start .eaw-android,.eaw-ios .eaw-only-android,
 .eaw-rb .eaw-start .eaw-playhop,.eaw-world .eaw-start .eaw-yandex,.eaw-rb .eaw-only-world,
@@ -51,6 +55,11 @@ html:not([lang=ru]):not(.eaw-rb):not(.eaw-world) .eaw-start .eaw-yandex{display:
 .eaw-start .platform-link{font-size:13px}
 .eaw-start .platform-note{margin-top:12px}
 .eaw-start .game-privacy-link{margin-top:14px}
+
+/* «Ягодки»: рассказ об игре длиннее, чем у остальных, поэтому крупнее. */
+.berry .details-heading{display:block}
+.berry .details-heading h2{max-width:900px}
+.berry .feature-grid p{font-size:15px;line-height:1.7}
 
 @media(max-width:1000px){
  .eaw-hero,.eaw-start .game-summary{grid-template-columns:minmax(0,1.25fr) minmax(300px,1fr);column-gap:24px}

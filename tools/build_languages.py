@@ -3,8 +3,8 @@
 Запуск из корня репозитория: python tools/build_languages.py
 - Английские и русские страницы правятся руками. Скрипт только обновляет в них меню языков, hreflang и автовыбор языка.
 - Остальные языки целиком пересобираются: английская страница + тексты.
-  Главная, «Европа в огне», шапка и подвал - site_texts_1.py и _2.py, восемь игр и страница 404 - site_texts_games_1.py
-  и _2.py, политика и условия - tools/legal/<язык>.txt (как устроены, написано в legal_pages.py).
+  Главная, «Европа в огне», шапка и подвал - site_texts_1.py и _2.py, остальные игры («Ягодки» тоже) и страница 404 -
+  site_texts_games_1.py и _2.py, политика и условия - tools/legal/<язык>.txt (как устроены, написано в legal_pages.py).
 - Условия покупок через Робокассу есть только на русском, их сборщик не трогает.
 - Поменялся английский текст - скрипт остановится и покажет, какую строку он не нашёл.
 """
@@ -20,7 +20,7 @@ from site_texts_games_2 import GAMES as FOURTH
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://fugames.studio"
-VERSION = "2412a"
+VERSION = "2412b"
 NAMES = {
     "en": "English", "ru": "Русский", "de": "Deutsch", "es": "Español", "fr": "Français", "it": "Italiano",
     "pt": "Português", "tr": "Türkçe", "id": "Bahasa Indonesia", "ar": "العربية", "hi": "हिन्दी",
@@ -31,19 +31,19 @@ LOCALES = {
     "tr": "tr_TR", "id": "id_ID", "ar": "ar_AR", "hi": "hi_IN", "ja": "ja_JP", "ko": "ko_KR", "zh": "zh_CN",
 }
 SCRIPTS = {"ar": "tall", "hi": "tall", "ja": "cjk", "ko": "cjk", "zh": "cjk"}
-HOME, GAME, LOST = "/", "/games/europe-at-war/", "/404.html"
+HOME, GAME, BERRY, LOST = "/", "/games/europe-at-war/", "/games/sweet-raspberry/", "/404.html"
 # Адрес: номер игры (он же в ключах g2, d2, 2s...) и название.
 OTHERS = {
     "/games/frontline-defense/": ("2", "WW2 Frontline Defense"), "/games/steel-skirmish/": ("3", "Steel Skirmish"),
     "/games/zombie-auto-defense/": ("4", "Zombie Auto Defense"), "/games/farm-match/": ("5", "Farm Match"),
-    "/games/flip-and-match/": ("6", "Flip &amp; Match"), "/games/sweet-raspberry/": ("7", "Sweet Raspberry"),
+    "/games/flip-and-match/": ("6", "Flip &amp; Match"),
     "/games/juicy-apple/": ("8", "Juicy Apple"), "/games/sins-and-desires/": ("9", "Sins and Desires"),
 }
 LEGAL = {page: name for name, page in legal_pages.PAGES.items()}
-PAGES = (HOME, GAME, *OTHERS, *LEGAL, LOST)
+PAGES = (HOME, GAME, BERRY, *OTHERS, *LEGAL, LOST)
 # Имя страницы для счётчика (assets/pult.js), на пульте оно переводится обратно в название.
 COUNTED = {HOME: "home", LOST: "404", "/privacy/": "site-privacy", "/games/europe-at-war/privacy/": "game-privacy",
-           "/games/europe-at-war/terms/": "game-terms", **{page: page.split("/")[2] for page in (GAME, *OTHERS)}}
+           "/games/europe-at-war/terms/": "game-terms", **{page: page.split("/")[2] for page in (GAME, BERRY, *OTHERS)}}
 
 # Человек пришёл извне на английскую страницу, а браузер у него на другом языке: открываем его язык.
 # Переход внутри сайта не трогаем, иначе английский нельзя было бы выбрать в меню.
@@ -171,7 +171,7 @@ def translate(text, lang, page, t):
         "Europe at War": ("Turn-based 4X strategy", "1"), "WW2 Frontline Defense": ("Idle shooter · Tower defense", "2"),
         "Steel Skirmish": ("Tank action · Arcade", "3"), "Zombie Auto Defense": ("Idle · Wave defense", "4"),
         "Farm Match": ("Memory puzzle · Farm management", "5"), "Flip &amp; Match": ("Memory puzzle · Medieval", "6"),
-        "Sweet Raspberry": ("Ball shooter · Arcade", "7"), "Juicy Apple": ("Ball shooter · Casual", "8"),
+        "Sweet Raspberry": ("Arcade · Winter farm", "7"), "Juicy Apple": ("Ball shooter · Casual", "8"),
         "Sins and Desires": ("Visual novel · Mystery &amp; romance", "9"),
     }
     shown = [name for name in cards if f'translate="no">{name}</a></h3>' in text]
@@ -187,6 +187,8 @@ def translate(text, lang, page, t):
     text = re.sub(r'href="/(games/|privacy/|")', rf'href="/{lang}/\1', text)
     if page in OTHERS:
         return other(text, lang, page, e)
+    if page == BERRY:
+        return berry(text, lang, e)
     if page in LEGAL:
         note = html.escape(legal_pages.load(lang)["note"], quote=False)
         note = note.replace("[[", f'<a href="{page}" hreflang="en">').replace("]]", "</a>")
@@ -197,7 +199,7 @@ def translate(text, lang, page, t):
 
 
 def other(text, lang, page, e):
-    """Страницы восьми игр."""
+    """Страницы семи игр."""
     number, name = OTHERS[page]
     english = {key: html.escape(value, quote=False) for key, value in GAME_TEXTS["en"].items()}
     e = {**e, **{key: html.escape(value, quote=False) for key, value in GAME_TEXTS[lang].items()}}
@@ -233,6 +235,40 @@ def other(text, lang, page, e):
         main = swap(main, "All FuGames games", e["allg"], 1)
     main = swap(main, f"Need a hand with {name}?", e["needh"].replace("Europe at War", name), 1)
     return head + swap(main, "Contact player support", e["support"], 1)
+
+
+def berry(text, lang, e):
+    """Страница «Ягодок»: кнопки и ролик как у «Европы в огне», а слова взяты из самой игры."""
+    english = {key: html.escape(value, quote=False) for key, value in GAME_TEXTS["en"].items()}
+    e = {**e, **{key: html.escape(value, quote=False) for key, value in GAME_TEXTS[lang].items()}}
+    text = swap(text, "Sweet Raspberry - Cozy Winter Farm Game, Play Free Online", f'Sweet Raspberry - {e["g7"]} | FuGames', 3)
+    text = re.sub(r'(<meta (?:name|property)="(?:og:|twitter:)?description" content=")[^"]*', lambda m: m[1] + e["d7"], text)
+    plain = html.unescape(e["d7"]).replace('"', '\\"')
+    text, done = re.subn(r'("@type":"VideoGame".*?"description":")[^"]*(","url":")[^"]*(".*?"genre":")[^"]*(".*?"inLanguage":")en',
+                         lambda m: m[1] + plain + m[2] + SITE + address(lang, BERRY) + m[3] + html.unescape(e["g7"]) + m[4] + lang, text, count=1, flags=re.S)
+    if done != 1:
+        raise SystemExit("Нет описания «Ягодок» для поисковиков")
+    text = re.sub(r"(/assets/berry/(?:arcade|village|tree|house|poster))-en\.webp", rf"\1-{lang}.webp", text)
+    text = swap(text, 'href="/#games"><span aria-hidden="true">←</span> All games', f'href="/{lang}/#games"><span aria-hidden="true">←</span> {e["all"]}', 1)
+    text = swap(text, '<p class="game-subtitle">Arcade · Winter farm', f'<p class="game-subtitle">{e["g7"]}', 1)
+    text = swap(text, 'aria-label="Play Sweet Raspberry"', 'aria-label="Sweet Raspberry"', 1)
+    text = swap(text, "<strong>Play in your browser</strong>", f'<strong>{e["web"]}</strong>', 1)
+    text = swap(text, "<strong>Play on GamePix</strong>", f'<strong>{e["playon"].replace("{p}", "GamePix")}</strong>', 1)
+    text = swap(text, "No download<", f'{e["nodl"]}<', 2)
+    text = swap(text, 'alt="QR code for the Sweet Raspberry page"', 'alt="QR: Sweet Raspberry"', 1)
+    text = swap(text, "<strong>Play on your phone</strong>Point your camera here to open this page with the right button for your phone.", f'<strong>{e["qr"]}</strong>{e["qrt"]}', 1)
+    text = swap(text, 'data-pause="Pause trailer" data-play="Play trailer" aria-label="Play trailer"', f'data-pause="{e["pause"]}" data-play="{e["play"]}" aria-label="{e["play"]}"', 1)
+    text = swap(text, 'data-on="Turn sound on" data-off="Turn sound off" aria-label="Turn sound on"', f'data-on="{e["on"]}" data-off="{e["off"]}" aria-label="{e["on"]}"', 1)
+    text = swap(text, f'Sweet Raspberry. {english["7s"]}', f'Sweet Raspberry. {e["7s"]}', 2)
+    for key in ("7h1", "7v", "7h3", "7c"):
+        text = swap(text, f'aria-label="Open in a new tab. {english[key]}"', f'aria-label="{e[key]} {e["tab"]}"', 1)
+        text = swap(text, f'alt="{english[key]}"', f'alt="{e[key]}"', 1)
+    for key in ("7s", "7b", "7h1", "7p1", "7h2", "7p2", "7h3", "7p3", "7o"):
+        text = swap(text, f">{english[key]}<", f">{e[key]}<", 1)
+    for old, new in (("Made by FuGames", "made"), ("Inside the game", "inside"), ("Keep exploring", "keep"), ("All FuGames games", "allg"), ("Contact player support", "support")):
+        text = swap(text, old, e[new], 1)
+    text = swap(text, 'href="/#games"', f'href="/{lang}/#games"')
+    return swap(text, "Need a hand with Sweet Raspberry?", e["needh"].replace("Europe at War", "Sweet Raspberry"), 1)
 
 
 def lost(text, e):

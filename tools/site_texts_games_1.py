@@ -1,7 +1,7 @@
 """Страницы восьми игр: de es fr it pt tr. Строка = ключ: текст.
 
 Цифра в ключе - номер игры, как в site_texts_1.py (g2, d2): 2 Frontline, 3 Steel, 4 Zombie, 5 Farm, 6 Flip, 7 Raspberry,
-8 Apple, 9 Sins. s - подзаголовок, b - об игре, h1-h3 - заголовки трёх карточек, p1-p3 - их тексты. nf - страница ошибки 404.
+8 Apple, 9 Sins. s - подзаголовок, b - об игре, h1-h3 - заголовки трёх карточек, p1-p3 - их тексты. У «Ягодок» (7) ещё подписи к картинкам: v - городок, c - кот, и o - ссылка на первую версию. nf - страница ошибки 404.
 """
 
 # Английский слепок: по этим строкам сборщик ищет места на английских страницах.
@@ -54,14 +54,17 @@ inside: Inside the game
 6p2: Work through increasingly challenging rounds.
 6h3: Build your castle
 6p3: Turn the coins you earn into progress beyond the card table.
-7s: Aim for a sweeter score
-7b: Launch balls, break raspberries and keep the board under control. Use power-ups and earn coins to help restore your farm.
-7h1: Find the angle
-7p1: Aim your shots to break through the rows.
-7h2: Make the most of power-ups
-7p2: Use special effects to help clear a difficult board.
-7h3: Restore the farm
-7p3: Spend your coins on rebuilding between arcade runs.
+7s: Pop raspberries with clever bounces and grow a cozy winter farm.
+7b: Across the bridge, Roman’s oven is cold. He needs a jar of your jam for his very first pastries.
+7h1: Pop the berries!
+7p1: On the board, look for the perfect bounce. One good shot can bring down a whole bunch of berries and set a new record. The berries and coins will come in handy on your farm.
+7h2: Make sweet jam!
+7p2: Plant your first bush in the greenhouse, water it, and cook some jam. Then teach Varya to stir the jam and Sam to take the jars over the bridge. Your garden keeps growing even while you’re away.
+7h3: Decorate the tree!
+7p3: Fill orders and open the roads to the station and the pier. And on the tree in the middle of the square, every ornament has a story of its own.
+7v: Grow your village!
+7c: Pet the cat!
+7o: The very first version of the game
 8s: Just one more shot
 8b: Juicy Apple builds on the ball-shooting idea behind Sweet Raspberry with its own progression and bright visual style. Jump into a round and find your next good shot.
 8h1: Aim and fire
@@ -135,14 +138,17 @@ inside: Im Spiel
 6p2: Spielen Sie sich durch immer schwierigere Runden.
 6h3: Die Burg bauen
 6p3: Aus Ihren Münzen wird Fortschritt auch jenseits des Kartentischs.
-7s: Zielen Sie auf einen süßeren Rekord
-7b: Schießen Sie Kugeln ab, zerschlagen Sie Himbeeren und behalten Sie das Feld im Griff. Nutzen Sie Power-ups und verdienen Sie Münzen, um Ihren Hof wiederherzustellen.
-7h1: Den Winkel finden
-7p1: Zielen Sie so, dass die Kugeln durch die Reihen brechen.
-7h2: Power-ups ausreizen
-7p2: Räumen Sie ein schwieriges Feld mit besonderen Effekten frei.
-7h3: Den Hof wiederherstellen
-7p3: Stecken Sie Ihre Münzen zwischen den Runden in den Wiederaufbau.
+7s: Triff Himbeeren mit Abprallern und lass deinen Hof wachsen.
+7b: Über der Brücke steht Romans kalter Ofen. Für seine ersten Teilchen braucht er ein Glas deiner Marmelade.
+7h1: Triff die Beeren!
+7p1: Such auf dem Feld nach guten Abprallern. Mit einem einzigen Wurf kannst du eine ganze Traube holen und deinen Rekord knacken. Beeren und Münzen helfen dir auf dem Hof.
+7h2: Koch Marmelade!
+7p2: Pflanz den ersten Strauch im Gewächshaus, gieß ihn und koch Marmelade. Dann bring Varya das Rühren bei und lass Sam die Gläser über die Brücke fahren. Der Garten wächst auch ohne dich.
+7h3: Schmück den Baum!
+7p3: Erfülle Aufträge und öffne die Wege zum Bahnhof und zum Anleger. Am Weihnachtsbaum mitten auf dem Platz hat jeder Schmuck seine eigene Geschichte.
+7v: Bau dein Städtchen!
+7c: Streichle die Katze!
+7o: Die allererste Version des Spiels
 8s: Nur noch ein Schuss
 8b: Juicy Apple greift die Kugel-Idee von Sweet Raspberry auf, mit eigenem Fortschritt und leuchtenden Farben. Starten Sie eine Runde und suchen Sie den nächsten guten Schuss.
 8h1: Zielen und schießen
@@ -216,14 +222,17 @@ inside: Dentro del juego
 6p2: Avanza por rondas cada vez más difíciles.
 6h3: Construye tu castillo
 6p3: Convierte las monedas en un progreso que va más allá de las cartas.
-7s: Apunta a un récord más dulce
-7b: Lanza bolas, rompe frambuesas y mantén el tablero bajo control. Usa potenciadores y gana monedas para restaurar tu granja.
-7h1: Encuentra el ángulo
-7p1: Apunta bien para abrirte paso entre las filas.
-7h2: Exprime los potenciadores
-7p2: Usa efectos especiales para despejar un tablero difícil.
-7h3: Restaura la granja
-7p3: Gasta tus monedas en reconstruirla entre partida y partida.
+7s: Recoge frambuesas con rebotes y haz crecer tu granja de invierno.
+7b: Tras el puente, Roman tiene un horno frío. Para sus primeros pastelitos necesita un frasco de tu mermelada.
+7h1: ¡Atina a las bayas!
+7p1: Busca en el campo los mejores rebotes. Con un solo tiro puedes recoger un racimo entero y batir tu récord. Las bayas y las monedas te servirán en la granja.
+7h2: ¡Haz mermelada!
+7p2: Planta el primer arbusto en el invernadero, riégalo y haz mermelada. Luego enseña a Varya a removerla y a Sam a llevar los frascos al otro lado del puente. El huerto crece aunque no estés.
+7h3: ¡Adorna el árbol!
+7p3: Cumple pedidos y abre los caminos a la estación y al muelle. En el árbol de la plaza, cada adorno tiene su propia historia.
+7v: ¡Construye tu pueblo!
+7c: ¡Acaricia al gato!
+7o: La primera versión del juego
 8s: Solo un tiro más
 8b: Juicy Apple parte de la idea de Sweet Raspberry, con su propio progreso y un estilo lleno de color. Empieza una ronda y busca tu próximo buen tiro.
 8h1: Apunta y dispara
@@ -297,14 +306,17 @@ inside: Dans le jeu
 6p2: Avancez à travers des manches de plus en plus difficiles.
 6h3: Bâtissez votre château
 6p3: Vos pièces vous font progresser au-delà de la table de jeu.
-7s: Visez un score plus sucré
-7b: Lancez les billes, cassez les framboises et gardez le plateau sous contrôle. Utilisez les bonus et gagnez des pièces pour restaurer votre ferme.
-7h1: Trouvez l'angle
-7p1: Visez juste pour percer les rangées.
-7h2: Tirez parti des bonus
-7p2: Servez-vous des effets spéciaux pour vider un plateau difficile.
-7h3: Restaurez la ferme
-7p3: Dépensez vos pièces pour la reconstruire entre deux parties.
+7s: Cueille des framboises en rebonds et fais grandir ta ferme.
+7b: Après le pont, le four de Roman est froid. Pour ses premiers chaussons, il lui faut un pot de ta confiture.
+7h1: Vise les baies !
+7p1: Au champ, cherche les beaux rebonds. Un seul tir peut cueillir toute une grappe et battre ton record. Les baies et les pièces serviront à la ferme.
+7h2: Cuis la confiture !
+7p2: Plante ton premier buisson dans la serre, arrose-le et fais ta confiture. Puis apprends à Varya à la remuer, et à Sam à porter les pots après le pont. Le jardin pousse même sans toi.
+7h3: Décore le sapin !
+7p3: Livre les commandes, ouvre les routes vers la gare et le ponton. Sur le sapin au milieu de la place, chaque décoration a son histoire.
+7v: Bâtis ton bourg !
+7c: Caresse le chat !
+7o: La toute première version du jeu
 8s: Encore un tir, un seul
 8b: Juicy Apple reprend l'idée de tir de Sweet Raspberry, avec sa propre progression et un style éclatant. Lancez une manche et cherchez votre prochain beau tir.
 8h1: Visez et tirez
@@ -378,14 +390,17 @@ inside: Dentro il gioco
 6p2: Avanza tra partite sempre più impegnative.
 6h3: Costruisci il castello
 6p3: Trasforma le monete in progressi che vanno oltre le carte.
-7s: Punta a un record più dolce
-7b: Lancia le palline, rompi i lamponi e tieni il campo sotto controllo. Usa i power-up e guadagna monete per restaurare la tua fattoria.
-7h1: Trova l'angolo
-7p1: Mira bene per sfondare le file.
-7h2: Sfrutta i power-up
-7p2: Usa gli effetti speciali per liberare un campo difficile.
-7h3: Restaura la fattoria
-7p3: Spendi le monete per ricostruirla tra una partita e l'altra.
+7s: Raccogli lamponi con i rimbalzi e fai crescere la tua fattoria.
+7b: Oltre il ponte, da Roman, c’è un forno freddo. Per i primi fagottini gli serve un barattolo della tua marmellata.
+7h1: Colpisci le bacche!
+7p1: Sul campo cerca i rimbalzi fortunati. Con un solo tiro puoi raccogliere un intero grappolo e battere il tuo record. Bacche e monete servono in fattoria.
+7h2: Fai la marmellata!
+7p2: Pianta il primo cespuglio nella serra, annaffialo e fai la marmellata. Poi insegna a Varya a mescolarla e a Sam a portare i barattoli oltre il ponte. Il giardino cresce anche quando non ci sei.
+7h3: Addobba l’albero!
+7p3: Completa gli ordini e apri le strade per la stazione e il molo. Sull’albero in mezzo alla piazza ogni addobbo ha la sua storia.
+7v: Costruisci il tuo paese!
+7c: Accarezza il gatto!
+7o: La primissima versione del gioco
 8s: Ancora un tiro solo
 8b: Juicy Apple riprende l'idea di Sweet Raspberry, con progressi tutti suoi e uno stile coloratissimo. Inizia una partita e cerca il tuo prossimo bel tiro.
 8h1: Mira e spara
@@ -459,14 +474,17 @@ inside: Dentro do jogo
 6p2: Avance por rodadas cada vez mais difíceis.
 6h3: Construa seu castelo
 6p3: Transforme as moedas em um progresso que vai além das cartas.
-7s: Mire em um recorde mais doce
-7b: Lance bolas, quebre framboesas e mantenha o campo sob controle. Use bônus e ganhe moedas para restaurar sua fazenda.
-7h1: Ache o ângulo
-7p1: Mire bem para abrir caminho pelas fileiras.
-7h2: Aproveite os bônus
-7p2: Use efeitos especiais para limpar um campo difícil.
-7h3: Restaure a fazenda
-7p3: Gaste suas moedas na reconstrução entre uma partida e outra.
+7s: Colha framboesas com ricochetes e faça sua fazenda crescer.
+7b: Além da ponte, o forno do Roman está frio. Para os primeiros pastéizinhos, ele precisa de um pote da sua geleia.
+7h1: Acerte as frutinhas!
+7p1: No tabuleiro, procure bons ricochetes. Com um só lance, dá para colher um cacho inteiro e bater seu recorde. Frutinhas e moedas vão ajudar na fazenda.
+7h2: Faça geleia!
+7p2: Plante o primeiro pé na estufa, regue e faça geleia. Depois ensine Varya a mexer a geleia e Sam a levar os potes pela ponte. O jardim cresce até quando você não está.
+7h3: Enfeite a árvore!
+7p3: Cumpra pedidos e abra os caminhos até a estação e o píer. No pinheiro no meio da praça, cada enfeite tem a sua própria história.
+7v: Construa sua vila!
+7c: Faça carinho no gato!
+7o: A primeira versão do jogo
 8s: Só mais um tiro
 8b: Juicy Apple parte da ideia de Sweet Raspberry, com progresso próprio e um visual cheio de cor. Comece uma rodada e procure seu próximo bom tiro.
 8h1: Mire e atire
@@ -540,14 +558,17 @@ inside: Oyunda neler var
 6p2: Giderek zorlaşan turlarda ilerle.
 6h3: Kaleni kur
 6p3: Kazandığın altınlar seni kart masasının ötesine taşısın.
-7s: Daha tatlı bir skora nişan al
-7b: Topları fırlat, ahududuları kır ve alanı kontrol altında tut. Güçlendirmeleri kullan ve çiftliğini onarmak için altın kazan.
-7h1: Açıyı bul
-7p1: Sıraları yarıp geçecek şekilde nişan al.
-7h2: Güçlendirmelerden yararlan
-7p2: Zor bir alanı temizlemek için özel etkileri kullan.
-7h3: Çiftliği onar
-7p3: Altınlarını oyunlar arasında yeniden inşaya harca.
+7s: Topları sektirip ahududu topla, kış çiftliğini büyüt.
+7b: Köprünün ötesinde Roman'ın ocağı soğuk duruyor. İlk börekleri için senin reçelinden bir kavanoza ihtiyacı var.
+7h1: Meyveleri vur!
+7p1: Tahtada güzel sekmeler yakala. Tek atışla koca bir salkım toplayıp rekorunu kırabilirsin. Meyveler ve altınlar çiftlikte işine yarar.
+7h2: Reçel pişir!
+7p2: Serada ilk fidanı dik, sula ve reçel kaynat. Sonra Varya'ya reçeli karıştırmayı, Sam'e de kavanozları köprüden geçirmeyi öğret. Sen yokken de bahçe büyür.
+7h3: Ağacı süsle!
+7p3: Siparişleri tamamla, istasyona ve iskeleye giden yolları aç. Meydandaki çam ağacında her süsün kendi öyküsü var.
+7v: Kasabanı büyüt!
+7c: Kediyi okşa!
+7o: Oyunun ilk sürümü
 8s: Son bir atış daha
 8b: Juicy Apple, Sweet Raspberry'deki top atma fikrini kendi ilerleme sistemi ve canlı renkleriyle sürdürüyor. Bir tura gir ve sıradaki iyi atışını bul.
 8h1: Nişan al ve at

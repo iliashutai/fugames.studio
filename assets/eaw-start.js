@@ -1,10 +1,11 @@
-/* Страница «Европы в огне»: какие кнопки показать и какой ролик включить.
+/* Страницы «Европы в огне» и «Ягодок»: какие кнопки показать и какой ролик включить.
    Подключается в <head> без defer, а части страницы вызывают window.eawStart сразу под собой, поэтому ничего не мигает.
    Правила Ильи от 22.12.2026:
    - Android: Google Play первым, игра в браузере второй;
    - iPhone и iPad: только браузер, пока игры нет в App Store;
    - компьютер: браузер первым, рядом Google Play и QR для телефона;
-   - браузер: в России и Беларуси Яндекс Игры, всем остальным Playhop (те же Яндекс Игры для Запада). */
+   - браузер: в России и Беларуси Яндекс Игры, всем остальным Playhop (те же Яндекс Игры для Запада).
+   У «Ягодок» пока только браузер: Playgama и GamePix, всем одинаково. */
 (() => {
   'use strict';
   const root = document.documentElement;
@@ -18,17 +19,19 @@
   function buttons() {
     const nav = document.querySelector('[data-eaw-launch]');
     const play = nav.querySelector('.eaw-android');
-    const web = nav.querySelectorAll('.eaw-browser');
-    if (device !== 'droid') play.before(...web);
+    const web = nav.querySelectorAll('.quick-play-link:not(.eaw-android)');
+    if (play && device !== 'droid') play.before(...web);
 
     // Метка ролика из QR или ссылки уходит дальше: магазин покажет, откуда пришёл игрок.
     const query = new URLSearchParams(location.search);
     const source = query.get('utm_source');
     const campaign = query.get('utm_campaign');
     if (![source, campaign].every(value => /^[\w-]{1,40}$/.test(value || ''))) return;
-    const store = new URL(play.href);
-    store.searchParams.set('referrer', `utm_source=${source}&utm_campaign=${campaign}`);
-    play.href = store.href;
+    if (play) {
+      const store = new URL(play.href);
+      store.searchParams.set('referrer', `utm_source=${source}&utm_campaign=${campaign}`);
+      play.href = store.href;
+    }
     web.forEach(link => {
       const target = new URL(link.href);
       target.searchParams.set('utm_source', source);
@@ -40,15 +43,16 @@
   function video() {
     const figure = document.querySelector('[data-eaw-video]');
     const player = figure.querySelector('video');
+    const folder = `/assets/${figure.dataset.eawVideo || 'eaw'}`;
     const controls = figure.querySelector('[data-eaw-controls]');
     const pause = controls.querySelector('[data-eaw-pause]');
     const sound = controls.querySelector('[data-eaw-sound]');
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
     let stopped = Boolean(calm);
 
-    player.poster = `/assets/eaw/poster-${root.lang}.webp`;
+    player.poster = `${folder}/poster-${root.lang}.webp`;
     player.preload = calm ? 'none' : 'metadata';
-    player.src = `/assets/eaw/trailer-${root.lang}-${matchMedia('(max-width: 760px)').matches ? 854 : 1280}.mp4`;
+    player.src = `${folder}/trailer-${root.lang}-${matchMedia('(max-width: 760px)').matches ? 854 : 1280}.mp4`;
     controls.hidden = false;
 
     function label() {

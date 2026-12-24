@@ -27,7 +27,7 @@ g3: Panzer-Action · Arcade
 g4: Idle · Wellenverteidigung
 g5: Memory · Bauernhof
 g6: Memory · Mittelalter
-g7: Kugel-Shooter · Arcade
+g7: Arcade · Winterhof
 g8: Kugel-Shooter · Casual
 g9: Visual Novel · Krimi und Romantik
 d1: Übernehmen Sie 1936 das Kommando über eine Nation. Bauen Sie Ihre Wirtschaft auf, verhandeln Sie und planen Sie den nächsten Zug in einer rundenbasierten Strategie zum Zweiten Weltkrieg.
@@ -36,7 +36,7 @@ d3: Fahren Sie Ihren Panzer auf ein 2D-Schlachtfeld, auf dem Stellung, Panzerung
 d4: Bauen Sie eine Basis, stellen Sie Verteidiger auf und halten Sie Zombiewellen zurück. Verbessern Sie Türme und Mauern, damit Ihre Überlebenden durchhalten.
 d5: Finden Sie passende Paare und bauen Sie Ihren eigenen Hof auf. Halten Sie Tiere, verpacken Sie Waren und machen Sie aus kleinen Belohnungen ein großes Gut.
 d6: Decken Sie Karten auf, finden Sie Paare und verdienen Sie Münzen in einem mittelalterlichen Memory. Spielen Sie Level für Level und bauen Sie nebenbei Ihre Burg.
-d7: Zielen Sie und brechen Sie durch Reihen von Himbeeren. Entdecken Sie Power-ups, jagen Sie den nächsten Rekord und bringen Sie zwischendurch Ihren Hof in Schwung.
+d7: Sammle Himbeeren mit gezielten Würfen und bau deinen Hof im Winterwald aus. Bring dem Bäcker ein Glas Marmelade und sieh, wie über der Brücke das Licht angeht.
 d8: Ein buntes Arcade-Spiel für die kurze Pause. Wählen Sie den Winkel, schießen Sie los und sehen Sie, wie weit Sie kommen.
 d9: Folgen Sie der Ermittlerin Felicia in ein Rätsel in West-Alben. Knüpfen Sie Beziehungen und formen Sie mit Ihren Entscheidungen eine Geschichte über Geheimnisse und Liebe.
 open: Zum Spiel
@@ -148,7 +148,7 @@ g3: Acción con tanques · Arcade
 g4: Idle · Defensa por oleadas
 g5: Memoria · Granja
 g6: Memoria · Medieval
-g7: Disparo de bolas · Arcade
+g7: Arcade · Granja de invierno
 g8: Disparo de bolas · Casual
 g9: Novela visual · Misterio y romance
 d1: Toma el mando de una nación en 1936. Levanta tu economía, negocia y planea el siguiente paso en una estrategia por turnos de la Segunda Guerra Mundial.
@@ -157,7 +157,7 @@ d3: Lleva tu tanque a un campo de batalla en 2D donde cuentan la posición, el b
 d4: Construye una base, coloca a tus defensores y frena las oleadas de zombis. Mejora torres y muros para que tus supervivientes resistan.
 d5: Encuentra parejas y haz crecer tu propia granja. Cría animales, empaqueta productos y convierte pequeñas recompensas en una gran finca.
 d6: Voltea cartas, encuentra sus parejas y gana monedas en un juego de memoria medieval. Avanza por los niveles y construye tu castillo.
-d7: Apunta y abre camino entre filas de frambuesas. Descubre mejoras, supera tu récord y restaura tu granja entre partidas.
+d7: Recoge frambuesas con tiros certeros y haz crecer tu granja en el bosque nevado. Llévale mermelada al panadero y mira cómo se enciende la luz tras el puente.
 d8: Un arcade colorido para un descanso corto. Elige el ángulo, dispara y mira hasta dónde llegas.
 d9: Sigue a la detective Felicia en un misterio en West-Alben. Explora relaciones, toma decisiones y da forma a una historia de secretos y romance.
 open: Ver el juego
@@ -269,7 +269,7 @@ g3: Combat de chars · Arcade
 g4: Idle · Défense par vagues
 g5: Mémoire · Ferme
 g6: Mémoire · Médiéval
-g7: Tir de billes · Arcade
+g7: Arcade · Ferme d'hiver
 g8: Tir de billes · Détente
 g9: Roman visuel · Mystère et romance
 d1: Prenez la tête d'une nation en 1936. Développez votre économie, négociez et préparez le prochain coup dans une stratégie au tour par tour sur la Seconde Guerre mondiale.
@@ -278,7 +278,7 @@ d3: Menez votre char sur un champ de bataille en 2D où comptent la position, le
 d4: Construisez une base, placez vos défenseurs et repoussez les vagues de zombies. Améliorez tours et murs pour garder vos survivants debout.
 d5: Trouvez les paires et faites grandir votre ferme. Élevez des animaux, emballez vos produits et transformez de petites récompenses en grand domaine.
 d6: Retournez les cartes, trouvez les paires et gagnez des pièces dans un jeu de mémoire médiéval. Avancez de niveau en niveau et bâtissez votre château.
-d7: Visez et percez les rangées de framboises. Découvrez des bonus, battez votre record et restaurez votre ferme entre deux parties.
+d7: Cueille des framboises en visant juste et fais grandir ta ferme en forêt. Porte de la confiture au boulanger et regarde la lumière s’allumer après le pont.
 d8: Un jeu d'arcade coloré pour une courte pause. Choisissez l'angle, tirez et voyez jusqu'où vous irez.
 d9: Suivez la détective Felicia dans un mystère à West-Alben. Nouez des relations, faites des choix et façonnez une histoire de secrets et de romance.
 open: Voir le jeu
@@ -390,7 +390,7 @@ g3: Carri armati · Arcade
 g4: Idle · Difesa a ondate
 g5: Memoria · Fattoria
 g6: Memoria · Medioevo
-g7: Spara-palline · Arcade
+g7: Arcade · Fattoria d'inverno
 g8: Spara-palline · Casual
 g9: Visual novel · Mistero e romanticismo
 d1: Prendi il comando di una nazione nel 1936. Fai crescere l'economia, tratta con gli altri e prepara la prossima mossa in una strategia a turni sulla Seconda guerra mondiale.
@@ -399,7 +399,7 @@ d3: Porta il tuo carro su un campo di battaglia 2D dove contano posizione, coraz
 d4: Costruisci una base, schiera i difensori e ferma le ondate di zombi. Migliora torri e mura per tenere in piedi i tuoi sopravvissuti.
 d5: Trova le coppie e fai crescere la tua fattoria. Alleva animali, confeziona prodotti e trasforma piccole ricompense in una grande tenuta.
 d6: Gira le carte, trova le coppie e guadagna monete in un gioco di memoria medievale. Supera i livelli e intanto costruisci il tuo castello.
-d7: Prendi la mira e apriti un varco tra file di lamponi. Scopri i potenziamenti, batti il tuo record e rimetti a nuovo la fattoria tra una partita e l'altra.
+d7: Raccogli lamponi con tiri precisi e fai crescere la fattoria nel bosco d’inverno. Porta la marmellata al fornaio e guarda la luce accendersi oltre il ponte.
 d8: Un arcade colorato per una breve pausa. Scegli l'angolo, spara e scopri fin dove arrivi.
 d9: Segui la detective Felicia in un mistero a West-Alben. Coltiva relazioni, fai scelte e dai forma a una storia di segreti e amore.
 open: Scopri il gioco
@@ -511,7 +511,7 @@ g3: Ação com tanques · Arcade
 g4: Idle · Defesa em ondas
 g5: Memória · Fazenda
 g6: Memória · Medieval
-g7: Tiro de bolas · Arcade
+g7: Arcade · Fazenda de inverno
 g8: Tiro de bolas · Casual
 g9: Visual novel · Mistério e romance
 d1: Assuma o comando de uma nação em 1936. Desenvolva a economia, negocie e planeje o próximo passo em uma estratégia por turnos da Segunda Guerra Mundial.
@@ -520,7 +520,7 @@ d3: Leve seu tanque a um campo de batalha 2D onde posição, blindagem e control
 d4: Construa uma base, posicione os defensores e segure as ondas de zumbis. Melhore torres e muros para manter seus sobreviventes de pé.
 d5: Encontre os pares e faça sua fazenda crescer. Crie animais, embale produtos e transforme pequenas recompensas em uma grande propriedade.
 d6: Vire as cartas, encontre os pares e ganhe moedas em um jogo da memória medieval. Avance pelos níveis e construa seu castelo pelo caminho.
-d7: Mire e abra caminho entre fileiras de framboesas. Descubra bônus, bata seu recorde e recupere sua fazenda entre as partidas.
+d7: Colha framboesas com lances certeiros e cuide de uma fazenda no bosque de inverno. Leve um pote de geleia ao padeiro e veja a luz se acender além da ponte.
 d8: Um arcade colorido para uma pausa rápida. Escolha o ângulo, atire e veja até onde você chega.
 d9: Acompanhe a detetive Felicia em um mistério em West-Alben. Explore relações, faça escolhas e molde uma história de segredos e romance.
 open: Ver o jogo
@@ -632,7 +632,7 @@ g3: Tank aksiyonu · Arcade
 g4: Idle · Dalga savunması
 g5: Hafıza oyunu · Çiftlik
 g6: Hafıza oyunu · Orta Çağ
-g7: Top atma · Arcade
+g7: Arcade · Kış çiftliği
 g8: Top atma · Gündelik
 g9: Görsel roman · Gizem ve aşk
 d1: 1936'da bir ulusun başına geç. Ekonomini büyüt, diplomasiyi yönet ve 2. Dünya Savaşı'nı anlatan sıra tabanlı stratejide sonraki hamleni planla.
@@ -641,7 +641,7 @@ d3: Tankını konumun, zırhın ve kontrolün önemli olduğu 2D savaş alanına
 d4: Bir üs kur, savunucularını yerleştir ve zombi dalgalarını durdur. Hayatta kalanlar ayakta kalsın diye kuleleri ve duvarları geliştir.
 d5: Eşleri bul ve kendi çiftliğini büyüt. Hayvan yetiştir, ürünleri paketle ve küçük ödülleri büyük bir çiftliğe dönüştür.
 d6: Kartları çevir, eşlerini bul ve Orta Çağ temalı hafıza oyununda para kazan. Bölümleri geçerken kaleni de inşa et.
-d7: Nişan al ve ahududu sıralarını kır geç. Güçlendirmeleri keşfet, rekorunu kovala ve oyunlar arasında çiftliğini onar.
+d7: İsabetli atışlarla ahududu topla, kış ormanındaki çiftliğini büyüt. Fırıncıya bir kavanoz reçel götür ve köprünün ötesinde ışığın yanışını izle.
 d8: Kısa bir mola için renkli bir arcade oyunu. Açını seç, ateş et ve ne kadar ilerleyebileceğini gör.
 d9: Dedektif Felicia'yı West-Alben'deki bir gizemde takip et. İlişkiler kur, seçimler yap ve sırlarla aşk dolu, dallanan bir hikâyeyi şekillendir.
 open: Oyuna bak
