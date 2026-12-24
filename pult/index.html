@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Пульт | FuGames</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#111312">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+/* Пульт сайта: только для Ильи. Оранжевое - нажали «играть» или «скачать», серо-зелёное - зашли. */
+:root{--seen:#8f9d89;--pressed:#f26445}
+body{font-size:15px;line-height:1.5}
+main{width:min(1180px,100% - 32px);margin-inline:auto;padding-block:max(18px,env(safe-area-inset-top)) 60px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.top h1{font-size:34px;line-height:1.1}
+.top p{font-size:13px}
+.refresh{min-height:44px;padding:0 16px;border:1px solid var(--line);font-size:13px;font-weight:600}
+.refresh:hover{border-color:var(--accent)}
+.periods{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:16px;border:1px solid var(--line);background:var(--line)}
+.periods button{min-height:46px;border:0;background:var(--bg);color:var(--muted);font-size:14px;font-weight:600;padding:0 4px}
+.periods button:hover{color:var(--fg)}
+.periods button[aria-pressed=true]{background:#2a312a;color:var(--fg);box-shadow:inset 0 -3px var(--accent)}
+.card{background:var(--panel);border:1px solid var(--line);padding:18px}
+.main-card{margin-top:14px}
+.heads{display:grid;grid-template-rows:repeat(3,auto);grid-auto-flow:column;justify-content:start;column-gap:clamp(20px,6vw,64px)}
+.heads div{display:contents}
+.heads .label{align-self:end;font-size:13px;line-height:1.35;letter-spacing:0;text-transform:none;color:var(--muted)}
+.heads b{align-self:baseline;font-weight:600;line-height:1.05}
+.heads .hero-number{font-size:58px;letter-spacing:-.03em}
+.heads .second{font-size:38px;letter-spacing:-.02em}
+.heads small{font-size:13px;color:var(--muted);margin-top:5px}
+.live{margin-top:14px;font-size:14px;color:var(--fg)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:20px;font-size:13px;color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:7px;border-radius:2px;background:var(--seen)}
+.legend .is-pressed::before{background:var(--pressed)}
+.chart{position:relative;display:grid;grid-template-columns:auto 1fr;gap:0 8px;margin-top:10px}
+.ticks{position:relative;width:max-content;min-width:14px;height:170px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.ticks span{position:absolute;right:0;transform:translateY(50%)}
+.ticks i{visibility:hidden;font-style:normal}
+.plot{position:relative;display:flex;height:170px;border-bottom:1px solid #4b544a}
+.plot hr{position:absolute;left:0;right:0;height:1px;margin:0;border:0;background:var(--line)}
+.col{position:relative;flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0;border:0;background:none;cursor:default}
+.col:hover,.col:focus-visible{background:#ffffff0d}
+.col:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.col i{display:block;width:min(24px,100% - 2px);background:var(--seen)}
+.col i:first-child{border-radius:4px 4px 0 0}
+.col .is-pressed{background:var(--pressed)}
+.col i+.is-pressed{margin-top:2px}
+.xs{grid-column:2;display:flex;margin-top:6px;font-size:12px;color:var(--muted);height:18px}
+.xs span{flex:1 1 0;min-width:0;display:flex;justify-content:center;white-space:nowrap}
+.tip{position:absolute;z-index:2;bottom:calc(100% - 26px);transform:translateX(-50%);background:#0b0d0c;border:1px solid #4b544a;padding:7px 11px;font-size:13px;line-height:1.45;white-space:nowrap;pointer-events:none}
+.tip strong{display:block}
+.numbers{margin-top:12px;font-size:13px;color:var(--muted)}
+.numbers summary{cursor:pointer;min-height:32px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
+.numbers table{border-collapse:collapse;margin-top:6px;font-variant-numeric:tabular-nums}
+.numbers th,.numbers td{text-align:right;padding:5px 0 5px 26px;border-top:1px solid var(--line);font-weight:400;color:var(--fg)}
+.numbers thead th{color:var(--muted);border:0}
+.numbers th:first-child{text-align:left;padding-left:0}
+.cards{columns:3 330px;column-gap:14px;margin-top:14px}
+.cards .card{break-inside:avoid;margin-bottom:14px}
+.card h2{font-family:var(--body);font-size:17px;font-weight:600;line-height:1.35;letter-spacing:0}
+.card h2+p{font-size:13px;margin-top:2px}
+.rows{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:13px}
+.rows div{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.rows strong{overflow-wrap:anywhere;font-weight:400}
+.rows strong{flex:1}
+.rows em,.rows .share{font-style:normal;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rows em{font-weight:600}
+.rows .share{width:44px;text-align:right;font-size:13px;color:var(--muted)}
+.bar{display:flex;gap:2px;height:8px;margin-top:5px}
+.bar i{display:block;background:var(--seen);min-width:2px}
+.bar i:last-child{border-radius:0 4px 4px 0}
+.bar .is-pressed{background:var(--pressed)}
+.rows small{display:block;font-size:13px;line-height:1.4;color:var(--muted);margin-top:5px;overflow-wrap:anywhere}
+.all{min-height:40px;margin-top:8px;border:0;padding:0;font-size:13px;color:var(--muted);text-decoration:underline;text-underline-offset:4px}
+.empty{margin-top:12px;font-size:14px}
+.message{margin-top:18px;padding:22px 18px;font-size:16px;color:var(--fg)}
+.is-loading{opacity:.55}
+.how{margin-top:6px;font-size:13px}
+.how summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;color:var(--fg);font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.how p{max-width:720px;margin-top:8px}
+.me{display:flex;gap:12px;align-items:flex-start;margin-top:6px;padding:14px 0;font-size:14px;cursor:pointer}
+.me input{width:22px;height:22px;margin:0;flex:none;accent-color:var(--accent)}
+.me small{display:block;font-size:13px;color:var(--muted)}
+@media(min-width:900px){.ticks,.plot{height:210px}.heads .hero-number{font-size:68px}.heads .second{font-size:44px}.card{padding:22px}}
+</style>
+</head>
+<body>
+<main>
+  <header class="top"><div><h1>Пульт</h1><p id="when">fugames.studio</p></div><button class="refresh" type="button" id="refresh" hidden>Обновить</button></header>
+  <nav class="periods" id="periods" aria-label="За какое время" hidden></nav>
+  <p class="card message" id="message" role="status">Загружаю цифры…</p>
+  <div id="board" hidden>
+    <section class="card main-card">
+      <div class="heads" id="heads"></div>
+      <p class="live" id="live"></p>
+      <div class="legend"><span class="is-pressed">нажали «играть» или «скачать»</span><span>зашли и не нажали</span></div>
+      <div class="chart" id="chart"></div>
+      <details class="numbers" id="numbers"><summary>То же цифрами</summary><table></table></details>
+    </section>
+    <div class="cards" id="cards"></div>
+  </div>
+  <details class="how"><summary>Как это считается</summary>
+    <p>Заход - человек открыл сайт из ролика, из поиска, по ссылке или через QR. Если он вернулся позже, это ещё один заход: счётчик никого не запоминает и ничего не оставляет в чужом телефоне. Поэтому людей всегда чуть меньше, чем заходов.</p>
+    <p>«Нажали» - сколько заходов закончились кнопкой магазина или площадки. Скачал ли человек игру дальше, сайт не видит.</p>
+    <p>Страна примерная: по часовому поясу телефона, VPN на неё не влияет. Часы и сутки по Белграду, летом день меняется в час ночи.</p>
+    <p>Роботы поисковиков не считаются. Небольшая часть людей не попадёт в счёт, если у них закрыт доступ к Google.</p>
+  </details>
+  <label class="me"><input type="checkbox" id="me"><span>Не считать меня на этом устройстве<small>Отметь на своём телефоне и компьютере, чтобы твои заходы не портили цифры.</small></span></label>
+</main>
+<script>
+'use strict';
+const DAY = 864e5;
+const START = Date.UTC(2026, 11, 24) / DAY;  // первый день счётчика
+const FOLDER = 'https://firestore.googleapis.com/v1/projects/europe-at-war/databases/(default)/documents/site_counts/';
+const $ = id => document.getElementById(id);
+const make = (tag, text, className) => {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+};
+const memory = {
+  get(name) { try { return localStorage.getItem(name); } catch { return null; } },
+  set(name, value) { try { value === null ? localStorage.removeItem(name) : localStorage.setItem(name, value); } catch {} },
+};
+
+/* ---------- Названия ---------- */
+const VIDEOS = {
+  botymir: 'Кто захватит мир?', botymiren: 'Кто захватит мир?', mrwolf1: 'Игрок номер один', player1en: 'Игрок номер один',
+  moroz1: 'Генерал Мороз', frost1en: 'Генерал Мороз', loan1ru: 'Агата Линдквист', loan1en: 'Агата Линдквист',
+  steppe1ru: 'Янош Керекеш', steppe1en: 'Янош Керекеш',
+};
+const SITES = [
+  [/(^|\.)(youtube\.com|youtu\.be)$|^com\.google\.android\.youtube$/, 'YouTube, по ссылке'],
+  [/^(com\.)?google\.|(^|\.)google\.[a-z.]+$|googlequicksearchbox/, 'Google'],
+  [/(^|\.)(yandex\.[a-z.]+|ya\.ru|dzen\.ru)$|^ru\.yandex/, 'Яндекс'],
+  [/(^|\.)(vk\.(com|ru)|vk\.me)$|vkontakte/, 'ВКонтакте'],
+  [/(^|\.)(t\.me|telegram\.org|telegram\.me)$|telegram/, 'Telegram'],
+  [/discord/, 'Discord'], [/(^|\.)bing\.com$/, 'Bing'], [/duckduckgo/, 'DuckDuckGo'], [/instagram/, 'Инстаграм'],
+  [/facebook|(^|\.)fb\.com$/, 'Facebook'], [/reddit/, 'Reddit'], [/tiktok|musically/, 'ТикТок'], [/(^|\.)ok\.ru$/, 'Одноклассники'],
+  [/^(chatgpt|openai|claude|perplexity)\.|(^|\.)(chatgpt|openai|perplexity)\.com$|(^|\.)claude\.ai$|gemini\.google\.com$/, 'Нейросети'],
+  [/github/, 'Твоя страница на GitHub'], [/^com\.android\.vending$/, 'Google Play'], [/kongregate/, 'Kongregate'],
+];
+function sourceName(key) {
+  if (key === 'direct') return 'Напрямую';
+  if (key === 'inside' || key === 'fugames.studio') return 'Уже был на сайте';
+  if (key === 'site:qr') return 'QR с нашего сайта';
+  const [place, tag] = key.split(':');
+  if (tag !== undefined) {
+    if (place === 'youtube' && VIDEOS[tag]) return `Ролик «${VIDEOS[tag]}»${tag.endsWith('en') ? ', английский' : ''}`;
+    if (place === 'youtube' && /^ep\d+$/.test(tag)) return `HOI4 с Данилом, серия ${tag.slice(2)}`;
+    return `${place}, метка ${tag}`;
+  }
+  const site = SITES.find(([shape]) => shape.test(key));
+  return site ? site[1] : key;
+}
+const SOURCE_NOTES = {'Напрямую': 'набрали адрес, открыли закладку или пришли из приложения, которое не говорит откуда'};
+const PLACES = {
+  'play.google.com': 'Google Play', 'yandex.ru': 'Яндекс Игры', 'playhop.com': 'Playhop', 'playgama.com': 'Playgama', 'kongregate.com': 'Kongregate',
+  'gamepix.com': 'GamePix', 'gamedistribution.com': 'GameDistribution', 'html5.gamedistribution.com': 'GameDistribution', 'vk.ru': 'ВК Игры',
+  'ok.ru': 'Одноклассники', 'vkplay.ru': 'VK Play', 'games.pikabu.ru': 'Пикабу Игры', 'rustore.ru': 'RuStore', 'gamemonetize.com': 'GameMonetize',
+  'wgplayground.com': 'WGPlayground', 'newgrounds.com': 'Newgrounds', 'fugame.itch.io': 'itch.io', 'gd.games': 'gd.games', 'games.woman.ru': 'Woman.ru',
+};
+const OTHER = {
+  'youtube.com': 'Канал на YouTube', 'iliashutai.github.io': 'Страница разработчика', 'policies.google.com': 'Правила Google', mail: 'Написать нам на почту',
+  sound: 'Включили звук в трейлере', more: 'Раскрыли «Ещё площадки»', shot: 'Открыли скриншот', language: 'Сменили язык',
+};
+const PAGES = {
+  home: 'Главная', 'europe-at-war': 'Европа в огне', 'frontline-defense': 'WW2 Frontline Defense', 'steel-skirmish': 'Steel Skirmish',
+  'zombie-auto-defense': 'Zombie Auto Defense', 'farm-match': 'Farm Match', 'flip-and-match': 'Flip & Match', 'sweet-raspberry': 'Sweet Raspberry',
+  'juicy-apple': 'Juicy Apple', 'sins-and-desires': 'Sins and Desires', 'site-privacy': 'Политика сайта', 'game-privacy': 'Политика игры',
+  'game-terms': 'Условия игры', 404: 'Страница не найдена',
+};
+const DEVICES = {droid: 'Android', ios: 'iPhone и iPad', pc: 'Компьютер'};
+// Страна и её часовые пояса, «/» заменён на точку. Собрано из данных Unicode ICU 78.
+const ZONES = Object.fromEntries('AD Europe.Andorra|AE Asia.Dubai|AF Asia.Kabul|AG America.Antigua|AI America.Anguilla|AL Europe.Tirane|AM Asia.Yerevan|AO Africa.Luanda|AQ Antarctica.Casey Antarctica.Davis Antarctica.DumontDUrville Antarctica.Mawson Antarctica.McMurdo Antarctica.Palmer Antarctica.Rothera Antarctica.Syowa Antarctica.Troll Antarctica.Vostok|AR America.Argentina.Buenos_Aires America.Argentina.Catamarca America.Argentina.Cordoba America.Argentina.Jujuy America.Argentina.La_Rioja America.Argentina.Mendoza America.Argentina.Rio_Gallegos America.Argentina.Salta America.Argentina.San_Juan America.Argentina.San_Luis America.Argentina.Tucuman America.Argentina.Ushuaia America.Buenos_Aires America.Catamarca America.Cordoba America.Jujuy America.Mendoza|AS Pacific.Pago_Pago|AT Europe.Vienna|AU Antarctica.Macquarie Australia.Adelaide Australia.Brisbane Australia.Broken_Hill Australia.Darwin Australia.Eucla Australia.Hobart Australia.Lindeman Australia.Lord_Howe Australia.Melbourne Australia.Perth Australia.Sydney|AW America.Aruba|AX Europe.Mariehamn|AZ Asia.Baku|BA Europe.Sarajevo|BB America.Barbados|BD Asia.Dhaka|BE Europe.Brussels|BF Africa.Ouagadougou|BG Europe.Sofia|BH Asia.Bahrain|BI Africa.Bujumbura|BJ Africa.Porto-Novo|BL America.St_Barthelemy|BM Atlantic.Bermuda|BN Asia.Brunei|BO America.La_Paz|BQ America.Kralendijk|BR America.Araguaina America.Bahia America.Belem America.Boa_Vista America.Campo_Grande America.Cuiaba America.Eirunepe America.Fortaleza America.Maceio America.Manaus America.Noronha America.Porto_Velho America.Recife America.Rio_Branco America.Santarem America.Sao_Paulo|BS America.Nassau|BT Asia.Thimphu|BW Africa.Gaborone|BY Europe.Minsk|BZ America.Belize|CA America.Atikokan America.Blanc-Sablon America.Cambridge_Bay America.Coral_Harbour America.Creston America.Dawson America.Dawson_Creek America.Edmonton America.Fort_Nelson America.Glace_Bay America.Goose_Bay America.Halifax America.Inuvik America.Iqaluit America.Moncton America.Montreal America.Rankin_Inlet America.Regina America.Resolute America.St_Johns America.Swift_Current America.Toronto America.Vancouver America.Whitehorse America.Winnipeg|CC Indian.Cocos|CD Africa.Kinshasa Africa.Lubumbashi|CF Africa.Bangui|CG Africa.Brazzaville|CH Europe.Zurich|CI Africa.Abidjan|CK Pacific.Rarotonga|CL America.Coyhaique America.Punta_Arenas America.Santiago Pacific.Easter|CM Africa.Douala|CN Asia.Chongqing Asia.Harbin Asia.Kashgar Asia.Shanghai Asia.Urumqi|CO America.Bogota|CR America.Costa_Rica|CU America.Havana|CV Atlantic.Cape_Verde|CW America.Curacao|CX Indian.Christmas|CY Asia.Famagusta Asia.Nicosia|CZ Europe.Prague|DE Europe.Berlin Europe.Busingen|DJ Africa.Djibouti|DK Europe.Copenhagen|DM America.Dominica|DO America.Santo_Domingo|DZ Africa.Algiers|EC America.Guayaquil Pacific.Galapagos|EE Europe.Tallinn|EG Africa.Cairo|EH Africa.El_Aaiun|ER Africa.Asmara Africa.Asmera|ES Africa.Ceuta Atlantic.Canary Europe.Madrid|ET Africa.Addis_Ababa|FI Europe.Helsinki|FJ Pacific.Fiji|FK Atlantic.Stanley|FM Pacific.Chuuk Pacific.Kosrae Pacific.Pohnpei Pacific.Ponape Pacific.Truk|FO Atlantic.Faeroe Atlantic.Faroe|FR Europe.Paris|GA Africa.Libreville|GB Europe.Belfast Europe.London|GD America.Grenada|GE Asia.Tbilisi|GF America.Cayenne|GG Europe.Guernsey|GH Africa.Accra|GI Europe.Gibraltar|GL America.Danmarkshavn America.Godthab America.Nuuk America.Scoresbysund America.Thule|GM Africa.Banjul|GN Africa.Conakry|GP America.Guadeloupe|GQ Africa.Malabo|GR Europe.Athens|GS Atlantic.South_Georgia|GT America.Guatemala|GU Pacific.Guam|GW Africa.Bissau|GY America.Guyana|HK Asia.Hong_Kong|HN America.Tegucigalpa|HR Europe.Zagreb|HT America.Port-au-Prince|HU Europe.Budapest|ID Asia.Jakarta Asia.Jayapura Asia.Makassar Asia.Pontianak|IE Europe.Dublin|IL Asia.Jerusalem Asia.Tel_Aviv|IM Europe.Isle_of_Man|IN Asia.Calcutta Asia.Kolkata|IO Indian.Chagos|IQ Asia.Baghdad|IR Asia.Tehran|IS Atlantic.Reykjavik|IT Europe.Rome|JE Europe.Jersey|JM America.Jamaica|JO Asia.Amman|JP Asia.Tokyo|KE Africa.Nairobi|KG Asia.Bishkek|KH Asia.Phnom_Penh|KI Pacific.Enderbury Pacific.Kanton Pacific.Kiritimati Pacific.Tarawa|KM Indian.Comoro|KN America.St_Kitts|KP Asia.Pyongyang|KR Asia.Seoul|KW Asia.Kuwait|KY America.Cayman|KZ Asia.Almaty Asia.Aqtau Asia.Aqtobe Asia.Atyrau Asia.Oral Asia.Qostanay Asia.Qyzylorda|LA Asia.Vientiane|LB Asia.Beirut|LC America.St_Lucia|LI Europe.Vaduz|LK Asia.Colombo|LR Africa.Monrovia|LS Africa.Maseru|LT Europe.Vilnius|LU Europe.Luxembourg|LV Europe.Riga|LY Africa.Tripoli|MA Africa.Casablanca|MC Europe.Monaco|MD Europe.Chisinau|ME Europe.Podgorica|MF America.Marigot|MG Indian.Antananarivo|MH Pacific.Kwajalein Pacific.Majuro|MK Europe.Skopje|ML Africa.Bamako|MM Asia.Rangoon Asia.Yangon|MN Asia.Choibalsan Asia.Hovd Asia.Ulaanbaatar|MO Asia.Macau|MP Pacific.Saipan|MQ America.Martinique|MR Africa.Nouakchott|MS America.Montserrat|MT Europe.Malta|MU Indian.Mauritius|MV Indian.Maldives|MW Africa.Blantyre|MX America.Bahia_Banderas America.Cancun America.Chihuahua America.Ciudad_Juarez America.Hermosillo America.Matamoros America.Mazatlan America.Merida America.Mexico_City America.Monterrey America.Ojinaga America.Tijuana|MY Asia.Kuala_Lumpur Asia.Kuching|MZ Africa.Maputo|NA Africa.Windhoek|NC Pacific.Noumea|NE Africa.Niamey|NF Pacific.Norfolk|NG Africa.Lagos|NI America.Managua|NL Europe.Amsterdam|NO Europe.Oslo|NP Asia.Kathmandu Asia.Katmandu|NR Pacific.Nauru|NU Pacific.Niue|NZ Pacific.Auckland Pacific.Chatham|OM Asia.Muscat|PA America.Panama|PE America.Lima|PF Pacific.Gambier Pacific.Marquesas Pacific.Tahiti|PG Pacific.Bougainville Pacific.Port_Moresby|PH Asia.Manila|PK Asia.Karachi|PL Europe.Warsaw|PM America.Miquelon|PN Pacific.Pitcairn|PR America.Puerto_Rico|PS Asia.Gaza Asia.Hebron|PT Atlantic.Azores Atlantic.Madeira Europe.Lisbon|PW Pacific.Palau|PY America.Asuncion|QA Asia.Qatar|RE Indian.Reunion|RO Europe.Bucharest|RS Europe.Belgrade|RU Asia.Anadyr Asia.Barnaul Asia.Chita Asia.Irkutsk Asia.Kamchatka Asia.Khandyga Asia.Krasnoyarsk Asia.Magadan Asia.Novokuznetsk Asia.Novosibirsk Asia.Omsk Asia.Sakhalin Asia.Srednekolymsk Asia.Tomsk Asia.Ust-Nera Asia.Vladivostok Asia.Yakutsk Asia.Yekaterinburg Europe.Astrakhan Europe.Kaliningrad Europe.Kirov Europe.Moscow Europe.Samara Europe.Saratov Europe.Ulyanovsk Europe.Volgograd|RW Africa.Kigali|SA Asia.Riyadh|SB Pacific.Guadalcanal|SC Indian.Mahe|SD Africa.Khartoum|SE Europe.Stockholm|SG Asia.Singapore|SH Atlantic.St_Helena|SI Europe.Ljubljana|SJ Arctic.Longyearbyen|SK Europe.Bratislava|SL Africa.Freetown|SM Europe.San_Marino|SN Africa.Dakar|SO Africa.Mogadishu|SR America.Paramaribo|SS Africa.Juba|ST Africa.Sao_Tome|SV America.El_Salvador|SX America.Lower_Princes|SY Asia.Damascus|SZ Africa.Mbabane|TC America.Grand_Turk|TD Africa.Ndjamena|TF Indian.Kerguelen|TG Africa.Lome|TH Asia.Bangkok|TJ Asia.Dushanbe|TK Pacific.Fakaofo|TL Asia.Dili|TM Asia.Ashgabat|TN Africa.Tunis|TO Pacific.Tongatapu|TR Asia.Istanbul Europe.Istanbul|TT America.Port_of_Spain|TV Pacific.Funafuti|TW Asia.Taipei|TZ Africa.Dar_es_Salaam|UA Europe.Kiev Europe.Kyiv Europe.Simferopol Europe.Uzhgorod Europe.Zaporozhye|UG Africa.Kampala|UM Pacific.Midway Pacific.Wake|US America.Adak America.Anchorage America.Boise America.Chicago America.Denver America.Detroit America.Indiana.Indianapolis America.Indiana.Knox America.Indiana.Marengo America.Indiana.Petersburg America.Indiana.Tell_City America.Indiana.Vevay America.Indiana.Vincennes America.Indiana.Winamac America.Indianapolis America.Juneau America.Kentucky.Louisville America.Kentucky.Monticello America.Los_Angeles America.Louisville America.Menominee America.Metlakatla America.New_York America.Nome America.North_Dakota.Beulah America.North_Dakota.Center America.North_Dakota.New_Salem America.Phoenix America.Sitka America.Yakutat Pacific.Honolulu|UY America.Montevideo|UZ Asia.Samarkand Asia.Tashkent|VA Europe.Vatican|VC America.St_Vincent|VE America.Caracas|VG America.Tortola|VI America.St_Thomas|VN Asia.Ho_Chi_Minh Asia.Saigon|VU Pacific.Efate|WF Pacific.Wallis|WS Pacific.Apia|YE Asia.Aden|YT Indian.Mayotte|ZA Africa.Johannesburg|ZM Africa.Lusaka|ZW Africa.Harare'.split('|').flatMap(line => {
+  const [country, ...zones] = line.split(' ');
+  return zones.map(zone => [zone, country]);
+}));
+const intl = type => {
+  try {
+    const names = new Intl.DisplayNames(['ru'], {type});
+    return code => { try { return names.of(code); } catch { return code; } };
+  } catch { return code => code; }
+};
+const countries = intl('region');
+const languages = intl('language');
+const SHORT = {US: 'США', AE: 'ОАЭ'};
+const countryName = zone => ZONES[zone] ? SHORT[ZONES[zone]] || countries(ZONES[zone]) : 'Не понять';
+const languageName = code => {
+  const name = code === 'none' ? 'не понять' : languages(code);
+  return name[0].toUpperCase() + name.slice(1);
+};
+
+/* ---------- Цифры: таблица «строка x день месяца», сутки по зимнему Белграду (UTC+1) ---------- */
+const months = new Map();
+const today = () => Math.floor((Date.now() + 36e5) / DAY);
+const date = day => new Date(day * DAY);
+const monthOf = day => date(day).getUTCFullYear() * 100 + date(day).getUTCMonth() + 1;
+const range = (from, to) => Array.from({length: to - from + 1}, (_, i) => from + i);
+const key = Number((/^#(\d{5,10})$/.exec(location.hash) || [])[1] || memory.get('fugames.pult'));
+
+async function load(month) {
+  const answer = await fetch(`${FOLDER}${month}:runQuery`, {
+    method: 'POST', credentials: 'omit', body: JSON.stringify({structuredQuery: {from: [{collectionId: 'rows'}], limit: key}}),
+  });
+  if (answer.status === 403) throw new Error('key');
+  if (!answer.ok) throw new Error('network');
+  const rows = {};
+  for (const {document: row} of await answer.json()) {
+    if (!row) continue;
+    const cells = {};
+    for (const [day, value] of Object.entries(row.fields || {})) cells[day] = Number(value.integerValue || 0);
+    rows[row.name.split('/').pop()] = {cells, last: Date.parse(row.updateTime)};
+  }
+  months.set(month, rows);
+}
+// Итог по строкам одного вида за выбранные дни: Map(имя -> сколько).
+function sum(kind, days) {
+  const totals = new Map();
+  for (const day of days) {
+    const cell = date(day).getUTCDate();
+    for (const [name, {cells}] of Object.entries(months.get(monthOf(day)) || {})) {
+      if (name.startsWith(kind + '~') && cells[cell]) totals.set(name.slice(2), (totals.get(name.slice(2)) || 0) + cells[cell]);
+    }
+  }
+  return totals;
+}
+const count = totals => [...totals.values()].reduce((a, b) => a + b, 0);
+function renamed(totals, name) {
+  const result = new Map();
+  for (const [k, n] of totals) result.set(name(k), (result.get(name(k)) || 0) + n);
+  return result;
+}
+
+/* ---------- Слова и числа ---------- */
+const number = n => n.toLocaleString('ru-RU');
+const plural = new Intl.PluralRules('ru');
+const words = (n, one, few, many) => `${number(n)} ${{one, few, many, other: few}[plural.select(n)]}`;
+const dayName = day => date(day).toLocaleDateString('ru-RU', {day: 'numeric', month: 'long', timeZone: 'UTC'});
+const weekday = day => date(day).toLocaleDateString('ru-RU', {weekday: 'short', timeZone: 'UTC'});
+const share = (part, all) => all ? `${Math.round(part / all * 100)} %` : '';
+function moment(time) {
+  const then = new Date(time), clock = then.toLocaleTimeString('ru-RU', {hour: '2-digit', minute: '2-digit'});
+  const days = Math.round((new Date().setHours(0, 0, 0, 0) - new Date(time).setHours(0, 0, 0, 0)) / DAY);
+  return days === 0 ? `в ${clock}` : days === 1 ? `вчера в ${clock}` : `${then.toLocaleDateString('ru-RU', {day: 'numeric', month: 'long'})} в ${clock}`;
+}
+
+/* ---------- Экран ---------- */
+const PERIODS = {today: 'Сегодня', yesterday: 'Вчера', week: '7 дней', month: '28 дней'};
+let period = 'today';
+let loadedAt = 0;
+function spans() {
+  const t = today();
+  return {today: [[t, t], [t - 1, t - 1]], yesterday: [[t - 1, t - 1], [t - 2, t - 2]], week: [[t - 6, t], [t - 13, t - 7]], month: [[t - 27, t], [t - 55, t - 28]]}[period]
+    .map(([from, to]) => range(from, to));
+}
+
+function draw() {
+  const [days, before] = spans();
+  const visits = count(sum('d', days));
+  const played = count(sum('s', days));
+
+  // Большие числа
+  const heads = $('heads');
+  heads.replaceChildren();
+  const figure = (label, value, note, className) => {
+    const box = make('div');
+    box.append(make('span', label, 'label'), make('b', value, className), make('small', note));
+    heads.append(box);
+  };
+  const hour = new Date(Date.now() + 36e5).getUTCHours();
+  let compare = '';
+  if (before[0] >= START) {
+    if (period === 'today') {
+      const byNow = [...sum('h', before)].filter(([h]) => Number(h) < hour).reduce((total, [, n]) => total + n, 0);
+      compare = hour ? `вчера к ${hour}:00 было ${number(byNow)}` : '';
+    } else {
+      compare = `${{yesterday: 'позавчера', week: 'неделей раньше', month: 'за 28 дней до того'}[period]} ${number(count(sum('d', before)))}`;
+    }
+  }
+  figure({today: 'Зашли сегодня', yesterday: 'Зашли вчера', week: 'Зашли за 7 дней', month: 'Зашли за 28 дней'}[period], number(visits), compare, 'hero-number');
+  figure('Нажали «играть» или «скачать»', number(played), played ? `это ${share(played, visits)} зашедших` : '', 'second');
+
+  // Последние события
+  const latest = kind => Math.max(0, ...[...months.values()].flatMap(rows => Object.entries(rows).filter(([name]) => name.startsWith(kind + '~')).map(([, row]) => row.last)));
+  const [lastVisit, lastPress] = [latest('d'), latest('s')];
+  $('live').textContent = [lastVisit && `Последний раз зашли ${moment(lastVisit)}`, lastPress && `нажали ${moment(lastPress)}`].filter(Boolean).join(', ') + (lastVisit ? '.' : '');
+
+  // График
+  const hours = days.length === 1;
+  let points;
+  if (hours) {
+    const seen = sum('h', days), pressed = sum('c', days);
+    points = range(0, 23).map(h => ({mark: h % 3 ? '' : String(h), name: `${dayName(days[0])}, с ${h}:00 до ${h + 1}:00`, seen: seen.get(String(h)) || 0, pressed: pressed.get(String(h)) || 0}));
+  } else {
+    points = days.map((day, i) => ({mark: days.length > 7 ? ((days.length - 1 - i) % 7 ? '' : date(day).toLocaleDateString('ru-RU', {day: 'numeric', month: 'short', timeZone: 'UTC'}).replace('.', '')) : `${weekday(day)} ${date(day).getUTCDate()}`,
+      name: `${dayName(day)}, ${weekday(day)}`, seen: count(sum('d', [day])), pressed: count(sum('s', [day]))}));
+  }
+  chart(points);
+  table(points, hours);
+
+  // Списки
+  const cards = $('cards');
+  cards.replaceChildren();
+  if (!visits && !sum('p', days).size) {
+    cards.append(make('p', period === 'today' ? 'Сегодня ещё никто не заходил. Как только кто-то откроет сайт, здесь появится, откуда он пришёл и куда нажал.' : 'За это время никто не заходил.', 'card message'));
+    cards.className = '';
+  } else {
+    cards.className = 'cards';
+    lists(days, visits);
+  }
+  $('when').textContent = `fugames.studio, обновлено ${moment(loadedAt)}, считаем с ${dayName(START)}`;
+  for (const button of $('periods').children) button.setAttribute('aria-pressed', String(button.dataset.period === period));
+}
+
+function lists(days, visits) {
+  const pressedFrom = {}, whereFrom = {};
+  for (const [name, n] of sum('s', days)) {
+    const cut = name.lastIndexOf('~'), source = sourceName(name.slice(0, cut)), place = PLACES[name.slice(cut + 1)] || name.slice(cut + 1);
+    pressedFrom[source] = (pressedFrom[source] || 0) + n;
+    (whereFrom[source] ||= {})[place] = (whereFrom[source][place] || 0) + n;
+  }
+  const sources = renamed(sum('f', days), sourceName);
+  for (const source of Object.keys(pressedFrom)) if (!sources.has(source)) sources.set(source, 0);
+  card('Откуда пришли и куда нажали', '', [...sources].map(([name, n]) => ({
+    name, n, pressed: Math.min(n, pressedFrom[name] || 0),
+    note: pressedFrom[name] ? `нажали ${number(pressedFrom[name])}: ${Object.entries(whereFrom[name]).sort((a, b) => b[1] - a[1]).map(([place, k]) => `${place} ${number(k)}`).join(', ')}` : SOURCE_NOTES[name],
+  })), 8);
+  const presses = [...sum('b', days)].map(([name, n]) => ({page: name.slice(0, name.indexOf('~')), target: name.slice(name.indexOf('~') + 1), n}));
+  const add = (list, name, n) => list.set(name, (list.get(name) || 0) + n);
+  const stores = new Map(), others = new Map();
+  for (const {page, target, n} of presses) {
+    if (OTHER[target]) add(others, OTHER[target], n);
+    else add(stores, (PLACES[target] || target) + (page === 'europe-at-war' ? '' : `, ${PAGES[page] || page}`), n);
+  }
+  card('Кнопки «играть» и «скачать»', 'без названия игры - «Европа в огне»', [...stores].map(([name, n]) => ({name, n, pressed: n})), 8);
+  card('Устройства', '', [...sum('d', days)].map(([name, n]) => ({name: DEVICES[name] || name, n})), 3, visits);
+  card('Страны', 'примерно, по часовому поясу', [...renamed(sum('g', days), countryName)].map(([name, n]) => ({name, n})), 7, visits);
+  card('Язык браузера', '', [...renamed(sum('l', days), languageName)].map(([name, n]) => ({name, n})), 6, visits);
+  card('Какие страницы открывали', '', [...renamed(sum('p', days), name => PAGES[name] || name)].map(([name, n]) => ({name, n})), 6);
+  card('Остальные кнопки', '', [...others].map(([name, n]) => ({name, n, pressed: n})), 8);
+}
+
+function chart(points) {
+  const box = $('chart');
+  const top = nice(Math.max(1, ...points.flatMap(point => [point.seen, point.pressed])));
+  const ticks = make('div', undefined, 'ticks');
+  const plot = make('div', undefined, 'plot');
+  ticks.append(make('i', number(top)));
+  for (const value of top % 2 ? [0, top] : [0, top / 2, top]) {
+    const tick = make('span', number(value));
+    tick.style.bottom = `${value / top * 100}%`;
+    ticks.append(tick);
+    if (value) {
+      const line = make('hr');
+      line.style.bottom = `${value / top * 100}%`;
+      plot.append(line);
+    }
+  }
+  const tip = make('div', undefined, 'tip');
+  tip.hidden = true;
+  points.forEach((point, i) => {
+    const column = make('button', undefined, 'col');
+    column.type = 'button';
+    column.setAttribute('aria-label', `${point.name}: зашли ${point.seen}, нажали ${point.pressed}`);
+    for (const [n, className] of [[point.seen - point.pressed, ''], [point.pressed, 'is-pressed']]) {
+      if (n <= 0) continue;
+      const part = make('i', undefined, className);
+      part.style.height = `max(3px, ${n / top * 100}%)`;
+      column.append(part);
+    }
+    const show = () => {
+      tip.replaceChildren(make('strong', `Зашли ${number(point.seen)}, нажали ${number(point.pressed)}`), make('span', point.name));
+      tip.hidden = false;
+      const half = tip.offsetWidth / 2, middle = (i + .5) / points.length * plot.offsetWidth;
+      tip.style.left = `${Math.max(half, Math.min(plot.offsetWidth - half, middle))}px`;
+    };
+    column.addEventListener('pointerenter', show);
+    column.addEventListener('focus', show);
+    column.addEventListener('click', show);
+    column.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') tip.hidden = true; });
+    column.addEventListener('blur', () => { tip.hidden = true; });
+    plot.append(column);
+  });
+  plot.append(tip);
+  const marks = make('div', undefined, 'xs');
+  marks.append(...points.map(point => make('span', point.mark)));
+  box.replaceChildren(ticks, plot, marks);
+}
+function nice(n) {
+  const scale = 10 ** Math.floor(Math.log10(n));
+  return [1, 2, 4, 6, 8, 10].map(step => step * scale).find(step => step >= n);
+}
+function table(points, hours) {
+  const box = $('numbers').querySelector('table');
+  const head = make('tr');
+  head.append(...[hours ? 'Час' : 'День', 'Зашли', 'Нажали'].map(text => make('th', text)));
+  const body = points.filter(point => point.seen || point.pressed).map(point => {
+    const row = make('tr');
+    row.append(make('th', point.name.replace(/^.*?, с /, 'с ')), make('td', number(point.seen)), make('td', number(point.pressed)));
+    return row;
+  });
+  const thead = make('thead'), tbody = make('tbody');
+  thead.append(head);
+  tbody.append(...body);
+  box.replaceChildren(thead, tbody);
+  $('numbers').hidden = !body.length;
+}
+function card(title, note, rows, limit, whole) {
+  rows.sort((a, b) => b.n - a.n || (b.pressed || 0) - (a.pressed || 0) || a.name.localeCompare(b.name, 'ru'));
+  const box = make('section', undefined, 'card');
+  box.append(make('h2', title));
+  if (note) box.append(make('p', note));
+  if (!rows.length) {
+    box.append(make('p', 'Пока пусто.', 'empty'));
+    $('cards').append(box);
+    return;
+  }
+  const most = Math.max(...rows.map(row => row.n), 1);
+  const list = make('ol', undefined, 'rows');
+  const line = row => {
+    const item = make('li'), head = make('div'), bar = make('span', undefined, 'bar');
+    head.append(make('strong', row.name), make('em', number(row.n)));
+    if (whole) head.append(make('span', share(row.n, whole), 'share'));
+    const pressed = row.pressed || 0;
+    for (const [n, className] of [[pressed, 'is-pressed'], [row.n - pressed, '']]) {
+      if (!n) continue;
+      const part = make('i', undefined, className);
+      part.style.width = `${n / most * 100}%`;
+      bar.append(part);
+    }
+    item.append(head, bar);
+    if (row.note) item.append(make('small', row.note));
+    return item;
+  };
+  list.append(...rows.slice(0, limit).map(line));
+  box.append(list);
+  if (rows.length > limit) {
+    const more = make('button', `Показать ещё ${number(rows.length - limit)}`, 'all');
+    more.type = 'button';
+    more.addEventListener('click', () => { list.append(...rows.slice(limit).map(line)); more.remove(); });
+    box.append(more);
+  }
+  $('cards').append(box);
+}
+
+function say(text) {
+  $('message').textContent = text;
+  $('message').hidden = !text;
+}
+let busy = false;
+async function refresh() {
+  if (busy) return;
+  busy = true;
+  $('board').classList.add('is-loading');
+  try {
+    const needed = [...new Set(spans().flat().map(monthOf))];
+    const now = monthOf(today());
+    // Прошлые месяцы уже не меняются, их хватает прочитать один раз. Первый день месяца читаем и вчерашний.
+    await Promise.all(needed.filter(month => !months.has(month) || month === now || month === monthOf(today() - 1)).map(load));
+    loadedAt = Date.now();
+    memory.set('fugames.pult', String(key));
+    say('');
+    $('board').hidden = $('periods').hidden = $('refresh').hidden = false;
+    draw();
+  } catch (error) {
+    if (error.message === 'key') {
+      memory.set('fugames.pult', null);
+      $('board').hidden = $('periods').hidden = true;
+      say('Ссылка не подошла. Открой пульт по своей ссылке целиком, вместе с числом после решётки.');
+    } else {
+      $('refresh').hidden = false;
+      say('Не получилось достучаться до базы. Проверь интернет и нажми «Обновить».');
+    }
+  }
+  $('board').classList.remove('is-loading');
+  busy = false;
+}
+const ready = () => spans().flat().every(day => months.has(monthOf(day)));
+
+for (const [name, text] of Object.entries(PERIODS)) {
+  const button = make('button', text);
+  button.type = 'button';
+  button.dataset.period = name;
+  button.addEventListener('click', () => {
+    period = name;
+    if (ready()) draw();
+    else refresh().then(() => { if (!ready()) refresh(); });
+  });
+  $('periods').append(button);
+}
+$('refresh').addEventListener('click', refresh);
+const me = $('me');
+me.checked = memory.get('fugames.no-count') === '1';
+me.addEventListener('change', () => memory.set('fugames.no-count', me.checked ? '1' : null));
+document.addEventListener('visibilitychange', () => { if (!document.hidden && key && Date.now() - loadedAt > 6e4) refresh(); });
+setInterval(() => { if (!document.hidden && key) refresh(); }, 3e5);
+
+addEventListener('hashchange', () => location.reload());
+if (key) refresh();
+else say('Здесь цифры студии. Они открываются только по личной ссылке.');
+</script>
+</body>
+</html>

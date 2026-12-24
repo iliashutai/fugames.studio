@@ -10,14 +10,16 @@ site.06: Estatísticas opcionais do site
 site.07: Com a sua permissão, o Google Analytics 4 mede visualizações de página, rolagem e cliques em links para outros sites. O Google recebe os URLs da página e da página de origem, informações do navegador e do dispositivo, identificadores de cookies e informações técnicas de rede para gerar relatórios. Usamos esses relatórios para entender o interesse pelos nossos jogos e melhorar este site. A personalização de publicidade e o Google Signals estão desativados na tag do site.
 site.08: Sua escolha e os cookies
 site.09: O Google Analytics só é carregado depois que você permite. Se você recusar, as estatísticas opcionais continuam desligadas. Guardamos sua escolha no armazenamento local deste dispositivo por 180 dias. Se você permitir as estatísticas, o Google usa cookies de estatísticas, configurados para expirar após 180 dias e renovados nas visitas. Você pode mudar sua escolha em “Opções de estatísticas”, no rodapé. Retirar o consentimento remove os cookies de estatísticas deste site e interrompe a coleta a partir daí; isso não apaga os dados já recebidos pelo Google.
-site.10: Hospedagem
-site.11: O provedor de hospedagem pode tratar informações técnicas das solicitações, como endereços IP e registros do servidor, para fornecer o site e mantê-lo seguro.
-site.12: Plataformas externas
-site.13: Os links para lojas de jogos, plataformas de jogos de navegador, redes sociais e o portfólio do desenvolvedor levam você a outros sites. As políticas próprias desses sites se aplicam quando você os visita ou joga um jogo.
-site.14: Contato
-site.15: Se você nos enviar um e-mail, as informações enviadas são usadas para atender à sua solicitação. Para perguntas sobre a privacidade do site, escreva para {mail}.
-site.16: [[Como o Google usa informações de sites que utilizam seus serviços]]
-site.17: Última atualização: 21 de outubro de 2026.
+site.10: Nosso próprio contador de visitas
+site.11: À parte, o site soma os próprios totais diários: quantas vezes uma página foi aberta, de qual site ou vídeo as pessoas vieram, quais botões apertaram, o tipo de dispositivo, o idioma do navegador e o fuso horário, pelo qual estimamos o país. O contador não usa cookies, não guarda nada no seu dispositivo e não atribui nenhum identificador a você, portanto os totais não permitem chegar até você. Eles ficam no Google Firebase. Quando o navegador envia uma contagem, o Google recebe seu endereço IP e informações técnicas de rede, como em qualquer solicitação na internet; nossos totais não incluem esses dados.
+site.12: Hospedagem
+site.13: O provedor de hospedagem pode tratar informações técnicas das solicitações, como endereços IP e registros do servidor, para fornecer o site e mantê-lo seguro.
+site.14: Plataformas externas
+site.15: Os links para lojas de jogos, plataformas de jogos de navegador, redes sociais e o portfólio do desenvolvedor levam você a outros sites. As políticas próprias desses sites se aplicam quando você os visita ou joga um jogo.
+site.16: Contato
+site.17: Se você nos enviar um e-mail, as informações enviadas são usadas para atender à sua solicitação. Para perguntas sobre a privacidade do site, escreva para {mail}.
+site.18: [[Como o Google usa informações de sites que utilizam seus serviços]]
+site.19: Última atualização: 24 de dezembro de 2026.
 priv.title: Europe at War - Política de privacidade
 priv.desc: Quais dados Europe at War usa, por quê e como controlá-los ou excluí-los: login no Google Play Games, jogos salvos, compras, anúncios e estatísticas.
 priv.back: Voltar para Europe at War

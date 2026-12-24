@@ -10,14 +10,16 @@ site.06: Optional website analytics
 site.07: With your permission, Google Analytics 4 measures page views, scrolling and clicks on links to other websites. Google receives page and referrer URLs, browser and device information, cookie identifiers and technical network information to produce reports. We use these reports to understand interest in our games and improve this website. Advertising personalization and Google signals are disabled in the website tag.
 site.08: Your choice and cookies
 site.09: Google Analytics is loaded only after you allow it. Declining leaves optional analytics off. We save your choice in local storage on this device for 180 days. If you allow analytics, Google uses analytics cookies, configured to expire after 180 days and refreshed on visits. You can change your choice using Analytics choices in the footer. Withdrawing consent removes this website’s analytics cookies and stops further collection; it does not erase data already received by Google.
-site.10: Hosting
-site.11: The hosting provider may process technical request information, such as IP addresses and server logs, to deliver and secure the website.
-site.12: External platforms
-site.13: Links to game stores, browser game platforms, social networks and the developer’s portfolio take you to other websites. Their own policies apply when you visit them or play a game.
-site.14: Contact
-site.15: If you email us, the information you send is used to handle your request. For website privacy questions, contact {mail}.
-site.16: [[How Google uses information from sites that use its services]]
-site.17: Last updated: 21 October 2026.
+site.10: Our own visit counter
+site.11: Separately, the site adds up its own daily totals: how many times a page was opened, which website or video people came from, which buttons they pressed, the type of device, the browser language and the time zone, from which we estimate the country. The counter does not use cookies, stores nothing on your device and does not give you an identifier, so the totals cannot be traced back to you. They are kept in Google Firebase. When your browser sends a count, Google receives your IP address and technical network information, as with any request on the internet; our totals do not include them.
+site.12: Hosting
+site.13: The hosting provider may process technical request information, such as IP addresses and server logs, to deliver and secure the website.
+site.14: External platforms
+site.15: Links to game stores, browser game platforms, social networks and the developer’s portfolio take you to other websites. Their own policies apply when you visit them or play a game.
+site.16: Contact
+site.17: If you email us, the information you send is used to handle your request. For website privacy questions, contact {mail}.
+site.18: [[How Google uses information from sites that use its services]]
+site.19: Last updated: 24 December 2026.
 priv.title: Europe at War - Privacy Policy
 priv.desc: What data Europe at War uses, why, and how to control or delete it: Google Play Games sign-in, saved games, purchases, ads and analytics.
 priv.back: Back to Europe at War

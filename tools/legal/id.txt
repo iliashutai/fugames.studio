@@ -10,14 +10,16 @@ site.06: Statistik situs web opsional
 site.07: Dengan izin Anda, Google Analytics 4 mengukur tampilan halaman, pengguliran, dan klik pada tautan ke situs web lain. Google menerima URL halaman dan URL perujuk, informasi browser dan perangkat, pengenal cookie, serta informasi teknis jaringan untuk membuat laporan. Kami menggunakan laporan ini untuk memahami minat terhadap game kami dan memperbaiki situs web ini. Personalisasi iklan dan Google Signals dinonaktifkan di tag situs web.
 site.08: Pilihan Anda dan cookie
 site.09: Google Analytics hanya dimuat setelah Anda mengizinkannya. Jika Anda menolak, statistik opsional tetap mati. Kami menyimpan pilihan Anda di penyimpanan lokal pada perangkat ini selama 180 hari. Jika Anda mengizinkan statistik, Google menggunakan cookie statistik, yang diatur agar kedaluwarsa setelah 180 hari dan diperbarui saat ada kunjungan. Anda dapat mengubah pilihan melalui “Pilihan statistik” di bagian bawah halaman. Menarik persetujuan akan menghapus cookie statistik situs web ini dan menghentikan pengumpulan selanjutnya; tindakan ini tidak menghapus data yang sudah diterima Google.
-site.10: Hosting
-site.11: Penyedia hosting dapat memproses informasi teknis permintaan, seperti alamat IP dan log server, untuk menyajikan dan mengamankan situs web.
-site.12: Platform eksternal
-site.13: Tautan ke toko game, platform game browser, jejaring sosial, dan portofolio pengembang membawa Anda ke situs web lain. Kebijakan mereka sendiri berlaku saat Anda mengunjunginya atau memainkan game.
-site.14: Kontak
-site.15: Jika Anda mengirim email kepada kami, informasi yang Anda kirim digunakan untuk menangani permintaan Anda. Untuk pertanyaan tentang privasi situs web, hubungi {mail}.
-site.16: [[Cara Google menggunakan informasi dari situs yang menggunakan layanannya]]
-site.17: Terakhir diperbarui: 21 Oktober 2026.
+site.10: Penghitung kunjungan kami sendiri
+site.11: Secara terpisah, situs ini menjumlahkan total hariannya sendiri: berapa kali sebuah halaman dibuka, dari situs web atau video mana orang datang, tombol apa yang mereka tekan, jenis perangkat, bahasa browser, dan zona waktu, yang kami gunakan untuk memperkirakan negara. Penghitung ini tidak menggunakan cookie, tidak menyimpan apa pun di perangkat Anda, dan tidak memberi Anda pengenal apa pun, sehingga total tersebut tidak dapat ditelusuri kembali ke Anda. Total disimpan di Google Firebase. Saat browser Anda mengirim hitungan, Google menerima alamat IP dan informasi teknis jaringan Anda, seperti pada setiap permintaan di internet; total kami tidak memuatnya.
+site.12: Hosting
+site.13: Penyedia hosting dapat memproses informasi teknis permintaan, seperti alamat IP dan log server, untuk menyajikan dan mengamankan situs web.
+site.14: Platform eksternal
+site.15: Tautan ke toko game, platform game browser, jejaring sosial, dan portofolio pengembang membawa Anda ke situs web lain. Kebijakan mereka sendiri berlaku saat Anda mengunjunginya atau memainkan game.
+site.16: Kontak
+site.17: Jika Anda mengirim email kepada kami, informasi yang Anda kirim digunakan untuk menangani permintaan Anda. Untuk pertanyaan tentang privasi situs web, hubungi {mail}.
+site.18: [[Cara Google menggunakan informasi dari situs yang menggunakan layanannya]]
+site.19: Terakhir diperbarui: 24 Desember 2026.
 priv.title: Europe at War - Kebijakan privasi
 priv.desc: Data apa yang digunakan Europe at War, alasannya, dan cara mengontrol atau menghapusnya: login Google Play Game, game tersimpan, pembelian, iklan, dan statistik.
 priv.back: Kembali ke Europe at War

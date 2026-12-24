@@ -20,7 +20,7 @@ from site_texts_games_2 import GAMES as FOURTH
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://fugames.studio"
-VERSION = "2212c"
+VERSION = "2412a"
 NAMES = {
     "en": "English", "ru": "Русский", "de": "Deutsch", "es": "Español", "fr": "Français", "it": "Italiano",
     "pt": "Português", "tr": "Türkçe", "id": "Bahasa Indonesia", "ar": "العربية", "hi": "हिन्दी",
@@ -41,21 +41,26 @@ OTHERS = {
 }
 LEGAL = {page: name for name, page in legal_pages.PAGES.items()}
 PAGES = (HOME, GAME, *OTHERS, *LEGAL, LOST)
+# Имя страницы для счётчика (assets/pult.js), на пульте оно переводится обратно в название.
+COUNTED = {HOME: "home", LOST: "404", "/privacy/": "site-privacy", "/games/europe-at-war/privacy/": "game-privacy",
+           "/games/europe-at-war/terms/": "game-terms", **{page: page.split("/")[2] for page in (GAME, *OTHERS)}}
 
 # Человек пришёл извне на английскую страницу, а браузер у него на другом языке: открываем его язык.
 # Переход внутри сайта не трогаем, иначе английский нельзя было бы выбрать в меню.
+# fu_from - откуда пришёл человек: на новой странице браузер этого уже не скажет. Счётчик прочтёт и уберёт из адреса.
 REDIRECT = (
     "<script data-language-choice>if(!document.referrer.startsWith(location.origin+'/')){"
     "const l=(navigator.languages||[navigator.language||'']).map(t=>t.toLowerCase().split('-')[0])"
     f".find(t=>'{' '.join(NAMES)}'.split(' ').includes(t));"
-    "if(l&&l!=='en')location.replace('/'+l+location.pathname+location.search+location.hash)}</script>"
+    "if(l&&l!=='en'){window.fuLeaving=1;location.replace('/'+l+location.pathname+location.search+(location.search?'&':'?')"
+    "+'fu_from='+(document.referrer.split('/')[2]||'')+location.hash)}}</script>"
 )
 # Несуществующий адрес: язык берём из адреса (/de/...), иначе из браузера.
 LOST_REDIRECT = (
     f"<script data-language-choice>{{const a='{' '.join(NAMES)}'.split(' '),p=location.pathname.split('/')[1],"
     "l=a.includes(p)?p:document.referrer.startsWith(location.origin+'/')?'en':"
     "(navigator.languages||[navigator.language||'']).map(t=>t.toLowerCase().split('-')[0]).find(t=>a.includes(t));"
-    "if(l&&l!=='en')location.replace('/'+l+'/404.html')}</script>"
+    "if(l&&l!=='en'){window.fuLeaving=1;location.replace('/'+l+'/404.html?fu_from='+(document.referrer.split('/')[2]||''))}}</script>"
 )
 GLOBE = (
     '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">'
@@ -95,7 +100,7 @@ def between(text, start, end, new):
 
 
 def shared(text, lang, page, label):
-    """Общее для всех 14 языков: hreflang, меню языков, стили."""
+    """Общее для всех 14 языков: hreflang, меню языков, стили, счётчик."""
     links = "".join(f'<link rel="alternate" hreflang="{x}" href="{SITE}{address(x, page)}">' for x in NAMES)
     links += f'<link rel="alternate" hreflang="x-default" href="{SITE}{page}">'
     text = re.sub(r'(<link rel="alternate" hreflang="[^"]+" href="[^"]+">)+', links, text, count=1)
@@ -115,6 +120,9 @@ def shared(text, lang, page, label):
         raise SystemExit(f"Нет меню языков: {lang} {page}")
     text = re.sub(r'<link rel="stylesheet" href="/assets/languages\.css[^"]*">', "", text)
     text = swap(text, "</head>", f'<link rel="stylesheet" href="/assets/languages.css?v={VERSION}"></head>', 1)
+    text = re.sub(r"<script src=\"/assets/pult\.js[^>]*></script>", "", text)
+    text = swap(text, '<script src="/assets/site.js" defer></script>',
+                f'<script src="/assets/pult.js?v={VERSION}" data-page="{COUNTED[page]}" defer></script><script src="/assets/site.js" defer></script>', 1)
     return re.sub(r"(/assets/eaw-start\.(?:js|css))\?v=\w+", rf"\1?v={VERSION}", text)
 
 

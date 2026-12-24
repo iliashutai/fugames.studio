@@ -10,14 +10,16 @@ site.06: İsteğe bağlı site istatistikleri
 site.07: İzin verirsen Google Analytics 4 sayfa görüntülemelerini, sayfa kaydırmayı ve başka sitelere giden bağlantılara yapılan tıklamaları ölçer. Google, rapor oluşturmak için sayfa ve yönlendiren sayfa URL'lerini, tarayıcı ve cihaz bilgilerini, çerez tanımlayıcılarını ve teknik ağ bilgilerini alır. Bu raporları, oyunlarımıza gösterilen ilgiyi anlamak ve bu siteyi geliştirmek için kullanırız. Sitenin etiketinde reklam kişiselleştirme ve Google sinyalleri devre dışıdır.
 site.08: Seçimin ve çerezler
 site.09: Google Analytics yalnızca sen izin verdikten sonra yüklenir. Reddedersen isteğe bağlı istatistikler kapalı kalır. Seçimini bu cihazın yerel depolama alanında 180 gün saklarız. İstatistiklere izin verirsen Google, süresi 180 gün sonra dolacak şekilde ayarlanmış ve ziyaretlerde yenilenen istatistik çerezleri kullanır. Seçimini sayfanın en altındaki "İstatistik tercihleri" ile değiştirebilirsin. İzni geri çekmek bu sitenin istatistik çerezlerini kaldırır ve veri toplamanın devam etmesini durdurur; Google'ın daha önce aldığı verileri silmez.
-site.10: Barındırma
-site.11: Barındırma sağlayıcısı, siteyi sunmak ve güvenliğini sağlamak için IP adresleri ve sunucu günlükleri gibi teknik istek bilgilerini işleyebilir.
-site.12: Harici platformlar
-site.13: Oyun mağazalarına, tarayıcı oyunu platformlarına, sosyal ağlara ve geliştiricinin portfolyosuna giden bağlantılar seni başka sitelere götürür. Bu siteleri ziyaret ettiğinde veya bir oyun oynadığında onların kendi politikaları geçerlidir.
-site.14: İletişim
-site.15: Bize e-posta gönderirsen, gönderdiğin bilgiler talebinle ilgilenmek için kullanılır. Site gizliliğiyle ilgili soruların için {mail} adresine yaz.
-site.16: [[Google, hizmetlerini kullanan sitelerden gelen bilgileri nasıl kullanır]]
-site.17: Son güncelleme: 21 Ekim 2026.
+site.10: Kendi ziyaret sayacımız
+site.11: Bundan ayrı olarak site kendi günlük toplamlarını tutar: bir sayfanın kaç kez açıldığını, insanların hangi siteden veya videodan geldiğini, hangi düğmelere bastığını, cihaz türünü, tarayıcı dilini ve ülkeyi tahmin etmemizi sağlayan saat dilimini sayar. Sayaç çerez kullanmaz, cihazında hiçbir şey saklamaz ve sana bir kimlik atamaz; bu yüzden toplamlardan sana ulaşılamaz. Toplamlar Google Firebase'de tutulur. Tarayıcın bir sayım gönderdiğinde Google, internetteki her istekte olduğu gibi IP adresini ve teknik ağ bilgilerini alır; toplamlarımızda bunlar yer almaz.
+site.12: Barındırma
+site.13: Barındırma sağlayıcısı, siteyi sunmak ve güvenliğini sağlamak için IP adresleri ve sunucu günlükleri gibi teknik istek bilgilerini işleyebilir.
+site.14: Harici platformlar
+site.15: Oyun mağazalarına, tarayıcı oyunu platformlarına, sosyal ağlara ve geliştiricinin portfolyosuna giden bağlantılar seni başka sitelere götürür. Bu siteleri ziyaret ettiğinde veya bir oyun oynadığında onların kendi politikaları geçerlidir.
+site.16: İletişim
+site.17: Bize e-posta gönderirsen, gönderdiğin bilgiler talebinle ilgilenmek için kullanılır. Site gizliliğiyle ilgili soruların için {mail} adresine yaz.
+site.18: [[Google, hizmetlerini kullanan sitelerden gelen bilgileri nasıl kullanır]]
+site.19: Son güncelleme: 24 Aralık 2026.
 priv.title: Europe at War - Gizlilik politikası
 priv.desc: Europe at War hangi verileri neden kullanır, bunları nasıl kontrol eder veya silersin: Google Play Games girişi, oyun kayıtları, satın alımlar, reklamlar ve istatistikler.
 priv.back: Europe at War sayfasına dön
