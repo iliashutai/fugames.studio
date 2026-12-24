@@ -48,33 +48,35 @@ priv.22: Ihre Zahlungsdaten geben Sie auf der Zahlungsseite von Robokassa oder i
 priv.23: [[Kaufbedingungen für Robokassa (auf Russisch)]].
 priv.24: Werbung
 priv.25: Das Spiel zeigt über Unity Ads und Google AdMob Werbung, darunter optionale Werbung mit Belohnung. Diese Dienste können die Werbe-ID Ihres Geräts, die IP-Adresse, Geräte- und App-Informationen sowie Interaktionen mit Werbung verwenden, um Werbung anzuzeigen, zu begrenzen und zu messen und um Betrug zu verhindern. Im EWR, im Vereinigten Königreich und in der Schweiz wird Werbung nur mit Ihrer Einwilligung personalisiert: Das Spiel fragt in einem separaten Fenster danach, und Sie können Ihre Antwort in den Spieleinstellungen ändern. Anderswo kann Werbung personalisiert werden, soweit das Gesetz es erlaubt. In den Android-Einstellungen können Sie Ihre Werbe-ID zurücksetzen oder löschen oder personalisierte Werbung ausschalten. Das Datenschutzsymbol auf einer Unity-Werbung öffnet die eigenen Datenschutzoptionen von Unity.
-priv.26: Analyse und Benachrichtigungen
-priv.27: Wir verwenden Google Analytics for Firebase, um zu verstehen, wie das Spiel gespielt wird, zum Beispiel anhand von Spielereignissen, Sitzungsdauer, Gerätemodell, Android- und App-Version und ungefährem Land. Firebase Cloud Messaging stellt die Benachrichtigungen des Spiels zu. Sie können Benachrichtigungen in den Android-Einstellungen ausschalten.
-priv.28: In den Browserversionen kann das Spiel Spielereignisse, etwa Beginn und Ende einer Partie, abgeschlossene Lektionen und Besuche im Shop, an den Analysezähler der Plattform senden. Ihren Namen, Ihre Spieler-ID oder Ihren Spielstand fügt es ihnen nicht hinzu.
-priv.29: Was wir nicht erfassen
-priv.30: Das Spiel erfasst weder den genauen Standort noch Kontakte, Fotos, Dateien oder Mikrofon- oder Kameradaten. Wir verkaufen keine personenbezogenen Daten.
-priv.31: Warum wir Daten verwenden dürfen
-priv.32: Soweit das Gesetz eine Rechtsgrundlage verlangt, zum Beispiel in der EU, im Vereinigten Königreich und in Serbien: Daten zu Spielkonto, Spielständen und Käufen verwenden wir, um das von Ihnen gewünschte Spiel bereitzustellen; Analyse, Betrugsprävention und ein stabiler Betrieb des Spiels sind unsere berechtigten Interessen; personalisierte Werbung im EWR, im Vereinigten Königreich und in der Schweiz beruht auf Ihrer Einwilligung, die Sie jederzeit widerrufen können.
-priv.33: Wo Daten gespeichert und wie sie geschützt werden
-priv.34: Die Daten auf unserem Server werden in Rechenzentren von Google Cloud (Firebase) gespeichert. Google kann sie gemäß seinen Datenverarbeitungsbedingungen in anderen Ländern verarbeiten, auch in den Vereinigten Staaten. Die App kommuniziert mit Google und mit unserem Server nur über verschlüsselte Verbindungen, Käufe und Belohnungen werden auf dem Server geprüft, bevor etwas gewährt wird, und nur der Entwickler hat Zugriff auf die Serverdaten.
-priv.35: Kinder
-priv.36: Das Spiel richtet sich nicht an Kinder unter 13 Jahren, und wir erfassen nicht wissentlich ihre personenbezogenen Daten. Wenn Sie glauben, dass ein Kind uns personenbezogene Daten übermittelt hat, kontaktieren Sie uns, und wir löschen sie.
-priv.37: Aufbewahrung und Löschung Ihrer Daten
-priv.38: Wir bewahren die Daten Ihres Spielkontos auf, solange Sie spielen, und für eine angemessene Zeit danach, damit Käufe wiederhergestellt werden können. Um Ihre Daten löschen zu lassen, schreiben Sie eine E-Mail an {mail} mit dem Betreff „Europe at War - data deletion request“ und geben Sie Ihren Anzeigenamen bei Play Spiele an. Wir löschen die Daten innerhalb von 30 Tagen. Damit werden die auf unserem Server gespeicherten Käufe und Fortschritte entfernt. Wenn Sie das Spiel deinstallieren, endet jede Datenerfassung durch die App.
-priv.39: Der Verkäufer kann Unterlagen zu Robokassa-Bestellungen aufbewahren, nachdem Sie Ihr Spielkonto gelöscht haben. Der Verkäufer bewahrt diese Unterlagen so lange auf, wie es nötig ist, um Käufe zu liefern oder wiederherzustellen, Erstattungen zu bearbeiten und die Rechte beider Parteien zu schützen, sowie für die Dauer etwaiger zwingender Aufbewahrungsfristen. Um Auskunft, Berichtigung oder Löschung zu verlangen, schreiben Sie an {mail}.
-priv.40: Ihre Rechte
-priv.41: Sie können von uns verlangen, dass wir Ihnen eine Kopie Ihrer Daten geben, sie berichtigen oder löschen oder sie nicht mehr verwenden, und Sie können Ihre Einwilligung in personalisierte Werbung jederzeit widerrufen. Schreiben Sie an {mail}; wir antworten innerhalb von 30 Tagen. Sie können sich auch bei Ihrer Datenschutzbehörde beschweren; in Serbien ist das der Beauftragte für Informationen von öffentlicher Bedeutung und den Schutz personenbezogener Daten.
-priv.42: Dienste, die wir nutzen
-priv.43: Diese Dienste verarbeiten Daten nach ihren eigenen Richtlinien:
-priv.44: [[Datenschutzerklärung von Google]]
-priv.45: [[Google Play-Spieldienste]]
-priv.46: [[Google AdMob und Partnerwebsites]]
-priv.47: [[Datenschutzerklärung von Unity Ads für Spieler]]
-priv.48: [[Datenschutz und Sicherheit bei Firebase]]
-priv.49: [[Robokassa]]
-priv.50: Änderungen dieser Datenschutzerklärung
-priv.51: Wir aktualisieren diese Seite, wenn sich der Umgang des Spiels mit Daten ändert. Das Datum unten zeigt die aktuelle Fassung.
-priv.52: Gültig ab: 17. Dezember 2026.
+priv.26: Wir werben auch selbst für das Spiel, auf Facebook und Instagram. Um zu erfahren, welche Werbung Spieler bringt, teilt die Google-Play-Version (1.6.11+) Meta mit, dass das Spiel installiert und geöffnet wurde, aber nur auf Telefonen in den Vereinigten Staaten. Meta erhält Ihre Werbe-ID, die IP-Adresse, Geräte- und App-Informationen und die Zeit, in der das Spiel geöffnet war, aber niemals Ihren Namen, Ihre Spielstände oder Ihre Käufe. In anderen Ländern sendet das Spiel nichts an Meta. Ihre Werbe-ID können Sie in den Android-Einstellungen zurücksetzen oder löschen.
+priv.27: Analyse und Benachrichtigungen
+priv.28: Wir verwenden Google Analytics for Firebase, um zu verstehen, wie das Spiel gespielt wird, zum Beispiel anhand von Spielereignissen, Sitzungsdauer, Gerätemodell, Android- und App-Version und ungefährem Land. Firebase Cloud Messaging stellt die Benachrichtigungen des Spiels zu. Sie können Benachrichtigungen in den Android-Einstellungen ausschalten.
+priv.29: In den Browserversionen kann das Spiel Spielereignisse, etwa Beginn und Ende einer Partie, abgeschlossene Lektionen und Besuche im Shop, an den Analysezähler der Plattform senden. Ihren Namen, Ihre Spieler-ID oder Ihren Spielstand fügt es ihnen nicht hinzu.
+priv.30: Was wir nicht erfassen
+priv.31: Das Spiel erfasst weder den genauen Standort noch Kontakte, Fotos, Dateien oder Mikrofon- oder Kameradaten. Wir verkaufen keine personenbezogenen Daten.
+priv.32: Warum wir Daten verwenden dürfen
+priv.33: Soweit das Gesetz eine Rechtsgrundlage verlangt, zum Beispiel in der EU, im Vereinigten Königreich und in Serbien: Daten zu Spielkonto, Spielständen und Käufen verwenden wir, um das von Ihnen gewünschte Spiel bereitzustellen; Analyse, Betrugsprävention und ein stabiler Betrieb des Spiels sind unsere berechtigten Interessen; personalisierte Werbung im EWR, im Vereinigten Königreich und in der Schweiz beruht auf Ihrer Einwilligung, die Sie jederzeit widerrufen können.
+priv.34: Wo Daten gespeichert und wie sie geschützt werden
+priv.35: Die Daten auf unserem Server werden in Rechenzentren von Google Cloud (Firebase) gespeichert. Google kann sie gemäß seinen Datenverarbeitungsbedingungen in anderen Ländern verarbeiten, auch in den Vereinigten Staaten. Die App kommuniziert mit Google und mit unserem Server nur über verschlüsselte Verbindungen, Käufe und Belohnungen werden auf dem Server geprüft, bevor etwas gewährt wird, und nur der Entwickler hat Zugriff auf die Serverdaten.
+priv.36: Kinder
+priv.37: Das Spiel richtet sich nicht an Kinder unter 13 Jahren, und wir erfassen nicht wissentlich ihre personenbezogenen Daten. Wenn Sie glauben, dass ein Kind uns personenbezogene Daten übermittelt hat, kontaktieren Sie uns, und wir löschen sie.
+priv.38: Aufbewahrung und Löschung Ihrer Daten
+priv.39: Wir bewahren die Daten Ihres Spielkontos auf, solange Sie spielen, und für eine angemessene Zeit danach, damit Käufe wiederhergestellt werden können. Um Ihre Daten löschen zu lassen, schreiben Sie eine E-Mail an {mail} mit dem Betreff „Europe at War - data deletion request“ und geben Sie Ihren Anzeigenamen bei Play Spiele an. Wir löschen die Daten innerhalb von 30 Tagen. Damit werden die auf unserem Server gespeicherten Käufe und Fortschritte entfernt. Wenn Sie das Spiel deinstallieren, endet jede Datenerfassung durch die App.
+priv.40: Der Verkäufer kann Unterlagen zu Robokassa-Bestellungen aufbewahren, nachdem Sie Ihr Spielkonto gelöscht haben. Der Verkäufer bewahrt diese Unterlagen so lange auf, wie es nötig ist, um Käufe zu liefern oder wiederherzustellen, Erstattungen zu bearbeiten und die Rechte beider Parteien zu schützen, sowie für die Dauer etwaiger zwingender Aufbewahrungsfristen. Um Auskunft, Berichtigung oder Löschung zu verlangen, schreiben Sie an {mail}.
+priv.41: Ihre Rechte
+priv.42: Sie können von uns verlangen, dass wir Ihnen eine Kopie Ihrer Daten geben, sie berichtigen oder löschen oder sie nicht mehr verwenden, und Sie können Ihre Einwilligung in personalisierte Werbung jederzeit widerrufen. Schreiben Sie an {mail}; wir antworten innerhalb von 30 Tagen. Sie können sich auch bei Ihrer Datenschutzbehörde beschweren; in Serbien ist das der Beauftragte für Informationen von öffentlicher Bedeutung und den Schutz personenbezogener Daten.
+priv.43: Dienste, die wir nutzen
+priv.44: Diese Dienste verarbeiten Daten nach ihren eigenen Richtlinien:
+priv.45: [[Datenschutzerklärung von Google]]
+priv.46: [[Google Play-Spieldienste]]
+priv.47: [[Google AdMob und Partnerwebsites]]
+priv.48: [[Datenschutzerklärung von Unity Ads für Spieler]]
+priv.49: [[Datenschutzrichtlinie von Meta]]
+priv.50: [[Datenschutz und Sicherheit bei Firebase]]
+priv.51: [[Robokassa]]
+priv.52: Änderungen dieser Datenschutzerklärung
+priv.53: Wir aktualisieren diese Seite, wenn sich der Umgang des Spiels mit Daten ändert. Das Datum unten zeigt die aktuelle Fassung.
+priv.54: Gültig ab: 24. Dezember 2026.
 terms.title: Europe at War - Nutzungsbedingungen
 terms.desc: Die Regeln für das Spielen von Europe at War: Konten, Käufe und Spielwährung, Werbung, faires Spiel und Haftung.
 terms.back: Zurück zu Europe at War

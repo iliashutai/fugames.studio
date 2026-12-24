@@ -48,33 +48,35 @@ priv.22: Ödeme bilgilerini Robokassa ödeme sayfasında veya banka uygulamanda 
 priv.23: [[Robokassa satın alma koşulları (Rusça)]].
 priv.24: Reklamlar
 priv.25: Oyun, isteğe bağlı ödüllü reklamlar da dahil olmak üzere, Unity Ads ve Google AdMob aracılığıyla reklam gösterir. Bu hizmetler reklam göstermek, reklamları sınırlamak ve ölçmek ve dolandırıcılığı önlemek için cihazının reklam kimliğini, IP adresini, cihaz ve uygulama bilgilerini ve reklam etkileşimlerini kullanabilir. Avrupa Ekonomik Alanı'nda (AEA), Birleşik Krallık'ta ve İsviçre'de reklamlar yalnızca onayınla kişiselleştirilir: oyun onayını ayrı bir pencerede ister ve yanıtını oyun ayarlarından değiştirebilirsin. Diğer yerlerde reklamlar, yasanın izin verdiği durumlarda kişiselleştirilebilir. Android ayarlarından reklam kimliğini sıfırlayabilir veya silebilir ya da kişiselleştirilmiş reklamları kapatabilirsin. Bir Unity reklamındaki gizlilik simgesi, Unity'nin kendi gizlilik seçeneklerini açar.
-priv.26: İstatistikler ve bildirimler
-priv.27: Oyunun nasıl oynandığını anlamak için Google Analytics for Firebase kullanırız: örneğin oyun olayları, oturum süresi, cihaz modeli, Android ve uygulama sürümü ve yaklaşık ülke. Oyun bildirimlerini Firebase Cloud Messaging iletir. Bildirimleri Android ayarlarından kapatabilirsin.
-priv.28: Tarayıcı sürümlerinde oyun, bir karşılaşmanın başlaması ve bitmesi, tamamlanan dersler ve mağaza ziyaretleri gibi oynanış olaylarını platformun istatistik sayacına gönderebilir. Bunlara adını, oyuncu kimliğini veya oyun kaydını eklemez.
-priv.29: Neleri toplamayız
-priv.30: Oyun kesin konum, kişiler, fotoğraflar, dosyalar ya da mikrofon veya kamera verileri toplamaz. Kişisel veri satmayız.
-priv.31: Verileri kullanmamıza neden izin veriliyor
-priv.32: Yasanın hukuki dayanak istediği yerlerde, örneğin AB'de, Birleşik Krallık'ta ve Sırbistan'da: oyun hesabı, oyun kaydı ve satın alma verilerini talep ettiğin oyunu sana sunmak için kullanırız; istatistikler, dolandırıcılığın önlenmesi ve oyunun kararlı çalışmasının sağlanması meşru menfaatlerimizdir; AEA'da, Birleşik Krallık'ta ve İsviçre'de kişiselleştirilmiş reklamlar, istediğin zaman geri çekebileceğin onayına dayanır.
-priv.33: Veriler nerede saklanır ve nasıl korunur
-priv.34: Sunucumuzdaki veriler Google Cloud (Firebase) veri merkezlerinde saklanır. Google bu verileri, kendi veri işleme koşulları uyarınca Amerika Birleşik Devletleri dahil başka ülkelerde işleyebilir. Uygulama, Google ile ve sunucumuzla yalnızca şifreli bağlantılar üzerinden iletişim kurar, satın alımlar ve ödüller herhangi bir şey verilmeden önce sunucuda kontrol edilir ve sunucu verilerine yalnızca geliştirici erişebilir.
-priv.35: Çocuklar
-priv.36: Oyun 13 yaşından küçük çocuklara yönelik değildir ve onların kişisel verilerini bilerek toplamayız. Bir çocuğun bize kişisel veri verdiğini düşünüyorsan bize ulaş, bu verileri sileriz.
-priv.37: Verilerinin saklanması ve silinmesi
-priv.38: Oyun hesabı verilerini, satın alımlar geri yüklenebilsin diye, oynadığın sürece ve sonrasında makul bir süre saklarız. Verilerini silmek için {mail} adresine "Europe at War - data deletion request" konulu bir e-posta gönder ve Play Games görünen adını yaz. Verileri 30 gün içinde sileriz. Bu işlem, sunucumuzda saklanan satın alımları ve ilerlemeyi kaldırır. Oyunu cihazdan kaldırmak, uygulamanın tüm veri toplamasını durdurur.
-priv.39: Satıcı, oyun hesabını sildikten sonra da Robokassa sipariş kayıtlarını saklayabilir. Satıcı bu kayıtları, satın alımları teslim etmek veya geri yüklemek, para iadelerini işlemek ve iki tarafın haklarını korumak için gerektiği sürece ve zorunlu saklama süreleri boyunca saklar. Erişim, düzeltme veya silme talebi için {mail} adresine e-posta gönder.
-priv.40: Hakların
-priv.41: Bizden verilerinin bir kopyasını, verilerinin düzeltilmesini veya silinmesini ya da kullanımının durdurulmasını isteyebilir ve kişiselleştirilmiş reklamlar için verdiğin onayı istediğin zaman geri çekebilirsin. {mail} adresine yaz; 30 gün içinde yanıt veririz. Ayrıca veri koruma kurumuna şikâyette bulunabilirsin; Sırbistan'da bu kurum, Kamu Yararını İlgilendiren Bilgiler ve Kişisel Verilerin Korunması Komiserliğidir.
-priv.42: Kullandığımız hizmetler
-priv.43: Bu hizmetler verileri kendi politikalarına göre işler:
-priv.44: [[Google Gizlilik Politikası]]
-priv.45: [[Google Play Games Hizmetleri]]
-priv.46: [[Google AdMob ve iş ortağı siteleri]]
-priv.47: [[Oyuncular için Unity Ads gizlilik politikası]]
-priv.48: [[Firebase gizlilik ve güvenlik]]
-priv.49: [[Robokassa]]
-priv.50: Bu politikadaki değişiklikler
-priv.51: Oyunun verileri işleme şekli değiştiğinde bu sayfayı güncelleriz. Aşağıdaki tarih geçerli sürümü gösterir.
-priv.52: Yürürlük tarihi: 17 Aralık 2026.
+priv.26: Oyunun reklamını Facebook ve Instagram'da kendimiz de yapıyoruz. Hangi reklamların oyuncu getirdiğini öğrenmek için Google Play sürümü (1.6.11+), oyunun yüklendiğini ve açıldığını Meta'ya bildirir, ama yalnızca Amerika Birleşik Devletleri'ndeki telefonlarda. Meta reklam kimliğini, IP adresini, cihaz ve uygulama bilgilerini ve oyunun ne kadar açık kaldığını alır; adını, kayıtlı oyunlarını veya satın alımlarını asla almaz. Diğer ülkelerde oyun Meta'ya hiçbir şey göndermez. Android ayarlarından reklam kimliğini sıfırlayabilir veya silebilirsin.
+priv.27: İstatistikler ve bildirimler
+priv.28: Oyunun nasıl oynandığını anlamak için Google Analytics for Firebase kullanırız: örneğin oyun olayları, oturum süresi, cihaz modeli, Android ve uygulama sürümü ve yaklaşık ülke. Oyun bildirimlerini Firebase Cloud Messaging iletir. Bildirimleri Android ayarlarından kapatabilirsin.
+priv.29: Tarayıcı sürümlerinde oyun, bir karşılaşmanın başlaması ve bitmesi, tamamlanan dersler ve mağaza ziyaretleri gibi oynanış olaylarını platformun istatistik sayacına gönderebilir. Bunlara adını, oyuncu kimliğini veya oyun kaydını eklemez.
+priv.30: Neleri toplamayız
+priv.31: Oyun kesin konum, kişiler, fotoğraflar, dosyalar ya da mikrofon veya kamera verileri toplamaz. Kişisel veri satmayız.
+priv.32: Verileri kullanmamıza neden izin veriliyor
+priv.33: Yasanın hukuki dayanak istediği yerlerde, örneğin AB'de, Birleşik Krallık'ta ve Sırbistan'da: oyun hesabı, oyun kaydı ve satın alma verilerini talep ettiğin oyunu sana sunmak için kullanırız; istatistikler, dolandırıcılığın önlenmesi ve oyunun kararlı çalışmasının sağlanması meşru menfaatlerimizdir; AEA'da, Birleşik Krallık'ta ve İsviçre'de kişiselleştirilmiş reklamlar, istediğin zaman geri çekebileceğin onayına dayanır.
+priv.34: Veriler nerede saklanır ve nasıl korunur
+priv.35: Sunucumuzdaki veriler Google Cloud (Firebase) veri merkezlerinde saklanır. Google bu verileri, kendi veri işleme koşulları uyarınca Amerika Birleşik Devletleri dahil başka ülkelerde işleyebilir. Uygulama, Google ile ve sunucumuzla yalnızca şifreli bağlantılar üzerinden iletişim kurar, satın alımlar ve ödüller herhangi bir şey verilmeden önce sunucuda kontrol edilir ve sunucu verilerine yalnızca geliştirici erişebilir.
+priv.36: Çocuklar
+priv.37: Oyun 13 yaşından küçük çocuklara yönelik değildir ve onların kişisel verilerini bilerek toplamayız. Bir çocuğun bize kişisel veri verdiğini düşünüyorsan bize ulaş, bu verileri sileriz.
+priv.38: Verilerinin saklanması ve silinmesi
+priv.39: Oyun hesabı verilerini, satın alımlar geri yüklenebilsin diye, oynadığın sürece ve sonrasında makul bir süre saklarız. Verilerini silmek için {mail} adresine "Europe at War - data deletion request" konulu bir e-posta gönder ve Play Games görünen adını yaz. Verileri 30 gün içinde sileriz. Bu işlem, sunucumuzda saklanan satın alımları ve ilerlemeyi kaldırır. Oyunu cihazdan kaldırmak, uygulamanın tüm veri toplamasını durdurur.
+priv.40: Satıcı, oyun hesabını sildikten sonra da Robokassa sipariş kayıtlarını saklayabilir. Satıcı bu kayıtları, satın alımları teslim etmek veya geri yüklemek, para iadelerini işlemek ve iki tarafın haklarını korumak için gerektiği sürece ve zorunlu saklama süreleri boyunca saklar. Erişim, düzeltme veya silme talebi için {mail} adresine e-posta gönder.
+priv.41: Hakların
+priv.42: Bizden verilerinin bir kopyasını, verilerinin düzeltilmesini veya silinmesini ya da kullanımının durdurulmasını isteyebilir ve kişiselleştirilmiş reklamlar için verdiğin onayı istediğin zaman geri çekebilirsin. {mail} adresine yaz; 30 gün içinde yanıt veririz. Ayrıca veri koruma kurumuna şikâyette bulunabilirsin; Sırbistan'da bu kurum, Kamu Yararını İlgilendiren Bilgiler ve Kişisel Verilerin Korunması Komiserliğidir.
+priv.43: Kullandığımız hizmetler
+priv.44: Bu hizmetler verileri kendi politikalarına göre işler:
+priv.45: [[Google Gizlilik Politikası]]
+priv.46: [[Google Play Games Hizmetleri]]
+priv.47: [[Google AdMob ve iş ortağı siteleri]]
+priv.48: [[Oyuncular için Unity Ads gizlilik politikası]]
+priv.49: [[Meta gizlilik politikası]]
+priv.50: [[Firebase gizlilik ve güvenlik]]
+priv.51: [[Robokassa]]
+priv.52: Bu politikadaki değişiklikler
+priv.53: Oyunun verileri işleme şekli değiştiğinde bu sayfayı güncelleriz. Aşağıdaki tarih geçerli sürümü gösterir.
+priv.54: Yürürlük tarihi: 24 Aralık 2026.
 terms.title: Europe at War - Kullanım koşulları
 terms.desc: Europe at War oynama kuralları: hesaplar, satın alımlar ve oyun içi para, reklamlar, adil oyun ve sorumluluk.
 terms.back: Europe at War sayfasına dön

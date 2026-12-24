@@ -48,33 +48,35 @@ priv.22: Anda memasukkan detail pembayaran di halaman pembayaran Robokassa atau 
 priv.23: [[Ketentuan pembelian Robokassa (dalam bahasa Rusia)]].
 priv.24: Iklan
 priv.25: Game menampilkan iklan, termasuk iklan berhadiah opsional, melalui Unity Ads dan Google AdMob. Layanan ini dapat menggunakan ID iklan perangkat Anda, alamat IP, informasi perangkat dan aplikasi, serta interaksi dengan iklan untuk menampilkan, membatasi, dan mengukur iklan serta untuk mencegah penipuan. Di Wilayah Ekonomi Eropa (EEA), Inggris Raya, dan Swiss, iklan dipersonalisasi hanya dengan persetujuan Anda: game memintanya di jendela terpisah, dan Anda dapat mengubah jawaban Anda di pengaturan game. Di tempat lain, iklan dapat dipersonalisasi jika hukum mengizinkannya. Anda dapat mereset atau menghapus ID iklan Anda atau menonaktifkan iklan yang dipersonalisasi di pengaturan Android Anda. Ikon privasi pada iklan Unity membuka pilihan privasi milik Unity sendiri.
-priv.26: Statistik dan notifikasi
-priv.27: Kami menggunakan Google Analytics for Firebase untuk memahami bagaimana game dimainkan, misalnya peristiwa dalam game, durasi sesi, model perangkat, versi Android dan aplikasi, serta perkiraan negara. Firebase Cloud Messaging mengirimkan notifikasi game. Anda dapat menonaktifkan notifikasi di pengaturan Android Anda.
-priv.28: Di versi browser, game dapat mengirim peristiwa permainan, seperti awal dan akhir permainan, pelajaran yang diselesaikan, dan kunjungan ke toko, ke penghitung statistik milik platform. Game tidak menambahkan nama, ID pemain, atau game tersimpan Anda ke dalamnya.
-priv.29: Yang tidak kami kumpulkan
-priv.30: Game tidak mengumpulkan lokasi akurat, kontak, foto, file, atau data mikrofon maupun kamera. Kami tidak menjual data pribadi.
-priv.31: Mengapa kami boleh menggunakan data
-priv.32: Apabila undang-undang mensyaratkan dasar hukum, misalnya di Uni Eropa, Inggris Raya, dan Serbia: kami menggunakan data akun game, simpanan, dan pembelian untuk menyediakan game yang Anda minta; statistik, pencegahan penipuan, dan menjaga kestabilan game adalah kepentingan sah kami; iklan yang dipersonalisasi di EEA, Inggris Raya, dan Swiss bergantung pada persetujuan Anda, yang dapat Anda tarik kapan saja.
-priv.33: Tempat data disimpan dan cara data dilindungi
-priv.34: Data di server kami disimpan di pusat data Google Cloud (Firebase). Google dapat memprosesnya di negara lain, termasuk Amerika Serikat, berdasarkan persyaratan pemrosesan datanya. Aplikasi berkomunikasi dengan Google dan server kami hanya melalui koneksi terenkripsi, pembelian dan hadiah diperiksa di server sebelum apa pun diberikan, dan hanya pengembang yang memiliki akses ke data server.
-priv.35: Anak-anak
-priv.36: Game ini tidak ditujukan untuk anak-anak di bawah 13 tahun, dan kami tidak dengan sengaja mengumpulkan data pribadi mereka. Jika Anda yakin seorang anak telah memberikan data pribadi kepada kami, hubungi kami dan kami akan menghapusnya.
-priv.37: Penyimpanan dan penghapusan data Anda
-priv.38: Kami menyimpan data akun game selama Anda bermain dan selama waktu yang wajar setelahnya, agar pembelian dapat dipulihkan. Untuk menghapus data Anda, kirim email ke {mail} dengan subjek “Europe at War - data deletion request” dan sertakan nama tampilan Play Game Anda. Kami menghapusnya dalam waktu 30 hari. Ini menghapus pembelian dan kemajuan yang disimpan di server kami. Mencopot pemasangan game menghentikan semua pengumpulan data oleh aplikasi.
-priv.39: Penjual dapat menyimpan catatan pesanan Robokassa setelah Anda menghapus akun game Anda. Penjual menyimpan catatan ini selama diperlukan untuk memberikan atau memulihkan pembelian, memproses pengembalian dana, dan melindungi hak kedua belah pihak, serta selama jangka waktu penyimpanan wajib yang berlaku. Untuk meminta akses, koreksi, atau penghapusan, kirim email ke {mail}.
-priv.40: Hak Anda
-priv.41: Anda dapat meminta salinan data Anda kepada kami, meminta kami mengoreksi atau menghapusnya, atau meminta kami berhenti menggunakannya, dan Anda dapat menarik persetujuan untuk iklan yang dipersonalisasi kapan saja. Tulis ke {mail}; kami menjawab dalam waktu 30 hari. Anda juga dapat mengajukan keluhan kepada otoritas perlindungan data Anda; di Serbia, otoritas tersebut adalah Komisioner Informasi Kepentingan Publik dan Perlindungan Data Pribadi.
-priv.42: Layanan yang kami gunakan
-priv.43: Layanan berikut memproses data berdasarkan kebijakannya sendiri:
-priv.44: [[Kebijakan Privasi Google]]
-priv.45: [[Layanan Google Play Game]]
-priv.46: [[Google AdMob dan situs partner]]
-priv.47: [[Kebijakan privasi Unity Ads untuk pemain]]
-priv.48: [[Privasi dan keamanan Firebase]]
-priv.49: [[Robokassa]]
-priv.50: Perubahan pada kebijakan ini
-priv.51: Kami memperbarui halaman ini ketika cara game menangani data berubah. Tanggal di bawah menunjukkan versi saat ini.
-priv.52: Berlaku sejak: 17 Desember 2026.
+priv.26: Kami juga mengiklankan game ini sendiri, di Facebook dan Instagram. Untuk mengetahui iklan mana yang mendatangkan pemain, versi Google Play (1.6.11+) memberi tahu Meta bahwa game telah diinstal dan dibuka, tetapi hanya di ponsel di Amerika Serikat. Meta menerima ID iklan Anda, alamat IP, informasi perangkat dan aplikasi, serta berapa lama game dibuka, dan tidak pernah menerima nama, game tersimpan, atau pembelian Anda. Di negara lain, game tidak mengirim apa pun ke Meta. Anda dapat mereset atau menghapus ID iklan Anda di pengaturan Android Anda.
+priv.27: Statistik dan notifikasi
+priv.28: Kami menggunakan Google Analytics for Firebase untuk memahami bagaimana game dimainkan, misalnya peristiwa dalam game, durasi sesi, model perangkat, versi Android dan aplikasi, serta perkiraan negara. Firebase Cloud Messaging mengirimkan notifikasi game. Anda dapat menonaktifkan notifikasi di pengaturan Android Anda.
+priv.29: Di versi browser, game dapat mengirim peristiwa permainan, seperti awal dan akhir permainan, pelajaran yang diselesaikan, dan kunjungan ke toko, ke penghitung statistik milik platform. Game tidak menambahkan nama, ID pemain, atau game tersimpan Anda ke dalamnya.
+priv.30: Yang tidak kami kumpulkan
+priv.31: Game tidak mengumpulkan lokasi akurat, kontak, foto, file, atau data mikrofon maupun kamera. Kami tidak menjual data pribadi.
+priv.32: Mengapa kami boleh menggunakan data
+priv.33: Apabila undang-undang mensyaratkan dasar hukum, misalnya di Uni Eropa, Inggris Raya, dan Serbia: kami menggunakan data akun game, simpanan, dan pembelian untuk menyediakan game yang Anda minta; statistik, pencegahan penipuan, dan menjaga kestabilan game adalah kepentingan sah kami; iklan yang dipersonalisasi di EEA, Inggris Raya, dan Swiss bergantung pada persetujuan Anda, yang dapat Anda tarik kapan saja.
+priv.34: Tempat data disimpan dan cara data dilindungi
+priv.35: Data di server kami disimpan di pusat data Google Cloud (Firebase). Google dapat memprosesnya di negara lain, termasuk Amerika Serikat, berdasarkan persyaratan pemrosesan datanya. Aplikasi berkomunikasi dengan Google dan server kami hanya melalui koneksi terenkripsi, pembelian dan hadiah diperiksa di server sebelum apa pun diberikan, dan hanya pengembang yang memiliki akses ke data server.
+priv.36: Anak-anak
+priv.37: Game ini tidak ditujukan untuk anak-anak di bawah 13 tahun, dan kami tidak dengan sengaja mengumpulkan data pribadi mereka. Jika Anda yakin seorang anak telah memberikan data pribadi kepada kami, hubungi kami dan kami akan menghapusnya.
+priv.38: Penyimpanan dan penghapusan data Anda
+priv.39: Kami menyimpan data akun game selama Anda bermain dan selama waktu yang wajar setelahnya, agar pembelian dapat dipulihkan. Untuk menghapus data Anda, kirim email ke {mail} dengan subjek “Europe at War - data deletion request” dan sertakan nama tampilan Play Game Anda. Kami menghapusnya dalam waktu 30 hari. Ini menghapus pembelian dan kemajuan yang disimpan di server kami. Mencopot pemasangan game menghentikan semua pengumpulan data oleh aplikasi.
+priv.40: Penjual dapat menyimpan catatan pesanan Robokassa setelah Anda menghapus akun game Anda. Penjual menyimpan catatan ini selama diperlukan untuk memberikan atau memulihkan pembelian, memproses pengembalian dana, dan melindungi hak kedua belah pihak, serta selama jangka waktu penyimpanan wajib yang berlaku. Untuk meminta akses, koreksi, atau penghapusan, kirim email ke {mail}.
+priv.41: Hak Anda
+priv.42: Anda dapat meminta salinan data Anda kepada kami, meminta kami mengoreksi atau menghapusnya, atau meminta kami berhenti menggunakannya, dan Anda dapat menarik persetujuan untuk iklan yang dipersonalisasi kapan saja. Tulis ke {mail}; kami menjawab dalam waktu 30 hari. Anda juga dapat mengajukan keluhan kepada otoritas perlindungan data Anda; di Serbia, otoritas tersebut adalah Komisioner Informasi Kepentingan Publik dan Perlindungan Data Pribadi.
+priv.43: Layanan yang kami gunakan
+priv.44: Layanan berikut memproses data berdasarkan kebijakannya sendiri:
+priv.45: [[Kebijakan Privasi Google]]
+priv.46: [[Layanan Google Play Game]]
+priv.47: [[Google AdMob dan situs partner]]
+priv.48: [[Kebijakan privasi Unity Ads untuk pemain]]
+priv.49: [[Kebijakan Privasi Meta]]
+priv.50: [[Privasi dan keamanan Firebase]]
+priv.51: [[Robokassa]]
+priv.52: Perubahan pada kebijakan ini
+priv.53: Kami memperbarui halaman ini ketika cara game menangani data berubah. Tanggal di bawah menunjukkan versi saat ini.
+priv.54: Berlaku sejak: 24 Desember 2026.
 terms.title: Europe at War - Ketentuan penggunaan
 terms.desc: Aturan bermain Europe at War: akun, pembelian dan mata uang dalam game, iklan, permainan jujur, dan tanggung jawab.
 terms.back: Kembali ke Europe at War

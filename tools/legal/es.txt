@@ -48,33 +48,35 @@ priv.22: Los datos de pago se introducen en la página de pago de Robokassa o en
 priv.23: [[Condiciones de compra de Robokassa (en ruso)]].
 priv.24: Publicidad
 priv.25: El juego muestra anuncios, incluidos anuncios opcionales con recompensa, a través de Unity Ads y Google AdMob. Estos servicios pueden usar el ID de publicidad de tu dispositivo, la dirección IP, información del dispositivo y de la aplicación y las interacciones con los anuncios para mostrar, limitar y medir los anuncios y para prevenir el fraude. En el Espacio Económico Europeo (EEE), el Reino Unido y Suiza, los anuncios se personalizan solo con tu consentimiento: el juego lo pide en una ventana aparte y puedes cambiar tu respuesta en los ajustes del juego. En otros lugares, los anuncios pueden personalizarse donde la ley lo permite. Puedes restablecer o eliminar tu ID de publicidad o desactivar los anuncios personalizados en los ajustes de Android. El icono de privacidad de un anuncio de Unity abre las opciones de privacidad propias de Unity.
-priv.26: Analítica y notificaciones
-priv.27: Usamos Google Analytics for Firebase para entender cómo se juega, por ejemplo: eventos del juego, duración de la sesión, modelo del dispositivo, versión de Android y de la aplicación, y país aproximado. Firebase Cloud Messaging entrega las notificaciones del juego. Puedes desactivar las notificaciones en los ajustes de Android.
-priv.28: En las versiones de navegador, el juego puede enviar eventos de juego, como el inicio y el final de una partida, las lecciones terminadas y las visitas a la tienda, al contador de analítica de la plataforma. No les añade tu nombre, tu ID de jugador ni tu partida guardada.
-priv.29: Qué no recopilamos
-priv.30: El juego no recopila la ubicación precisa, contactos, fotos, archivos ni datos del micrófono o de la cámara. No vendemos datos personales.
-priv.31: Por qué podemos usar los datos
-priv.32: Cuando la ley exige una base jurídica, por ejemplo en la UE, el Reino Unido y Serbia: usamos los datos de la cuenta de juego, de las partidas guardadas y de las compras para ofrecerte el juego que has solicitado; la analítica, la prevención del fraude y el mantenimiento de la estabilidad del juego son nuestros intereses legítimos; los anuncios personalizados en el EEE, el Reino Unido y Suiza se basan en tu consentimiento, que puedes retirar en cualquier momento.
-priv.33: Dónde se almacenan los datos y cómo se protegen
-priv.34: Los datos de nuestro servidor se almacenan en centros de datos de Google Cloud (Firebase). Google puede tratarlos en otros países, incluido Estados Unidos, conforme a sus condiciones de tratamiento de datos. La aplicación se comunica con Google y con nuestro servidor solo mediante conexiones cifradas, las compras y las recompensas se comprueban en el servidor antes de conceder nada, y solo el desarrollador tiene acceso a los datos del servidor.
-priv.35: Niños
-priv.36: El juego no está dirigido a niños menores de 13 años y no recopilamos a sabiendas sus datos personales. Si crees que un niño nos ha facilitado datos personales, contáctanos y los eliminaremos.
-priv.37: Conservación y eliminación de tus datos
-priv.38: Conservamos los datos de la cuenta de juego mientras juegas y durante un tiempo razonable después, para que se puedan restaurar las compras. Para eliminar tus datos, escribe a {mail} con el asunto «Europe at War - data deletion request» e incluye tu nombre visible de Play Juegos. Los eliminamos en un plazo de 30 días. Esto elimina las compras y el progreso almacenados en nuestro servidor. Al desinstalar el juego se detiene toda la recopilación de datos por parte de la aplicación.
-priv.39: El vendedor puede conservar los registros de pedidos de Robokassa después de que elimines tu cuenta de juego. El vendedor conserva estos registros durante el tiempo necesario para entregar o restaurar compras, tramitar reembolsos y proteger los derechos de ambas partes, y durante los plazos de conservación obligatorios que existan. Para solicitar el acceso, la rectificación o la eliminación, escribe a {mail}.
-priv.40: Tus derechos
-priv.41: Puedes pedirnos una copia de tus datos, que los corrijamos o eliminemos, o que dejemos de usarlos, y puedes retirar el consentimiento para los anuncios personalizados en cualquier momento. Escribe a {mail}; respondemos en un plazo de 30 días. También puedes presentar una reclamación ante tu autoridad de protección de datos; en Serbia es el Comisionado para la Información de Importancia Pública y la Protección de Datos Personales.
-priv.42: Servicios que usamos
-priv.43: Estos servicios tratan los datos según sus propias políticas:
-priv.44: [[Política de privacidad de Google]]
-priv.45: [[Servicios de Google Play Juegos]]
-priv.46: [[Google AdMob y sitios asociados]]
-priv.47: [[Política de privacidad de Unity Ads para jugadores]]
-priv.48: [[Privacidad y seguridad en Firebase]]
-priv.49: [[Robokassa]]
-priv.50: Cambios en esta política
-priv.51: Actualizamos esta página cuando cambia la forma en que el juego trata los datos. La fecha de abajo indica la versión actual.
-priv.52: Fecha de entrada en vigor: 17 de diciembre de 2026.
+priv.26: También anunciamos el juego nosotros mismos, en Facebook e Instagram. Para saber qué anuncios traen jugadores, la versión de Google Play (1.6.11+) comunica a Meta que el juego se ha instalado y abierto, pero solo en teléfonos de Estados Unidos. Meta recibe tu ID de publicidad, la dirección IP, información del dispositivo y de la aplicación y el tiempo que el juego estuvo abierto, y nunca tu nombre, tus partidas guardadas ni tus compras. En otros países el juego no envía nada a Meta. Puedes restablecer o eliminar tu ID de publicidad en los ajustes de Android.
+priv.27: Analítica y notificaciones
+priv.28: Usamos Google Analytics for Firebase para entender cómo se juega, por ejemplo: eventos del juego, duración de la sesión, modelo del dispositivo, versión de Android y de la aplicación, y país aproximado. Firebase Cloud Messaging entrega las notificaciones del juego. Puedes desactivar las notificaciones en los ajustes de Android.
+priv.29: En las versiones de navegador, el juego puede enviar eventos de juego, como el inicio y el final de una partida, las lecciones terminadas y las visitas a la tienda, al contador de analítica de la plataforma. No les añade tu nombre, tu ID de jugador ni tu partida guardada.
+priv.30: Qué no recopilamos
+priv.31: El juego no recopila la ubicación precisa, contactos, fotos, archivos ni datos del micrófono o de la cámara. No vendemos datos personales.
+priv.32: Por qué podemos usar los datos
+priv.33: Cuando la ley exige una base jurídica, por ejemplo en la UE, el Reino Unido y Serbia: usamos los datos de la cuenta de juego, de las partidas guardadas y de las compras para ofrecerte el juego que has solicitado; la analítica, la prevención del fraude y el mantenimiento de la estabilidad del juego son nuestros intereses legítimos; los anuncios personalizados en el EEE, el Reino Unido y Suiza se basan en tu consentimiento, que puedes retirar en cualquier momento.
+priv.34: Dónde se almacenan los datos y cómo se protegen
+priv.35: Los datos de nuestro servidor se almacenan en centros de datos de Google Cloud (Firebase). Google puede tratarlos en otros países, incluido Estados Unidos, conforme a sus condiciones de tratamiento de datos. La aplicación se comunica con Google y con nuestro servidor solo mediante conexiones cifradas, las compras y las recompensas se comprueban en el servidor antes de conceder nada, y solo el desarrollador tiene acceso a los datos del servidor.
+priv.36: Niños
+priv.37: El juego no está dirigido a niños menores de 13 años y no recopilamos a sabiendas sus datos personales. Si crees que un niño nos ha facilitado datos personales, contáctanos y los eliminaremos.
+priv.38: Conservación y eliminación de tus datos
+priv.39: Conservamos los datos de la cuenta de juego mientras juegas y durante un tiempo razonable después, para que se puedan restaurar las compras. Para eliminar tus datos, escribe a {mail} con el asunto «Europe at War - data deletion request» e incluye tu nombre visible de Play Juegos. Los eliminamos en un plazo de 30 días. Esto elimina las compras y el progreso almacenados en nuestro servidor. Al desinstalar el juego se detiene toda la recopilación de datos por parte de la aplicación.
+priv.40: El vendedor puede conservar los registros de pedidos de Robokassa después de que elimines tu cuenta de juego. El vendedor conserva estos registros durante el tiempo necesario para entregar o restaurar compras, tramitar reembolsos y proteger los derechos de ambas partes, y durante los plazos de conservación obligatorios que existan. Para solicitar el acceso, la rectificación o la eliminación, escribe a {mail}.
+priv.41: Tus derechos
+priv.42: Puedes pedirnos una copia de tus datos, que los corrijamos o eliminemos, o que dejemos de usarlos, y puedes retirar el consentimiento para los anuncios personalizados en cualquier momento. Escribe a {mail}; respondemos en un plazo de 30 días. También puedes presentar una reclamación ante tu autoridad de protección de datos; en Serbia es el Comisionado para la Información de Importancia Pública y la Protección de Datos Personales.
+priv.43: Servicios que usamos
+priv.44: Estos servicios tratan los datos según sus propias políticas:
+priv.45: [[Política de privacidad de Google]]
+priv.46: [[Servicios de Google Play Juegos]]
+priv.47: [[Google AdMob y sitios asociados]]
+priv.48: [[Política de privacidad de Unity Ads para jugadores]]
+priv.49: [[Política de privacidad de Meta]]
+priv.50: [[Privacidad y seguridad en Firebase]]
+priv.51: [[Robokassa]]
+priv.52: Cambios en esta política
+priv.53: Actualizamos esta página cuando cambia la forma en que el juego trata los datos. La fecha de abajo indica la versión actual.
+priv.54: Fecha de entrada en vigor: 24 de diciembre de 2026.
 terms.title: Europe at War - Términos de uso
 terms.desc: Las reglas para jugar a Europe at War: cuentas, compras y moneda del juego, anuncios, juego limpio y responsabilidad.
 terms.back: Volver a Europe at War
