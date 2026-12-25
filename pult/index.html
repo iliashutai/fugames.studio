@@ -162,7 +162,7 @@ const ALIVE = Date.UTC(2026, 11, 26) / DAY;  // с этого дня счётч�
 // Первые два дня роботы считались вместе с людьми. Отделены руками 25.12.2026: все с компьютера, по-английски, из Калифорнии и Лондона.
 const ROBOTS = {
   [START]: {count: 5, f: {direct: 5}, d: {pc: 5}, g: {'America.Los_Angeles': 5}},
-  [START + 1]: {count: 21, f: {direct: 14, 'google.com': 7}, s: {'google.com~playgama.com': 1}, d: {pc: 21}, g: {'America.Los_Angeles': 13, 'Europe.London': 8}},
+  [START + 1]: {count: 21, f: {direct: 15, 'google.com': 7}, s: {'google.com~playgama.com': 1}, d: {pc: 22}, g: {'America.Los_Angeles': 13, 'Europe.London': 8, 'Europe.Belgrade': 1}},  // и мой проверочный заход вечером
 };
 const BASE = 'https://firestore.googleapis.com/v1/projects/europe-at-war/databases/(default)/documents/';
 const $ = id => document.getElementById(id);
