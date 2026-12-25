@@ -11,7 +11,7 @@ site.07: Con tu permiso, Google Analytics 4 mide las páginas vistas, el desplaz
 site.08: Tu elección y las cookies
 site.09: Google Analytics se carga solo después de que lo permitas. Si lo rechazas, la analítica opcional permanece desactivada. Guardamos tu elección en el almacenamiento local de este dispositivo durante 180 días. Si permites la analítica, Google usa cookies de analítica, configuradas para caducar a los 180 días y que se renuevan con las visitas. Puedes cambiar tu elección en «Opciones de analítica», en el pie de página. Al retirar el consentimiento se eliminan las cookies de analítica de este sitio web y se detiene la recopilación posterior; no se borran los datos que Google ya haya recibido.
 site.10: Nuestro propio contador de visitas
-site.11: Aparte, el sitio web suma sus propios totales diarios: cuántas veces se abrió una página, desde qué sitio web o vídeo llegó la gente, qué botones pulsó, el tipo de dispositivo, el idioma del navegador y la zona horaria, con la que estimamos el país. El contador no usa cookies, no guarda nada en tu dispositivo y no te asigna ningún identificador, así que los totales no permiten saber quién eres. Se guardan en Google Firebase. Cuando tu navegador envía un recuento, Google recibe tu dirección IP e información técnica de red, como en cualquier solicitud en internet; nuestros totales no las incluyen.
+site.11: Aparte, el sitio web suma sus propios totales diarios: cuántas veces se abrió una página, desde qué sitio web o vídeo llegó la gente, qué botones pulsó, el tipo de dispositivo, el idioma del navegador y la zona horaria, con la que estimamos el país. El contador no usa cookies, no guarda nada en tu dispositivo y no te asigna ningún identificador, así que los totales no permiten saber quién eres. También anota la hora, si alguien tocó la página (los robots no lo hacen) y más o menos cuánto tiempo estuvo abierta, y lo cuenta todo junto como un recorrido por el sitio, por ejemplo: un teléfono Android, desde un vídeo, a Google Play. Se guardan en Google Firebase. Cuando tu navegador envía un recuento, Google recibe tu dirección IP e información técnica de red, como en cualquier solicitud en internet; nuestros totales no las incluyen.
 site.12: Alojamiento
 site.13: El proveedor de alojamiento puede tratar información técnica de las solicitudes, como direcciones IP y registros del servidor, para ofrecer el sitio web y mantenerlo seguro.
 site.14: Plataformas externas
@@ -19,7 +19,7 @@ site.15: Los enlaces a tiendas de juegos, plataformas de juegos de navegador, re
 site.16: Contacto
 site.17: Si nos escribes por correo electrónico, la información que envías se usa para atender tu solicitud. Para preguntas sobre la privacidad del sitio web, escribe a {mail}.
 site.18: [[Cómo usa Google la información de los sitios que utilizan sus servicios]]
-site.19: Última actualización: 24 de diciembre de 2026.
+site.19: Última actualización: 26 de diciembre de 2026.
 priv.title: Europe at War - Política de privacidad
 priv.desc: Qué datos usa Europe at War, por qué y cómo controlarlos o eliminarlos: inicio de sesión en Google Play Juegos, partidas guardadas, compras, anuncios y analítica.
 priv.back: Volver a Europe at War

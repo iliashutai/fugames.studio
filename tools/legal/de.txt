@@ -11,7 +11,7 @@ site.07: Mit Ihrer Erlaubnis misst Google Analytics 4 Seitenaufrufe, das Scrolle
 site.08: Ihre Auswahl und Cookies
 site.09: Google Analytics wird erst geladen, nachdem Sie es erlaubt haben. Wenn Sie ablehnen, bleibt die optionale Analyse aus. Wir speichern Ihre Auswahl 180 Tage lang im lokalen Speicher auf diesem Gerät. Wenn Sie die Analyse erlauben, verwendet Google Analyse-Cookies, die so eingestellt sind, dass sie nach 180 Tagen ablaufen und bei Besuchen erneuert werden. Sie können Ihre Auswahl über „Analyse-Einstellungen“ in der Fußzeile ändern. Wenn Sie Ihre Einwilligung widerrufen, werden die Analyse-Cookies dieser Website entfernt und die weitere Erfassung beendet; Daten, die Google bereits erhalten hat, werden dadurch nicht gelöscht.
 site.10: Unser eigener Besuchszähler
-site.11: Unabhängig davon bildet die Website eigene Tagessummen: wie oft eine Seite geöffnet wurde, von welcher Website oder welchem Video die Besucher kamen, welche Schaltflächen sie gedrückt haben, die Art des Geräts, die Browsersprache und die Zeitzone, aus der wir ungefähr auf das Land schließen. Der Zähler verwendet keine Cookies, speichert nichts auf Ihrem Gerät und vergibt keine Kennung, sodass sich die Summen nicht zu Ihnen zurückverfolgen lassen. Sie werden in Google Firebase gespeichert. Wenn Ihr Browser eine Zählung sendet, erhält Google wie bei jeder Anfrage im Internet Ihre IP-Adresse und technische Netzwerkinformationen; in unseren Summen sind sie nicht enthalten.
+site.11: Unabhängig davon bildet die Website eigene Tagessummen: wie oft eine Seite geöffnet wurde, von welcher Website oder welchem Video die Besucher kamen, welche Schaltflächen sie gedrückt haben, die Art des Geräts, die Browsersprache und die Zeitzone, aus der wir ungefähr auf das Land schließen. Der Zähler verwendet keine Cookies, speichert nichts auf Ihrem Gerät und vergibt keine Kennung, sodass sich die Summen nicht zu Ihnen zurückverfolgen lassen. Er hält außerdem die Stunde fest, ob die Seite überhaupt berührt wurde (Roboter tun das nicht) und ungefähr wie lange sie geöffnet war, und zählt das zusammen als einen Weg durch die Website, zum Beispiel: ein Android-Telefon, aus einem Video, zu Google Play. Sie werden in Google Firebase gespeichert. Wenn Ihr Browser eine Zählung sendet, erhält Google wie bei jeder Anfrage im Internet Ihre IP-Adresse und technische Netzwerkinformationen; in unseren Summen sind sie nicht enthalten.
 site.12: Hosting
 site.13: Der Hosting-Anbieter kann technische Informationen zu Anfragen, etwa IP-Adressen und Serverprotokolle, verarbeiten, um die Website bereitzustellen und zu schützen.
 site.14: Externe Plattformen
@@ -19,7 +19,7 @@ site.15: Links zu Spiele-Stores, Browserspiel-Plattformen, sozialen Netzwerken u
 site.16: Kontakt
 site.17: Wenn Sie uns eine E-Mail schreiben, werden die von Ihnen gesendeten Informationen zur Bearbeitung Ihrer Anfrage verwendet. Bei Fragen zum Datenschutz der Website wenden Sie sich an {mail}.
 site.18: [[Wie Google Informationen von Websites verwendet, die seine Dienste nutzen]]
-site.19: Zuletzt aktualisiert: 24. Dezember 2026.
+site.19: Zuletzt aktualisiert: 26. Dezember 2026.
 priv.title: Europe at War - Datenschutzerklärung
 priv.desc: Welche Daten Europe at War verwendet, warum und wie Sie sie kontrollieren oder löschen können: Anmeldung mit Google Play Spiele, Spielstände, Käufe, Werbung und Analyse.
 priv.back: Zurück zu Europe at War

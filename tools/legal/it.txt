@@ -11,7 +11,7 @@ site.07: Con il tuo permesso, Google Analytics 4 misura le visualizzazioni di pa
 site.08: La tua scelta e i cookie
 site.09: Google Analytics viene caricato solo dopo che lo hai consentito. Se rifiuti, le statistiche facoltative restano disattivate. Salviamo la tua scelta nella memoria locale di questo dispositivo per 180 giorni. Se consenti le statistiche, Google usa cookie statistici, configurati per scadere dopo 180 giorni e rinnovati in occasione delle visite. Puoi cambiare la tua scelta con «Scelte sulle statistiche» a piè di pagina. La revoca del consenso rimuove i cookie statistici di questo sito e interrompe l’ulteriore raccolta; non cancella i dati già ricevuti da Google.
 site.10: Il nostro contatore delle visite
-site.11: Separatamente, il sito somma i propri totali giornalieri: quante volte è stata aperta una pagina, da quale sito o video sono arrivate le persone, quali pulsanti hanno premuto, il tipo di dispositivo, la lingua del browser e il fuso orario, da cui stimiamo il paese. Il contatore non usa cookie, non salva nulla sul tuo dispositivo e non ti assegna alcun identificatore, quindi dai totali non si può risalire a te. I totali sono conservati in Google Firebase. Quando il tuo browser invia un conteggio, Google riceve il tuo indirizzo IP e informazioni tecniche di rete, come per qualsiasi richiesta su internet; i nostri totali non li contengono.
+site.11: Separatamente, il sito somma i propri totali giornalieri: quante volte è stata aperta una pagina, da quale sito o video sono arrivate le persone, quali pulsanti hanno premuto, il tipo di dispositivo, la lingua del browser e il fuso orario, da cui stimiamo il paese. Il contatore non usa cookie, non salva nulla sul tuo dispositivo e non ti assegna alcun identificatore, quindi dai totali non si può risalire a te. Annota anche l’ora, se la pagina è stata toccata (i robot non lo fanno) e per quanto tempo circa è rimasta aperta, e conta tutto insieme come un percorso sul sito, per esempio: un telefono Android, da un video, a Google Play. I totali sono conservati in Google Firebase. Quando il tuo browser invia un conteggio, Google riceve il tuo indirizzo IP e informazioni tecniche di rete, come per qualsiasi richiesta su internet; i nostri totali non li contengono.
 site.12: Hosting
 site.13: Il fornitore di hosting può trattare informazioni tecniche sulle richieste, come indirizzi IP e log del server, per fornire il sito e proteggerlo.
 site.14: Piattaforme esterne
@@ -19,7 +19,7 @@ site.15: I link agli store di giochi, alle piattaforme di giochi per browser, ai
 site.16: Contatti
 site.17: Se ci scrivi un’email, le informazioni che invii vengono usate per gestire la tua richiesta. Per domande sulla privacy del sito, contatta {mail}.
 site.18: [[Come Google usa le informazioni provenienti dai siti che utilizzano i suoi servizi]]
-site.19: Ultimo aggiornamento: 24 dicembre 2026.
+site.19: Ultimo aggiornamento: 26 dicembre 2026.
 priv.title: Europe at War - Informativa sulla privacy
 priv.desc: Quali dati usa Europe at War, perché e come controllarli o eliminarli: accesso con Google Play Giochi, partite salvate, acquisti, annunci e statistiche.
 priv.back: Torna a Europe at War

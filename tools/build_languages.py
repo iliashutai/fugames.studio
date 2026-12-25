@@ -20,7 +20,7 @@ from site_texts_games_2 import GAMES as FOURTH
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://fugames.studio"
-VERSION = "2412b"
+VERSION = "2612a"
 NAMES = {
     "en": "English", "ru": "Русский", "de": "Deutsch", "es": "Español", "fr": "Français", "it": "Italiano",
     "pt": "Português", "tr": "Türkçe", "id": "Bahasa Indonesia", "ar": "العربية", "hi": "हिन्दी",

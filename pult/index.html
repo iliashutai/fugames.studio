@@ -11,82 +11,104 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css">
 <style>
-/* Пульт сайта: только для Ильи. Оранжевое - нажали «играть» или «скачать», серо-зелёное - зашли. */
-:root{--seen:#8f9d89;--pressed:#f26445}
-body{font-size:15px;line-height:1.5}
-main{width:min(1180px,100% - 32px);margin-inline:auto;padding-block:max(18px,env(safe-area-inset-top)) 60px}
+/* Пульт сайта: только для Ильи. Илья дальтоник: «ушёл играть» и «закрыл сайт» отличаются рисунком и надписью, не цветом.
+   Сплошное и светлое - ушёл играть, пунктир и штриховка - закрыл сайт. */
+:root{--play:#ffd15c;--left:#8f988f;--hatch:repeating-linear-gradient(135deg,var(--left) 0 2px,transparent 2px 6px)}
+body{font-size:16px;line-height:1.5}
+main{width:min(1120px,100% - 28px);margin-inline:auto;padding-block:max(16px,env(safe-area-inset-top)) 60px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
 .top h1{font-size:34px;line-height:1.1}
 .top p{font-size:13px}
-.refresh{min-height:44px;padding:0 16px;border:1px solid var(--line);font-size:13px;font-weight:600}
-.refresh:hover{border-color:var(--accent)}
-.periods{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:16px;border:1px solid var(--line);background:var(--line)}
-.periods button{min-height:46px;border:0;background:var(--bg);color:var(--muted);font-size:14px;font-weight:600;padding:0 4px}
+.refresh{min-height:44px;padding:0 16px;border:1px solid var(--line);font-size:14px;font-weight:600}
+.refresh:hover{border-color:var(--play)}
+.periods{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:14px;border:1px solid var(--line);background:var(--line)}
+.periods button{min-height:46px;border:0;background:var(--bg);color:var(--muted);font-size:15px;font-weight:600;padding:0 4px}
 .periods button:hover{color:var(--fg)}
-.periods button[aria-pressed=true]{background:#2a312a;color:var(--fg);box-shadow:inset 0 -3px var(--accent)}
-.card{background:var(--panel);border:1px solid var(--line);padding:18px}
-.main-card{margin-top:14px}
-.heads{display:grid;grid-template-rows:repeat(3,auto);grid-auto-flow:column;justify-content:start;column-gap:clamp(20px,6vw,64px)}
-.heads div{display:contents}
-.heads .label{align-self:end;font-size:13px;line-height:1.35;letter-spacing:0;text-transform:none;color:var(--muted)}
-.heads b{align-self:baseline;font-weight:600;line-height:1.05}
-.heads .hero-number{font-size:58px;letter-spacing:-.03em}
-.heads .second{font-size:38px;letter-spacing:-.02em}
-.heads small{font-size:13px;color:var(--muted);margin-top:5px}
-.live{margin-top:14px;font-size:14px;color:var(--fg)}
-.legend{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:20px;font-size:13px;color:var(--muted)}
-.legend span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:7px;border-radius:2px;background:var(--seen)}
-.legend .is-pressed::before{background:var(--pressed)}
-.chart{position:relative;display:grid;grid-template-columns:auto 1fr;gap:0 8px;margin-top:10px}
-.ticks{position:relative;width:max-content;min-width:14px;height:170px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
-.ticks span{position:absolute;right:0;transform:translateY(50%)}
-.ticks i{visibility:hidden;font-style:normal}
-.plot{position:relative;display:flex;height:170px;border-bottom:1px solid #4b544a}
-.plot hr{position:absolute;left:0;right:0;height:1px;margin:0;border:0;background:var(--line)}
-.col{position:relative;flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0;border:0;background:none;cursor:default}
-.col:hover,.col:focus-visible{background:#ffffff0d}
-.col:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
-.col i{display:block;width:min(24px,100% - 2px);background:var(--seen)}
-.col i:first-child{border-radius:4px 4px 0 0}
-.col .is-pressed{background:var(--pressed)}
-.col i+.is-pressed{margin-top:2px}
-.xs{grid-column:2;display:flex;margin-top:6px;font-size:12px;color:var(--muted);height:18px}
-.xs span{flex:1 1 0;min-width:0;display:flex;justify-content:center;white-space:nowrap}
-.tip{position:absolute;z-index:2;bottom:calc(100% - 26px);transform:translateX(-50%);background:#0b0d0c;border:1px solid #4b544a;padding:7px 11px;font-size:13px;line-height:1.45;white-space:nowrap;pointer-events:none}
-.tip strong{display:block}
-.numbers{margin-top:12px;font-size:13px;color:var(--muted)}
-.numbers summary{cursor:pointer;min-height:32px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
-.numbers table{border-collapse:collapse;margin-top:6px;font-variant-numeric:tabular-nums}
-.numbers th,.numbers td{text-align:right;padding:5px 0 5px 26px;border-top:1px solid var(--line);font-weight:400;color:var(--fg)}
-.numbers thead th{color:var(--muted);border:0}
-.numbers th:first-child{text-align:left;padding-left:0}
-.cards{columns:3 330px;column-gap:14px;margin-top:14px}
-.cards .card{break-inside:avoid;margin-bottom:14px}
-.card h2{font-family:var(--body);font-size:17px;font-weight:600;line-height:1.35;letter-spacing:0}
-.card h2+p{font-size:13px;margin-top:2px}
-.rows{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:13px}
-.rows div{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
-.rows strong{overflow-wrap:anywhere;font-weight:400}
-.rows strong{flex:1}
-.rows em,.rows .share{font-style:normal;font-variant-numeric:tabular-nums;white-space:nowrap}
-.rows em{font-weight:600}
-.rows .share{width:44px;text-align:right;font-size:13px;color:var(--muted)}
-.bar{display:flex;gap:2px;height:8px;margin-top:5px}
-.bar i{display:block;background:var(--seen);min-width:2px}
-.bar i:last-child{border-radius:0 4px 4px 0}
-.bar .is-pressed{background:var(--pressed)}
-.rows small{display:block;font-size:13px;line-height:1.4;color:var(--muted);margin-top:5px;overflow-wrap:anywhere}
-.all{min-height:40px;margin-top:8px;border:0;padding:0;font-size:13px;color:var(--muted);text-decoration:underline;text-underline-offset:4px}
-.empty{margin-top:12px;font-size:14px}
-.message{margin-top:18px;padding:22px 18px;font-size:16px;color:var(--fg)}
+.periods button[aria-pressed=true]{background:#2a312a;color:var(--fg);box-shadow:inset 0 -3px var(--play)}
+.card{background:var(--panel);border:1px solid var(--line);padding:18px 16px;margin-top:14px}
+.card h2{font-family:var(--body);font-size:20px;font-weight:600;line-height:1.3;letter-spacing:0}
+.card h2+p{font-size:14px;margin-top:4px}
+.message{padding:22px 18px;color:var(--fg)}
 .is-loading{opacity:.55}
-.how{margin-top:6px;font-size:13px}
-.how summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;color:var(--fg);font-size:14px;text-decoration:underline;text-underline-offset:4px}
+
+/* Главное: зашли, ушли играть, закрыли */
+.main-numbers{--digits:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px}
+.main-numbers div{padding-top:12px;border-top:6px solid var(--fg)}
+.main-numbers .is-play{border-color:var(--play)}
+.main-numbers .is-left{border:0;padding-top:18px;background:var(--hatch) top/100% 6px no-repeat}
+.main-numbers b{display:block;font-size:min(76px,calc(44vw / max(3,var(--digits))));font-weight:600;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.main-numbers span{display:block;margin-top:6px;font-size:15px;line-height:1.3}
+.facts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:7px;font-size:15px}
+.facts li{padding-left:20px;position:relative}
+.facts li::before{content:"";position:absolute;left:3px;top:.62em;width:7px;height:7px;background:var(--fg);transform:rotate(45deg)}
+
+/* Дороги: одна линия - один человек */
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px;font-size:14px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:9px}
+.legend svg{flex:none}
+.legend i{width:16px;height:16px;border:1px solid var(--left);background:var(--hatch)}
+.legend .is-play{background:var(--play);border-color:var(--play)}
+.sides{display:flex;justify-content:space-between;margin-top:16px;font-size:13px;font-weight:600;color:var(--muted)}
+.flow{position:relative;margin-top:8px}
+.flow svg{position:absolute;inset:0;overflow:visible}
+.flow .is-new{animation:reveal .9s cubic-bezier(.3,.6,.3,1) both}
+@keyframes reveal{from{clip-path:inset(-10px 100% -10px 0)}to{clip-path:inset(-10px 0 -10px 0)}}
+.flow path{fill:none;stroke-linecap:round;transition:opacity .2s}
+.flow .is-play{stroke:var(--play)}
+.flow .is-left{stroke:var(--left);stroke-dasharray:1 8}
+.flow .is-off{opacity:.1}
+.node{position:absolute;display:flex;align-items:baseline;gap:9px;border:0;padding:2px 6px 2px 0;text-align:left;font-size:15px;line-height:1.25;background:var(--panel);transition:opacity .2s}
+.node b{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1}
+.node.is-to{flex-direction:row-reverse;text-align:right;padding:2px 0 2px 6px}
+.node.is-off{opacity:.35}
+.node span{overflow-wrap:anywhere}
+.node:hover span,.node[aria-pressed=true] span{text-decoration:underline;text-underline-offset:4px}
+.say{margin-top:16px;padding:12px 14px;border-left:4px solid var(--play);background:#232824;color:var(--fg);font-size:16px}
+
+/* Кто приходил */
+.people{list-style:none;margin:14px 0 0;padding:0}
+.people li{display:grid;grid-template-columns:58px 1fr;gap:2px 10px;padding:12px 0;border-top:1px solid var(--line)}
+.people time{font-weight:600;font-variant-numeric:tabular-nums}
+.people .who{font-weight:600}
+.people .way{grid-column:2;color:var(--muted);font-size:15px}
+.people .way i{font-style:normal;color:var(--fg);padding:0 4px}
+.people .end{grid-column:2;justify-self:start;margin-top:5px;padding:4px 11px;font-size:14px;font-weight:600;border:2px dashed var(--left);color:var(--fg)}
+.people .is-play .end{border:2px solid var(--play);background:var(--play);color:#17140a}
+@media(min-width:820px){
+  .card{padding:22px 24px}
+  .people li{grid-template-columns:64px 230px 1fr auto;align-items:center;gap:14px}
+  .people .way,.people .end{grid-column:auto;margin:0}
+  .main-numbers{gap:0 26px}
+}
+
+/* Когда */
+.chart{display:flex;align-items:flex-end;height:190px;margin-top:20px;border-bottom:1px solid #5a635b}
+.chart div{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.chart b{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.5}
+.chart i{display:block;width:min(30px,100% - 3px)}
+.chart .is-left{background:var(--hatch);border:1px solid var(--left);border-bottom:0}
+.chart .is-play{background:var(--play)}
+.marks{display:flex;margin-top:6px;font-size:12px;color:var(--muted);height:18px}
+.marks span{flex:1 1 0;min-width:0;display:flex;justify-content:center;white-space:nowrap}
+.marks span:last-child{justify-content:flex-end}
+
+/* Остальные списки */
+.cards{columns:3 300px;column-gap:14px}
+.cards .card{break-inside:avoid;margin:0 0 14px}
+.rows{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:12px}
+.rows div{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.rows strong{flex:1;font-weight:400;overflow-wrap:anywhere}
+.rows em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums}
+.rows span{display:block;height:6px;margin-top:4px;background:#c9cdc4;min-width:3px}
+.rows small{display:block;font-size:14px;line-height:1.4;color:var(--muted);margin-top:4px}
+.all{min-height:44px;margin-top:8px;border:0;padding:0;font-size:15px;color:var(--fg);text-decoration:underline;text-underline-offset:4px}
+.how{margin-top:14px;font-size:14px}
+.how summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;color:var(--fg);font-size:15px;text-decoration:underline;text-underline-offset:4px}
 .how p{max-width:720px;margin-top:8px}
-.me{display:flex;gap:12px;align-items:flex-start;margin-top:6px;padding:14px 0;font-size:14px;cursor:pointer}
-.me input{width:22px;height:22px;margin:0;flex:none;accent-color:var(--accent)}
+.me{display:flex;gap:12px;align-items:flex-start;margin-top:4px;padding:14px 0;font-size:15px;cursor:pointer}
+.me input{width:22px;height:22px;margin:0;flex:none;accent-color:var(--play)}
 .me small{display:block;font-size:13px;color:var(--muted)}
-@media(min-width:900px){.ticks,.plot{height:210px}.heads .hero-number{font-size:68px}.heads .second{font-size:44px}.card{padding:22px}}
+@media(prefers-reduced-motion:reduce){.flow .is-new{animation:none}.flow path,.node{transition:none}}
 </style>
 </head>
 <body>
@@ -95,20 +117,40 @@ main{width:min(1180px,100% - 32px);margin-inline:auto;padding-block:max(18px,env
   <nav class="periods" id="periods" aria-label="За какое время" hidden></nav>
   <p class="card message" id="message" role="status">Загружаю цифры…</p>
   <div id="board" hidden>
-    <section class="card main-card">
-      <div class="heads" id="heads"></div>
-      <p class="live" id="live"></p>
-      <div class="legend"><span class="is-pressed">нажали «играть» или «скачать»</span><span>зашли и не нажали</span></div>
-      <div class="chart" id="chart"></div>
-      <details class="numbers" id="numbers"><summary>То же цифрами</summary><table></table></details>
+    <section class="card">
+      <div class="main-numbers" id="main-numbers"></div>
+      <ul class="facts" id="facts"></ul>
     </section>
-    <div class="cards" id="cards"></div>
+    <section class="card" id="ways-card">
+      <h2>Откуда пришли и куда ушли</h2>
+      <p id="unit"></p>
+      <div class="legend">
+        <span><svg width="38" height="8" aria-hidden="true"><path d="M3 4h32" stroke="#ffd15c" stroke-width="4" stroke-linecap="round"/></svg>ушёл играть</span>
+        <span><svg width="38" height="8" aria-hidden="true"><path d="M3 4h32" stroke="#8f988f" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 8"/></svg>закрыл сайт</span>
+      </div>
+      <div class="sides"><span>Откуда пришли</span><span>Куда ушли</span></div>
+      <div class="flow" id="flow"></div>
+      <p class="say" id="say" role="status"></p>
+    </section>
+    <section class="card" id="people-card">
+      <h2>Кто приходил</h2>
+      <p>Новые сверху. Страна примерная, по часам телефона.</p>
+      <ol class="people" id="people"></ol>
+    </section>
+    <section class="card" id="chart-card">
+      <h2 id="chart-title">Когда заходили</h2>
+      <div class="legend"><span><i class="is-play"></i>ушли играть</span><span><i></i>закрыли сайт</span></div>
+      <div class="chart" id="chart" role="img"></div>
+      <div class="marks" id="marks" aria-hidden="true"></div>
+    </section>
+    <div class="cards" id="cards" style="margin-top:14px"></div>
   </div>
   <details class="how"><summary>Как это считается</summary>
-    <p>Заход - человек открыл сайт из ролика, из поиска, по ссылке или через QR. Если он вернулся позже, это ещё один заход: счётчик никого не запоминает и ничего не оставляет в чужом телефоне. Поэтому людей всегда чуть меньше, чем заходов.</p>
-    <p>«Нажали» - сколько заходов закончились кнопкой магазина или площадки. Скачал ли человек игру дальше, сайт не видит.</p>
-    <p>Страна примерная: по часовому поясу телефона, VPN на неё не влияет. Часы и сутки по Белграду, летом день меняется в час ночи.</p>
-    <p>Роботы поисковиков не считаются. Небольшая часть людей не попадёт в счёт, если у них закрыт доступ к Google.</p>
+    <p>Человек считается, когда он коснулся экрана или шевельнул мышью. Роботы открывают страницу и ничего не трогают, поэтому они стоят отдельной строкой и в счёт не идут.</p>
+    <p>Счётчик никого не запоминает. Если человек вернулся через час, это будет ещё один человек.</p>
+    <p>«Ушёл играть» - нажал кнопку магазина или площадки. Скачал ли он игру дальше, сайт не видит.</p>
+    <p>«Не видно откуда» - человек сам набрал адрес, открыл закладку или пришёл из приложения, которое об этом молчит.</p>
+    <p>Страна - по часовому поясу телефона, VPN её не меняет. Часы и сутки по Белграду, летом день меняется в час ночи.</p>
   </details>
   <label class="me"><input type="checkbox" id="me"><span>Не считать меня на этом устройстве<small>Отметь на своём телефоне и компьютере, чтобы твои заходы не портили цифры.</small></span></label>
 </main>
@@ -116,7 +158,13 @@ main{width:min(1180px,100% - 32px);margin-inline:auto;padding-block:max(18px,env
 'use strict';
 const DAY = 864e5;
 const START = Date.UTC(2026, 11, 24) / DAY;  // первый день счётчика
-const FOLDER = 'https://firestore.googleapis.com/v1/projects/europe-at-war/databases/(default)/documents/site_counts/';
+const ALIVE = Date.UTC(2026, 11, 26) / DAY;  // с этого дня счётчик сам отличает живых от роботов и пишет дороги
+// Первые два дня роботы считались вместе с людьми. Отделены руками 25.12.2026: все с компьютера, по-английски, из Калифорнии и Лондона.
+const ROBOTS = {
+  [START]: {count: 5, f: {direct: 5}, d: {pc: 5}, g: {'America.Los_Angeles': 5}},
+  [START + 1]: {count: 21, f: {direct: 14, 'google.com': 7}, s: {'google.com~playgama.com': 1}, d: {pc: 21}, g: {'America.Los_Angeles': 13, 'Europe.London': 8}},
+};
+const BASE = 'https://firestore.googleapis.com/v1/projects/europe-at-war/databases/(default)/documents/';
 const $ = id => document.getElementById(id);
 const make = (tag, text, className) => {
   const node = document.createElement(tag);
@@ -132,34 +180,37 @@ const memory = {
 /* ---------- Названия ---------- */
 const VIDEOS = {
   botymir: 'Кто захватит мир?', botymiren: 'Кто захватит мир?', mrwolf1: 'Игрок номер один', player1en: 'Игрок номер один',
+  lux1ru: '1 регион против всей Европы', sorry1ru: 'Канада напала на США', sorry1en: 'Канада напала на США',
+  you1ru: 'Это ты. Удачи', you1en: 'Это ты. Удачи', poland1ru: 'Ты Польша. 1936 год', poland1en: 'Ты Польша. 1936 год',
   moroz1: 'Генерал Мороз', frost1en: 'Генерал Мороз', loan1ru: 'Агата Линдквист', loan1en: 'Агата Линдквист',
   steppe1ru: 'Янош Керекеш', steppe1en: 'Янош Керекеш', cat1ru: 'Кот на ферме', cat1en: 'Кот на ферме',
 };
+const BLOGGERS = {storm: 'Storm', machiavellian: 'MachiavellianStrategist', kerem: 'Kerem Yılmaz'};
 const SITES = [
   [/(^|\.)(youtube\.com|youtu\.be)$|^com\.google\.android\.youtube$/, 'YouTube, по ссылке'],
-  [/^(com\.)?google\.|(^|\.)google\.[a-z.]+$|googlequicksearchbox/, 'Google'],
-  [/(^|\.)(yandex\.[a-z.]+|ya\.ru|dzen\.ru)$|^ru\.yandex/, 'Яндекс'],
+  [/^(com\.)?google\.|(^|\.)google\.[a-z.]+$|googlequicksearchbox/, 'Google, поиск'],
+  [/(^|\.)(yandex\.[a-z.]+|ya\.ru|dzen\.ru)$|^ru\.yandex/, 'Яндекс, поиск'],
   [/(^|\.)(vk\.(com|ru)|vk\.me)$|vkontakte/, 'ВКонтакте'],
   [/(^|\.)(t\.me|telegram\.org|telegram\.me)$|telegram/, 'Telegram'],
-  [/discord/, 'Discord'], [/(^|\.)bing\.com$/, 'Bing'], [/duckduckgo/, 'DuckDuckGo'], [/instagram/, 'Инстаграм'],
-  [/facebook|(^|\.)fb\.com$/, 'Facebook'], [/reddit/, 'Reddit'], [/tiktok|musically/, 'ТикТок'], [/(^|\.)ok\.ru$/, 'Одноклассники'],
+  [/discord/, 'Discord'], [/(^|\.)bing\.com$/, 'Bing, поиск'], [/duckduckgo/, 'DuckDuckGo, поиск'], [/instagram|^ig$/, 'Инстаграм'],
+  [/facebook|(^|\.)fb\.com$|^fb$/, 'Facebook'], [/reddit/, 'Reddit'], [/tiktok|musically/, 'ТикТок'], [/(^|\.)ok\.ru$/, 'Одноклассники'],
   [/^(chatgpt|openai|claude|perplexity)\.|(^|\.)(chatgpt|openai|perplexity)\.com$|(^|\.)claude\.ai$|gemini\.google\.com$/, 'Нейросети'],
   [/github/, 'Твоя страница на GitHub'], [/^com\.android\.vending$/, 'Google Play'], [/kongregate/, 'Kongregate'],
 ];
 function sourceName(key) {
-  if (key === 'direct') return 'Напрямую';
+  if (key === 'direct') return 'Не видно откуда';
   if (key === 'inside' || key === 'fugames.studio') return 'Уже был на сайте';
   if (key === 'site:qr') return 'QR с нашего сайта';
   const [place, tag] = key.split(':');
   if (tag !== undefined) {
     if (place === 'youtube' && VIDEOS[tag]) return `Ролик «${VIDEOS[tag]}»${tag.endsWith('en') ? ', английский' : ''}`;
+    if (place === 'youtube' && BLOGGERS[tag]) return `Блогер ${BLOGGERS[tag]}`;
     if (place === 'youtube' && /^ep\d+$/.test(tag)) return `HOI4 с Данилом, серия ${tag.slice(2)}`;
-    return `${place}, метка ${tag}`;
+    return `${sourceName(place)}, метка ${tag}`;
   }
   const site = SITES.find(([shape]) => shape.test(key));
   return site ? site[1] : key;
 }
-const SOURCE_NOTES = {'Напрямую': 'набрали адрес, открыли закладку или пришли из приложения, которое не говорит откуда'};
 const PLACES = {
   'play.google.com': 'Google Play', 'yandex.ru': 'Яндекс Игры', 'playhop.com': 'Playhop', 'playgama.com': 'Playgama', 'kongregate.com': 'Kongregate',
   'gamepix.com': 'GamePix', 'gamedistribution.com': 'GameDistribution', 'html5.gamedistribution.com': 'GameDistribution', 'vk.ru': 'ВК Игры',
@@ -176,62 +227,72 @@ const PAGES = {
   'juicy-apple': 'Juicy Apple', 'sins-and-desires': 'Sins and Desires', 'site-privacy': 'Политика сайта', 'game-privacy': 'Политика игры',
   'game-terms': 'Условия игры', 404: 'Страница не найдена',
 };
-const DEVICES = {droid: 'Android', ios: 'iPhone и iPad', pc: 'Компьютер'};
+const DEVICES = {droid: 'Android', ios: 'iPhone', pc: 'Компьютер'};
+const STAYED = {9: 'закрыл почти сразу', 30: 'посмотрел полминуты', 60: 'посмотрел минуту', 200: 'смотрел минуты три', 999: 'смотрел больше пяти минут'};
 // Страна и её часовые пояса, «/» заменён на точку. Собрано из данных Unicode ICU 78.
 const ZONES = Object.fromEntries('AD Europe.Andorra|AE Asia.Dubai|AF Asia.Kabul|AG America.Antigua|AI America.Anguilla|AL Europe.Tirane|AM Asia.Yerevan|AO Africa.Luanda|AQ Antarctica.Casey Antarctica.Davis Antarctica.DumontDUrville Antarctica.Mawson Antarctica.McMurdo Antarctica.Palmer Antarctica.Rothera Antarctica.Syowa Antarctica.Troll Antarctica.Vostok|AR America.Argentina.Buenos_Aires America.Argentina.Catamarca America.Argentina.Cordoba America.Argentina.Jujuy America.Argentina.La_Rioja America.Argentina.Mendoza America.Argentina.Rio_Gallegos America.Argentina.Salta America.Argentina.San_Juan America.Argentina.San_Luis America.Argentina.Tucuman America.Argentina.Ushuaia America.Buenos_Aires America.Catamarca America.Cordoba America.Jujuy America.Mendoza|AS Pacific.Pago_Pago|AT Europe.Vienna|AU Antarctica.Macquarie Australia.Adelaide Australia.Brisbane Australia.Broken_Hill Australia.Darwin Australia.Eucla Australia.Hobart Australia.Lindeman Australia.Lord_Howe Australia.Melbourne Australia.Perth Australia.Sydney|AW America.Aruba|AX Europe.Mariehamn|AZ Asia.Baku|BA Europe.Sarajevo|BB America.Barbados|BD Asia.Dhaka|BE Europe.Brussels|BF Africa.Ouagadougou|BG Europe.Sofia|BH Asia.Bahrain|BI Africa.Bujumbura|BJ Africa.Porto-Novo|BL America.St_Barthelemy|BM Atlantic.Bermuda|BN Asia.Brunei|BO America.La_Paz|BQ America.Kralendijk|BR America.Araguaina America.Bahia America.Belem America.Boa_Vista America.Campo_Grande America.Cuiaba America.Eirunepe America.Fortaleza America.Maceio America.Manaus America.Noronha America.Porto_Velho America.Recife America.Rio_Branco America.Santarem America.Sao_Paulo|BS America.Nassau|BT Asia.Thimphu|BW Africa.Gaborone|BY Europe.Minsk|BZ America.Belize|CA America.Atikokan America.Blanc-Sablon America.Cambridge_Bay America.Coral_Harbour America.Creston America.Dawson America.Dawson_Creek America.Edmonton America.Fort_Nelson America.Glace_Bay America.Goose_Bay America.Halifax America.Inuvik America.Iqaluit America.Moncton America.Montreal America.Rankin_Inlet America.Regina America.Resolute America.St_Johns America.Swift_Current America.Toronto America.Vancouver America.Whitehorse America.Winnipeg|CC Indian.Cocos|CD Africa.Kinshasa Africa.Lubumbashi|CF Africa.Bangui|CG Africa.Brazzaville|CH Europe.Zurich|CI Africa.Abidjan|CK Pacific.Rarotonga|CL America.Coyhaique America.Punta_Arenas America.Santiago Pacific.Easter|CM Africa.Douala|CN Asia.Chongqing Asia.Harbin Asia.Kashgar Asia.Shanghai Asia.Urumqi|CO America.Bogota|CR America.Costa_Rica|CU America.Havana|CV Atlantic.Cape_Verde|CW America.Curacao|CX Indian.Christmas|CY Asia.Famagusta Asia.Nicosia|CZ Europe.Prague|DE Europe.Berlin Europe.Busingen|DJ Africa.Djibouti|DK Europe.Copenhagen|DM America.Dominica|DO America.Santo_Domingo|DZ Africa.Algiers|EC America.Guayaquil Pacific.Galapagos|EE Europe.Tallinn|EG Africa.Cairo|EH Africa.El_Aaiun|ER Africa.Asmara Africa.Asmera|ES Africa.Ceuta Atlantic.Canary Europe.Madrid|ET Africa.Addis_Ababa|FI Europe.Helsinki|FJ Pacific.Fiji|FK Atlantic.Stanley|FM Pacific.Chuuk Pacific.Kosrae Pacific.Pohnpei Pacific.Ponape Pacific.Truk|FO Atlantic.Faeroe Atlantic.Faroe|FR Europe.Paris|GA Africa.Libreville|GB Europe.Belfast Europe.London|GD America.Grenada|GE Asia.Tbilisi|GF America.Cayenne|GG Europe.Guernsey|GH Africa.Accra|GI Europe.Gibraltar|GL America.Danmarkshavn America.Godthab America.Nuuk America.Scoresbysund America.Thule|GM Africa.Banjul|GN Africa.Conakry|GP America.Guadeloupe|GQ Africa.Malabo|GR Europe.Athens|GS Atlantic.South_Georgia|GT America.Guatemala|GU Pacific.Guam|GW Africa.Bissau|GY America.Guyana|HK Asia.Hong_Kong|HN America.Tegucigalpa|HR Europe.Zagreb|HT America.Port-au-Prince|HU Europe.Budapest|ID Asia.Jakarta Asia.Jayapura Asia.Makassar Asia.Pontianak|IE Europe.Dublin|IL Asia.Jerusalem Asia.Tel_Aviv|IM Europe.Isle_of_Man|IN Asia.Calcutta Asia.Kolkata|IO Indian.Chagos|IQ Asia.Baghdad|IR Asia.Tehran|IS Atlantic.Reykjavik|IT Europe.Rome|JE Europe.Jersey|JM America.Jamaica|JO Asia.Amman|JP Asia.Tokyo|KE Africa.Nairobi|KG Asia.Bishkek|KH Asia.Phnom_Penh|KI Pacific.Enderbury Pacific.Kanton Pacific.Kiritimati Pacific.Tarawa|KM Indian.Comoro|KN America.St_Kitts|KP Asia.Pyongyang|KR Asia.Seoul|KW Asia.Kuwait|KY America.Cayman|KZ Asia.Almaty Asia.Aqtau Asia.Aqtobe Asia.Atyrau Asia.Oral Asia.Qostanay Asia.Qyzylorda|LA Asia.Vientiane|LB Asia.Beirut|LC America.St_Lucia|LI Europe.Vaduz|LK Asia.Colombo|LR Africa.Monrovia|LS Africa.Maseru|LT Europe.Vilnius|LU Europe.Luxembourg|LV Europe.Riga|LY Africa.Tripoli|MA Africa.Casablanca|MC Europe.Monaco|MD Europe.Chisinau|ME Europe.Podgorica|MF America.Marigot|MG Indian.Antananarivo|MH Pacific.Kwajalein Pacific.Majuro|MK Europe.Skopje|ML Africa.Bamako|MM Asia.Rangoon Asia.Yangon|MN Asia.Choibalsan Asia.Hovd Asia.Ulaanbaatar|MO Asia.Macau|MP Pacific.Saipan|MQ America.Martinique|MR Africa.Nouakchott|MS America.Montserrat|MT Europe.Malta|MU Indian.Mauritius|MV Indian.Maldives|MW Africa.Blantyre|MX America.Bahia_Banderas America.Cancun America.Chihuahua America.Ciudad_Juarez America.Hermosillo America.Matamoros America.Mazatlan America.Merida America.Mexico_City America.Monterrey America.Ojinaga America.Tijuana|MY Asia.Kuala_Lumpur Asia.Kuching|MZ Africa.Maputo|NA Africa.Windhoek|NC Pacific.Noumea|NE Africa.Niamey|NF Pacific.Norfolk|NG Africa.Lagos|NI America.Managua|NL Europe.Amsterdam|NO Europe.Oslo|NP Asia.Kathmandu Asia.Katmandu|NR Pacific.Nauru|NU Pacific.Niue|NZ Pacific.Auckland Pacific.Chatham|OM Asia.Muscat|PA America.Panama|PE America.Lima|PF Pacific.Gambier Pacific.Marquesas Pacific.Tahiti|PG Pacific.Bougainville Pacific.Port_Moresby|PH Asia.Manila|PK Asia.Karachi|PL Europe.Warsaw|PM America.Miquelon|PN Pacific.Pitcairn|PR America.Puerto_Rico|PS Asia.Gaza Asia.Hebron|PT Atlantic.Azores Atlantic.Madeira Europe.Lisbon|PW Pacific.Palau|PY America.Asuncion|QA Asia.Qatar|RE Indian.Reunion|RO Europe.Bucharest|RS Europe.Belgrade|RU Asia.Anadyr Asia.Barnaul Asia.Chita Asia.Irkutsk Asia.Kamchatka Asia.Khandyga Asia.Krasnoyarsk Asia.Magadan Asia.Novokuznetsk Asia.Novosibirsk Asia.Omsk Asia.Sakhalin Asia.Srednekolymsk Asia.Tomsk Asia.Ust-Nera Asia.Vladivostok Asia.Yakutsk Asia.Yekaterinburg Europe.Astrakhan Europe.Kaliningrad Europe.Kirov Europe.Moscow Europe.Samara Europe.Saratov Europe.Ulyanovsk Europe.Volgograd|RW Africa.Kigali|SA Asia.Riyadh|SB Pacific.Guadalcanal|SC Indian.Mahe|SD Africa.Khartoum|SE Europe.Stockholm|SG Asia.Singapore|SH Atlantic.St_Helena|SI Europe.Ljubljana|SJ Arctic.Longyearbyen|SK Europe.Bratislava|SL Africa.Freetown|SM Europe.San_Marino|SN Africa.Dakar|SO Africa.Mogadishu|SR America.Paramaribo|SS Africa.Juba|ST Africa.Sao_Tome|SV America.El_Salvador|SX America.Lower_Princes|SY Asia.Damascus|SZ Africa.Mbabane|TC America.Grand_Turk|TD Africa.Ndjamena|TF Indian.Kerguelen|TG Africa.Lome|TH Asia.Bangkok|TJ Asia.Dushanbe|TK Pacific.Fakaofo|TL Asia.Dili|TM Asia.Ashgabat|TN Africa.Tunis|TO Pacific.Tongatapu|TR Asia.Istanbul Europe.Istanbul|TT America.Port_of_Spain|TV Pacific.Funafuti|TW Asia.Taipei|TZ Africa.Dar_es_Salaam|UA Europe.Kiev Europe.Kyiv Europe.Simferopol Europe.Uzhgorod Europe.Zaporozhye|UG Africa.Kampala|UM Pacific.Midway Pacific.Wake|US America.Adak America.Anchorage America.Boise America.Chicago America.Denver America.Detroit America.Indiana.Indianapolis America.Indiana.Knox America.Indiana.Marengo America.Indiana.Petersburg America.Indiana.Tell_City America.Indiana.Vevay America.Indiana.Vincennes America.Indiana.Winamac America.Indianapolis America.Juneau America.Kentucky.Louisville America.Kentucky.Monticello America.Los_Angeles America.Louisville America.Menominee America.Metlakatla America.New_York America.Nome America.North_Dakota.Beulah America.North_Dakota.Center America.North_Dakota.New_Salem America.Phoenix America.Sitka America.Yakutat Pacific.Honolulu|UY America.Montevideo|UZ Asia.Samarkand Asia.Tashkent|VA Europe.Vatican|VC America.St_Vincent|VE America.Caracas|VG America.Tortola|VI America.St_Thomas|VN Asia.Ho_Chi_Minh Asia.Saigon|VU Pacific.Efate|WF Pacific.Wallis|WS Pacific.Apia|YE Asia.Aden|YT Indian.Mayotte|ZA Africa.Johannesburg|ZM Africa.Lusaka|ZW Africa.Harare'.split('|').flatMap(line => {
   const [country, ...zones] = line.split(' ');
   return zones.map(zone => [zone, country]);
 }));
-const intl = type => {
+const countries = (() => {
   try {
-    const names = new Intl.DisplayNames(['ru'], {type});
+    const names = new Intl.DisplayNames(['ru'], {type: 'region'});
     return code => { try { return names.of(code); } catch { return code; } };
   } catch { return code => code; }
-};
-const countries = intl('region');
-const languages = intl('language');
+})();
 const SHORT = {US: 'США', AE: 'ОАЭ'};
 const countryName = zone => ZONES[zone] ? SHORT[ZONES[zone]] || countries(ZONES[zone]) : 'Не понять';
-const languageName = code => {
-  const name = code === 'none' ? 'не понять' : languages(code);
-  return name[0].toUpperCase() + name.slice(1);
+// Место внутри большой страны: по московскому времени живёт полстраны, поэтому Москву городом не называем.
+const CITIES = Object.fromEntries(`Europe.Moscow запад России|Europe.Kaliningrad Калининград|Europe.Samara Самара|Europe.Saratov Саратов|Europe.Volgograd Волгоград|Europe.Astrakhan Астрахань|Europe.Ulyanovsk Ульяновск|Europe.Kirov Киров|Asia.Yekaterinburg Урал|Asia.Omsk Омск|Asia.Novosibirsk Новосибирск|Asia.Barnaul Барнаул|Asia.Tomsk Томск|Asia.Novokuznetsk Новокузнецк|Asia.Krasnoyarsk Красноярск|Asia.Irkutsk Иркутск|Asia.Chita Чита|Asia.Yakutsk Якутск|Asia.Vladivostok Владивосток|Asia.Magadan Магадан|Asia.Sakhalin Сахалин|Asia.Kamchatka Камчатка|Asia.Anadyr Анадырь|America.New_York восток США|America.Detroit Детройт|America.Chicago центр США|America.Denver горные штаты|America.Phoenix Аризона|America.Los_Angeles запад США|America.Anchorage Аляска|Pacific.Honolulu Гавайи|America.Toronto Торонто|America.Vancouver Ванкувер|America.Edmonton Альберта|America.Winnipeg Виннипег|America.Halifax Галифакс|Asia.Almaty Алматы|Asia.Aqtobe Актобе|Asia.Aqtau Актау|Asia.Atyrau Атырау|Asia.Oral Уральск|Asia.Qostanay Костанай|Asia.Qyzylorda Кызылорда|America.Sao_Paulo Сан-Паулу|America.Mexico_City Мехико|America.Monterrey Монтеррей|America.Tijuana Тихуана|Australia.Sydney Сидней|Australia.Melbourne Мельбурн|Australia.Brisbane Брисбен|Australia.Perth Перт|Atlantic.Canary Канары|Asia.Jakarta Джакарта|Europe.Simferopol Крым`.split('|').map(line => {
+  const cut = line.indexOf(' ');
+  return [line.slice(0, cut), line.slice(cut + 1)];
+}));
+const placeName = zone => {
+  const city = CITIES[zone] || '', country = countryName(zone);
+  return !city ? country : /России|США/.test(city) ? city[0].toUpperCase() + city.slice(1) : `${country}, ${city}`;
 };
 
 /* ---------- Цифры: таблица «строка x день месяца», сутки по зимнему Белграду (UTC+1) ---------- */
 const months = new Map();
+const ways = new Map();  // день -> дороги людей
 const today = () => Math.floor((Date.now() + 36e5) / DAY);
 const date = day => new Date(day * DAY);
 const monthOf = day => date(day).getUTCFullYear() * 100 + date(day).getUTCMonth() + 1;
 const range = (from, to) => Array.from({length: to - from + 1}, (_, i) => from + i);
 const key = Number((/^#(\d{5,10})$/.exec(location.hash) || [])[1] || memory.get('fugames.pult'));
 
-async function load(month) {
-  const answer = await fetch(`${FOLDER}${month}:runQuery`, {
+async function read(folder) {
+  const answer = await fetch(`${BASE}${folder}:runQuery`, {
     method: 'POST', credentials: 'omit', body: JSON.stringify({structuredQuery: {from: [{collectionId: 'rows'}], limit: key}}),
   });
   if (answer.status === 403) throw new Error('key');
   if (!answer.ok) throw new Error('network');
-  const rows = {};
-  for (const {document: row} of await answer.json()) {
-    if (!row) continue;
-    const cells = {};
-    for (const [day, value] of Object.entries(row.fields || {})) cells[day] = Number(value.integerValue || 0);
-    rows[row.name.split('/').pop()] = {cells, last: Date.parse(row.updateTime)};
-  }
-  months.set(month, rows);
+  return (await answer.json()).filter(line => line.document).map(({document: row}) =>
+    [row.name.split('/').pop(), Object.fromEntries(Object.entries(row.fields || {}).map(([k, value]) => [k, Number(value.integerValue || 0)])), Date.parse(row.createTime), Date.parse(row.updateTime)]);
 }
-// Итог по строкам одного вида за выбранные дни: Map(имя -> сколько).
+async function load(month) {
+  months.set(month, Object.fromEntries((await read(`site_counts/${month}`)).map(([name, cells, , last]) => [name, {cells, last}])));
+}
+async function loadWays(day) {
+  ways.set(day, day < ALIVE ? [] : (await read(`site_days/${monthOf(day) * 100 + date(day).getUTCDate()}`)).map(([name, cells, first, last]) => {
+    const [kind, hour, source, device, zone, language, page, end] = name.split('~');
+    return {kind, hour: Number(hour), who: [source, device, zone, language].join('~'), source, device, zone, page, end, n: cells.n, first, last};
+  }));
+}
+// Итог по строкам одного вида за выбранные дни: Map(имя -> сколько). За первые дни вычитает роботов.
 function sum(kind, days) {
   const totals = new Map();
   for (const day of days) {
-    const cell = date(day).getUTCDate();
+    const cell = date(day).getUTCDate(), robots = (ROBOTS[day] || {})[kind] || {};
     for (const [name, {cells}] of Object.entries(months.get(monthOf(day)) || {})) {
-      if (name.startsWith(kind + '~') && cells[cell]) totals.set(name.slice(2), (totals.get(name.slice(2)) || 0) + cells[cell]);
+      const n = name.startsWith(kind + '~') ? (cells[cell] || 0) - (robots[name.slice(2)] || 0) : 0;
+      if (n > 0) totals.set(name.slice(2), (totals.get(name.slice(2)) || 0) + n);
     }
   }
   return totals;
 }
 const count = totals => [...totals.values()].reduce((a, b) => a + b, 0);
+const robots = days => days.reduce((all, day) => all + (ROBOTS[day] ? ROBOTS[day].count : Math.max(0, count(sum('x', [day])) - count(sum('d', [day])))), 0);
 function renamed(totals, name) {
   const result = new Map();
   for (const [k, n] of totals) result.set(name(k), (result.get(name(k)) || 0) + n);
@@ -244,11 +305,185 @@ const plural = new Intl.PluralRules('ru');
 const words = (n, one, few, many) => `${number(n)} ${{one, few, many, other: few}[plural.select(n)]}`;
 const dayName = day => date(day).toLocaleDateString('ru-RU', {day: 'numeric', month: 'long', timeZone: 'UTC'});
 const weekday = day => date(day).toLocaleDateString('ru-RU', {weekday: 'short', timeZone: 'UTC'});
-const share = (part, all) => all ? `${Math.round(part / all * 100)} %` : '';
-function moment(time) {
-  const then = new Date(time), clock = then.toLocaleTimeString('ru-RU', {hour: '2-digit', minute: '2-digit'});
-  const days = Math.round((new Date().setHours(0, 0, 0, 0) - new Date(time).setHours(0, 0, 0, 0)) / DAY);
-  return days === 0 ? `в ${clock}` : days === 1 ? `вчера в ${clock}` : `${then.toLocaleDateString('ru-RU', {day: 'numeric', month: 'long'})} в ${clock}`;
+const clockOf = time => new Date(time).toLocaleTimeString('ru-RU', {hour: '2-digit', minute: '2-digit'});
+
+/* ---------- Дороги: кто откуда пришёл и куда ушёл ---------- */
+const CLOSED = 'Закрыли сайт';
+function roads(days) {
+  const came = renamed(sum('f', days), sourceName), went = {};
+  for (const [name, n] of sum('s', days)) {
+    const cut = name.lastIndexOf('~'), source = sourceName(name.slice(0, cut)), place = PLACES[name.slice(cut + 1)] || name.slice(cut + 1);
+    (went[source] ||= {})[place] = (went[source][place] || 0) + n;
+  }
+  const links = [];
+  for (const source of new Set([...came.keys(), ...Object.keys(went)])) {
+    const places = Object.entries(went[source] || {}).sort((a, b) => b[1] - a[1]);
+    // Нажал дважды или пришёл до полуночи: людей не бывает меньше одного и не бывает больше, чем пришло.
+    let left = came.get(source) || places.reduce((all, [, n]) => all + n, 0);
+    for (const [place, n] of places) {
+      if (left) links.push({from: source, to: place, n: Math.min(n, left)});
+      left -= Math.min(n, left);
+    }
+    if (left) links.push({from: source, to: CLOSED, n: left});
+  }
+  return links;
+}
+const total = (links, side) => {
+  const result = new Map();
+  for (const link of links) result.set(link[side], (result.get(link[side]) || 0) + link.n);
+  return result;
+};
+// Не больше limit названий с каждой стороны, хвост складываем в одно.
+function short(links, side, limit, tail) {
+  const names = [...total(links, side)].filter(([name]) => name !== CLOSED).sort((a, b) => b[1] - a[1]).map(([name]) => name);
+  if (names.length <= limit) return links;
+  const rest = new Set(names.slice(limit - 1)), title = tail(rest.size), merged = new Map();
+  for (const link of links) {
+    const one = rest.has(link[side]) ? {...link, [side]: title} : link, id = one.from + '\n' + one.to;
+    merged.set(id, merged.has(id) ? {...one, n: merged.get(id).n + one.n} : one);
+  }
+  return [...merged.values()];
+}
+const verb = (n, one, many) => `${plural.select(n) === 'one' ? one : many} ${number(n)}`;
+const list = pairs => pairs.map(([name, n]) => `${name} - ${number(n)}`).join(', ');
+function story(links, side, name) {
+  const mine = links.filter(link => link[side] === name), all = mine.reduce((a, link) => a + link.n, 0);
+  if (side === 'from') {
+    const played = mine.filter(link => link.to !== CLOSED), n = played.reduce((a, link) => a + link.n, 0), places = [...total(played, 'to')].sort((a, b) => b[1] - a[1]);
+    const where = places.length === 1 ? places[0][0] : list(places);
+    return `${name}: ${verb(all, 'пришёл', 'пришли')}, ${!n ? 'играть не ушёл никто' : `${n === all && all > 1 ? 'все ушли играть' : verb(n, 'ушёл играть', 'ушли играть')} (${where})`}${n && n < all ? `, ${verb(all - n, 'закрыл сайт', 'закрыли сайт')}` : ''}.`;
+  }
+  const from = [...total(mine, 'from')].sort((a, b) => b[1] - a[1]);
+  return `${name === CLOSED ? 'Закрыли сайт и не нажали «играть»' : name}: ${number(all)}. Откуда ${all === 1 ? 'пришёл' : 'пришли'}: ${from.length === 1 ? from[0][0] : list(from)}.`;
+}
+let shown = null, shownWidth = 0, shownKey = '';
+function drawFlow(links) {
+  const box = $('flow'), width = box.clientWidth, wide = width >= 720, picture = JSON.stringify(links);
+  const fresh = picture !== shownKey;  // линии выезжают, когда картина новая, а не при повороте телефона
+  [shown, shownWidth, shownKey] = [links, width, picture];
+  const all = links.reduce((a, link) => a + link.n, 0);
+  links = short(short(links, 'from', wide ? 9 : 7, n => `Ещё ${words(n, 'место', 'места', 'мест')}`), 'to', wide ? 8 : 6, n => `Ещё ${words(n, 'площадка', 'площадки', 'площадок')}`);
+  const unit = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000].find(k => all / k <= (wide ? 60 : 44)) || Math.ceil(all / 60);
+  $('unit').textContent = unit === 1 ? 'Одна линия - один человек. Нажми на название, и я расскажу про него.' : `Одна линия - примерно ${words(unit, 'человек', 'человека', 'человек')}. Нажми на название, и я расскажу про него.`;
+  const step = wide ? 8 : 7, thick = wide ? 4 : 3.5, gap = wide ? 18 : 16;
+  const sides = {};
+  box.replaceChildren();
+  for (const side of ['from', 'to']) {
+    const names = [...total(links, side)].sort((a, b) => (a[0] === CLOSED) - (b[0] === CLOSED) || /^Ещё \d/.test(a[0]) - /^Ещё \d/.test(b[0]) || b[1] - a[1]);
+    sides[side] = names.map(([name, n]) => {
+      const label = make('button', undefined, side === 'to' ? 'node is-to' : 'node');
+      label.type = 'button';
+      label.append(make('b', number(n)), make('span', name));
+      label.style.maxWidth = wide ? (side === 'from' ? '300px' : '220px') : (side === 'from' ? '56%' : '42%');
+      label.style[side === 'from' ? 'left' : 'right'] = '0';
+      label.addEventListener('click', () => light(side, name, label.getAttribute('aria-pressed') !== 'true'));
+      box.append(label);
+      const lines = links.filter(link => link[side] === name).reduce((a, link) => a + Math.max(1, Math.round(link.n / unit)), 0);
+      return {name, n, label, lines, tall: label.offsetHeight};
+    });
+  }
+  const sizeOf = node => wide ? Math.max(node.tall, node.lines * step) : node.tall + 5 + node.lines * step;
+  const heightOf = nodes => nodes.reduce((a, node) => a + sizeOf(node), 0);
+  const height = Math.max(...Object.values(sides).map(nodes => heightOf(nodes) + gap * (nodes.length - 1)));
+  const x0 = wide ? Math.max(...sides.from.map(node => node.label.offsetWidth)) + 16 : 2, x1 = wide ? width - Math.max(...sides.to.map(node => node.label.offsetWidth)) - 16 : width - 2;
+  for (const nodes of Object.values(sides)) {
+    const space = nodes.length > 1 ? (height - heightOf(nodes)) / (nodes.length - 1) : 0;
+    let y = nodes.length > 1 ? 0 : (height - heightOf(nodes)) / 2;
+    for (const node of nodes) {
+      const size = sizeOf(node), bundle = node.lines * step;
+      node.label.style.top = `${wide ? y + (size - node.tall) / 2 : y}px`;
+      node.next = (wide ? y + (size - bundle) / 2 : y + node.tall + 5) + step / 2;
+      y += size + space;
+    }
+  }
+  box.style.height = `${height}px`;
+  const NS = 'http://www.w3.org/2000/svg', svg = document.createElementNS(NS, 'svg'), group = document.createElementNS(NS, 'g');
+  svg.setAttribute('width', width); svg.setAttribute('height', height); svg.setAttribute('aria-hidden', 'true');
+  group.setAttribute('class', fresh ? 'is-new' : ''); group.setAttribute('stroke-width', thick);
+  const order = side => new Map(sides[side].map((node, i) => [node.name, i]));
+  const [fromAt, toAt] = [order('from'), order('to')];
+  const strokes = links.flatMap(link => Array.from({length: Math.max(1, Math.round(link.n / unit))}, () => ({link})));
+  for (const stroke of [...strokes].sort((a, b) => fromAt.get(a.link.from) - fromAt.get(b.link.from) || toAt.get(a.link.to) - toAt.get(b.link.to))) {
+    const node = sides.from[fromAt.get(stroke.link.from)];
+    stroke.y0 = node.next; node.next += step;
+  }
+  for (const stroke of [...strokes].sort((a, b) => toAt.get(a.link.to) - toAt.get(b.link.to) || fromAt.get(a.link.from) - fromAt.get(b.link.from))) {
+    const node = sides.to[toAt.get(stroke.link.to)];
+    stroke.y1 = node.next; node.next += step;
+  }
+  const middle = (x0 + x1) / 2;
+  for (const {link, y0, y1} of strokes) {
+    const path = document.createElementNS(NS, 'path');
+    path.setAttribute('d', `M${x0} ${y0}C${middle} ${y0} ${middle} ${y1} ${x1} ${y1}`);
+    path.setAttribute('class', link.to === CLOSED ? 'is-left' : 'is-play');
+    path.link = link;
+    group.append(path);
+  }
+  svg.append(group);
+  box.prepend(svg);
+
+  const best = [...total(links, 'from').keys()].map(name => {
+    const mine = links.filter(link => link.from === name);
+    return {name, played: mine.filter(link => link.to !== CLOSED).reduce((a, link) => a + link.n, 0)};
+  }).filter(one => one.played && !/^(Ещё \d|Не видно|Уже был)/.test(one.name)).sort((a, b) => b.played - a.played)[0];
+  const opening = best ? `Лучше всех: ${best.name.replace(/^(Ролик|Блогер)/, word => word.toLowerCase())}. ${story(links, 'from', best.name).slice(best.name.length + 2).replace(/^./, letter => letter.toUpperCase())}` : '';
+  function light(side, name, on) {
+    for (const node of [...sides.from, ...sides.to]) node.label.setAttribute('aria-pressed', 'false');
+    const touched = new Set(links.filter(link => link[side] === name).flatMap(link => ['from\n' + link.from, 'to\n' + link.to]));
+    for (const at of ['from', 'to']) for (const node of sides[at]) {
+      node.label.classList.toggle('is-off', on && !touched.has(at + '\n' + node.name));
+      if (on && at === side && node.name === name) node.label.setAttribute('aria-pressed', 'true');
+    }
+    for (const path of group.children) path.classList.toggle('is-off', on && path.link[side] !== name);
+    say2(on ? story(links, side, name) : opening);
+  }
+  say2(opening);
+}
+function say2(text) {
+  $('say').textContent = text;
+  $('say').hidden = !text;
+}
+
+/* ---------- Кто приходил ---------- */
+function visitors(day) {
+  const rows = (ways.get(day) || []).map(row => ({...row}));
+  const ends = rows.filter(row => row.kind !== 'v').sort((a, b) => (a.kind === 'u') - (b.kind === 'u') || a.first - b.first);
+  const result = [];
+  for (const came of rows.filter(row => row.kind === 'v').sort((a, b) => a.first - b.first)) {
+    let left = came.n;
+    for (const end of ends) {
+      if (!left) break;
+      if (!end.n || end.who !== came.who || end.hour < came.hour || end.hour > came.hour + 1) continue;
+      const n = Math.min(left, end.n);
+      result.push({...came, n, time: came.n === 1 ? came.first : came.last, end, last: end.page});
+      end.n -= n; left -= n;
+    }
+    if (left) result.push({...came, n: left, time: came.n === 1 ? came.first : came.last, end: null, last: came.page});
+  }
+  return result.sort((a, b) => b.time - a.time);
+}
+function drawPeople(days) {
+  const everyone = days.length === 1 ? visitors(days[0]) : [];
+  $('people-card').hidden = !everyone.length;
+  const box = $('people'), limit = innerWidth < 820 ? 8 : 12;
+  const line = person => {
+    const played = person.end && person.end.kind === 'w';
+    const item = make('li', undefined, played ? 'is-play' : ''), way = make('span', undefined, 'way');
+    const steps = [sourceName(person.source), PAGES[person.page] || person.page];
+    if (person.last !== person.page) steps.push(PAGES[person.last] || person.last);
+    steps.forEach((step, i) => { if (i) way.append(make('i', '→')); way.append(step); });
+    const end = played ? `Ушёл в ${PLACES[person.end.end] || person.end.end}` : person.end ? `Не нажал, ${STAYED[person.end.end] || 'закрыл'}` : Date.now() - person.time < 6e5 ? 'Сейчас на сайте' : 'Не нажал, закрыл';
+    item.append(make('time', clockOf(person.time)), make('span', `${DEVICES[person.device]}, ${placeName(person.zone)}${person.n > 1 ? `, ${words(person.n, 'раз', 'раза', 'раз')}` : ''}`, 'who'), way, make('span', end, 'end'));
+    return item;
+  };
+  box.replaceChildren(...everyone.slice(0, limit).map(line));
+  if (box.nextSibling && box.nextSibling.className === 'all') box.nextSibling.remove();
+  if (everyone.length > limit) {
+    const more = make('button', `Показать ещё ${number(everyone.length - limit)}`, 'all');
+    more.type = 'button';
+    more.addEventListener('click', () => { box.append(...everyone.slice(limit).map(line)); more.remove(); });
+    box.after(more);
+  }
 }
 
 /* ---------- Экран ---------- */
@@ -263,184 +498,112 @@ function spans() {
 
 function draw() {
   const [days, before] = spans();
-  const visits = count(sum('d', days));
-  const played = count(sum('s', days));
+  const links = roads(days);
+  const people = links.reduce((all, link) => all + link.n, 0);
+  const played = links.filter(link => link.to !== CLOSED).reduce((all, link) => all + link.n, 0);
 
-  // Большие числа
-  const heads = $('heads');
-  heads.replaceChildren();
-  const figure = (label, value, note, className) => {
-    const box = make('div');
-    box.append(make('span', label, 'label'), make('b', value, className), make('small', note));
-    heads.append(box);
-  };
-  const hour = new Date(Date.now() + 36e5).getUTCHours();
-  let compare = '';
+  const numbers = $('main-numbers');
+  numbers.replaceChildren();
+  numbers.style.setProperty('--digits', number(people).length);
+  for (const [n, text, className] of [
+    [people, plural.select(people) === 'one' ? 'зашёл' : 'зашли', ''],
+    [played, `${plural.select(played) === 'one' ? 'ушёл' : 'ушли'} играть`, 'is-play'],
+    [people - played, `${plural.select(people - played) === 'one' ? 'закрыл' : 'закрыли'} сайт`, 'is-left'],
+  ]) {
+    const box = make('div', undefined, className);
+    box.append(make('b', number(n)), make('span', text));
+    numbers.append(box);
+  }
+
+  const facts = [];
+  if (people) facts.push(played ? `Играть уходит ${played === people ? 'каждый' : `${number(Math.round(played / people * 10))} из 10`}.` : 'Играть пока не ушёл никто.');
   if (before[0] >= START) {
+    const hour = new Date(Date.now() + 36e5).getUTCHours();
     if (period === 'today') {
-      const byNow = [...sum('h', before)].filter(([h]) => Number(h) < hour).reduce((total, [, n]) => total + n, 0);
-      compare = hour ? `вчера к ${hour}:00 было ${number(byNow)}` : '';
+      const then = before[0] >= ALIVE && hour ? [...sum('h', before)].filter(([h]) => Number(h) < hour).reduce((all, [, n]) => all + n, 0) : null;
+      facts.push(then === null ? `Вчера за весь день: ${number(count(sum('d', before)))}.` : `Вчера к ${hour}:00 было ${number(then)}, за весь день ${number(count(sum('d', before)))}.`);
     } else {
-      compare = `${{yesterday: 'позавчера', week: 'неделей раньше', month: 'за 28 дней до того'}[period]} ${number(count(sum('d', before)))}`;
+      facts.push(`${{yesterday: 'Позавчера', week: 'Неделей раньше', month: 'За 28 дней до того'}[period]}: ${number(count(sum('d', before)))}.`);
     }
   }
-  figure({today: 'Зашли сегодня', yesterday: 'Зашли вчера', week: 'Зашли за 7 дней', month: 'Зашли за 28 дней'}[period], number(visits), compare, 'hero-number');
-  figure('Нажали «играть» или «скачать»', number(played), played ? `это ${share(played, visits)} зашедших` : '', 'second');
+  const machines = robots(days);
+  if (machines) facts.push(`Ещё ${words(machines, 'раз', 'раза', 'раз')} сайт открывали роботы и проверяющие. Их в счёт не беру.`);
+  $('facts').replaceChildren(...facts.map(text => make('li', text)));
 
-  // Последние события
-  const latest = kind => Math.max(0, ...[...months.values()].flatMap(rows => Object.entries(rows).filter(([name]) => name.startsWith(kind + '~')).map(([, row]) => row.last)));
-  const [lastVisit, lastPress] = [latest('d'), latest('s')];
-  $('live').textContent = [lastVisit && `Последний раз зашли ${moment(lastVisit)}`, lastPress && `нажали ${moment(lastPress)}`].filter(Boolean).join(', ') + (lastVisit ? '.' : '');
+  $('ways-card').hidden = !people;
+  if (people) drawFlow(links);
+  drawPeople(days);
+  drawChart(days);
 
-  // График
-  const hours = days.length === 1;
-  let points;
-  if (hours) {
-    const seen = sum('h', days), pressed = sum('c', days);
-    points = range(0, 23).map(h => ({mark: h % 3 ? '' : String(h), name: `${dayName(days[0])}, с ${h}:00 до ${h + 1}:00`, seen: seen.get(String(h)) || 0, pressed: pressed.get(String(h)) || 0}));
-  } else {
-    points = days.map((day, i) => ({mark: days.length > 7 ? ((days.length - 1 - i) % 7 ? '' : date(day).toLocaleDateString('ru-RU', {day: 'numeric', month: 'short', timeZone: 'UTC'}).replace('.', '')) : `${weekday(day)} ${date(day).getUTCDate()}`,
-      name: `${dayName(day)}, ${weekday(day)}`, seen: count(sum('d', [day])), pressed: count(sum('s', [day]))}));
-  }
-  chart(points);
-  table(points, hours);
-
-  // Списки
   const cards = $('cards');
   cards.replaceChildren();
-  if (!visits && !sum('p', days).size) {
-    cards.append(make('p', period === 'today' ? 'Сегодня ещё никто не заходил. Как только кто-то откроет сайт, здесь появится, откуда он пришёл и куда нажал.' : 'За это время никто не заходил.', 'card message'));
-    cards.className = '';
+  if (!people) {
+    cards.append(make('p', period === 'today' ? 'Сегодня ещё никто не заходил. Как только кто-то откроет сайт, здесь появится, откуда он пришёл и куда ушёл.' : 'За это время никто не заходил.', 'card message'));
   } else {
-    cards.className = 'cards';
-    lists(days, visits);
+    lists(days);
   }
-  $('when').textContent = `fugames.studio, обновлено ${moment(loadedAt)}, считаем с ${dayName(START)}`;
+  $('when').textContent = `fugames.studio, обновлено в ${clockOf(loadedAt)}`;
   for (const button of $('periods').children) button.setAttribute('aria-pressed', String(button.dataset.period === period));
 }
 
-function lists(days, visits) {
-  const pressedFrom = {}, whereFrom = {};
-  for (const [name, n] of sum('s', days)) {
-    const cut = name.lastIndexOf('~'), source = sourceName(name.slice(0, cut)), place = PLACES[name.slice(cut + 1)] || name.slice(cut + 1);
-    pressedFrom[source] = (pressedFrom[source] || 0) + n;
-    (whereFrom[source] ||= {})[place] = (whereFrom[source][place] || 0) + n;
+function lists(days) {
+  const cities = {};
+  for (const [zone, n] of sum('g', days)) if (CITIES[zone]) (cities[countryName(zone)] ||= []).push([CITIES[zone], n]);
+  card('Из каких стран', [...renamed(sum('g', days), countryName)].map(([name, n]) => ({name, n, note: (cities[name] || []).length > 1 ? list(cities[name].sort((a, b) => b[1] - a[1]).slice(0, 5)) : ''})), 8);
+  card('С чего заходят', [...sum('d', days)].map(([name, n]) => ({name: name === 'ios' ? 'iPhone и iPad' : DEVICES[name] || name, n})), 3);
+  card('Что открывали', [...renamed(sum('p', days.filter(day => day >= ALIVE)), name => PAGES[name] || name)].map(([name, n]) => ({name, n})), 8);
+  const others = new Map();
+  for (const [name, n] of sum('b', days)) {
+    const target = OTHER[name.slice(name.indexOf('~') + 1)];
+    if (target) others.set(target, (others.get(target) || 0) + n);
   }
-  const sources = renamed(sum('f', days), sourceName);
-  for (const source of Object.keys(pressedFrom)) if (!sources.has(source)) sources.set(source, 0);
-  card('Откуда пришли и куда нажали', '', [...sources].map(([name, n]) => ({
-    name, n, pressed: Math.min(n, pressedFrom[name] || 0),
-    note: pressedFrom[name] ? `нажали ${number(pressedFrom[name])}: ${Object.entries(whereFrom[name]).sort((a, b) => b[1] - a[1]).map(([place, k]) => `${place} ${number(k)}`).join(', ')}` : SOURCE_NOTES[name],
-  })), 8);
-  const presses = [...sum('b', days)].map(([name, n]) => ({page: name.slice(0, name.indexOf('~')), target: name.slice(name.indexOf('~') + 1), n}));
-  const add = (list, name, n) => list.set(name, (list.get(name) || 0) + n);
-  const stores = new Map(), others = new Map();
-  for (const {page, target, n} of presses) {
-    if (OTHER[target]) add(others, OTHER[target], n);
-    else add(stores, (PLACES[target] || target) + (page === 'europe-at-war' ? '' : `, ${PAGES[page] || page}`), n);
-  }
-  card('Кнопки «играть» и «скачать»', 'без названия игры - «Европа в огне»', [...stores].map(([name, n]) => ({name, n, pressed: n})), 8);
-  card('Устройства', '', [...sum('d', days)].map(([name, n]) => ({name: DEVICES[name] || name, n})), 3, visits);
-  card('Страны', 'примерно, по часовому поясу', [...renamed(sum('g', days), countryName)].map(([name, n]) => ({name, n})), 7, visits);
-  card('Язык браузера', '', [...renamed(sum('l', days), languageName)].map(([name, n]) => ({name, n})), 6, visits);
-  card('Какие страницы открывали', '', [...renamed(sum('p', days), name => PAGES[name] || name)].map(([name, n]) => ({name, n})), 6);
-  card('Остальные кнопки', '', [...others].map(([name, n]) => ({name, n, pressed: n})), 8);
+  card('Другие кнопки', [...others].map(([name, n]) => ({name, n})), 8);
 }
 
-function chart(points) {
-  const box = $('chart');
-  const top = nice(Math.max(1, ...points.flatMap(point => [point.seen, point.pressed])));
-  const ticks = make('div', undefined, 'ticks');
-  const plot = make('div', undefined, 'plot');
-  ticks.append(make('i', number(top)));
-  for (const value of top % 2 ? [0, top] : [0, top / 2, top]) {
-    const tick = make('span', number(value));
-    tick.style.bottom = `${value / top * 100}%`;
-    ticks.append(tick);
-    if (value) {
-      const line = make('hr');
-      line.style.bottom = `${value / top * 100}%`;
-      plot.append(line);
-    }
+function drawChart(days) {
+  const hours = days.length === 1;
+  $('chart-card').hidden = hours && days[0] < ALIVE;  // за первые дни часы людей от часов роботов не отделить
+  $('chart-title').textContent = hours ? 'В какие часы заходили' : 'По дням';
+  let points;
+  if (hours) {
+    const seen = sum('h', days), played = sum('c', days);
+    points = range(0, 23).map(h => ({mark: h % 3 ? '' : `${h}:00`, name: `в ${h} ч`, seen: seen.get(String(h)) || 0, played: played.get(String(h)) || 0}));
+  } else {
+    points = days.map((day, i) => ({mark: days.length > 7 ? ((days.length - 1 - i) % 7 ? '' : date(day).toLocaleDateString('ru-RU', {day: 'numeric', month: 'short', timeZone: 'UTC'}).replace('.', '')) : `${weekday(day)} ${date(day).getUTCDate()}`,
+      name: dayName(day), seen: count(sum('d', [day])), played: count(sum('s', [day]))}));
   }
-  const tip = make('div', undefined, 'tip');
-  tip.hidden = true;
-  points.forEach((point, i) => {
-    const column = make('button', undefined, 'col');
-    column.type = 'button';
-    column.setAttribute('aria-label', `${point.name}: зашли ${point.seen}, нажали ${point.pressed}`);
-    for (const [n, className] of [[point.seen - point.pressed, ''], [point.pressed, 'is-pressed']]) {
+  const top = Math.max(1, ...points.map(point => Math.max(point.seen, point.played)));
+  const room = $('chart').clientWidth / points.length > 27, tallest = points.findIndex(point => Math.max(point.seen, point.played) === top);
+  $('chart').replaceChildren(...points.map((point, i) => {
+    const column = make('div'), all = Math.max(point.seen, point.played);
+    if (all && (room || all < 10 || i === tallest)) column.append(make('b', number(all)));
+    for (const [n, className] of [[all - point.played, 'is-left'], [point.played, 'is-play']]) {
       if (n <= 0) continue;
       const part = make('i', undefined, className);
-      part.style.height = `max(3px, ${n / top * 100}%)`;
+      part.style.height = `max(4px, ${n / top * 82}%)`;
       column.append(part);
     }
-    const show = () => {
-      tip.replaceChildren(make('strong', `Зашли ${number(point.seen)}, нажали ${number(point.pressed)}`), make('span', point.name));
-      tip.hidden = false;
-      const half = tip.offsetWidth / 2, middle = (i + .5) / points.length * plot.offsetWidth;
-      tip.style.left = `${Math.max(half, Math.min(plot.offsetWidth - half, middle))}px`;
-    };
-    column.addEventListener('pointerenter', show);
-    column.addEventListener('focus', show);
-    column.addEventListener('click', show);
-    column.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') tip.hidden = true; });
-    column.addEventListener('blur', () => { tip.hidden = true; });
-    plot.append(column);
-  });
-  plot.append(tip);
-  const marks = make('div', undefined, 'xs');
-  marks.append(...points.map(point => make('span', point.mark)));
-  box.replaceChildren(ticks, plot, marks);
+    column.title = `${point.name}: зашли ${all}, ушли играть ${point.played}`;
+    return column;
+  }));
+  $('chart').setAttribute('aria-label', points.filter(point => point.seen || point.played).map(point => `${point.name}: зашли ${point.seen}, ушли играть ${point.played}`).join('; ') || 'пока пусто');
+  $('marks').replaceChildren(...points.map(point => make('span', point.mark)));
 }
-function nice(n) {
-  const scale = 10 ** Math.floor(Math.log10(n));
-  return [1, 2, 4, 6, 8, 10].map(step => step * scale).find(step => step >= n);
-}
-function table(points, hours) {
-  const box = $('numbers').querySelector('table');
-  const head = make('tr');
-  head.append(...[hours ? 'Час' : 'День', 'Зашли', 'Нажали'].map(text => make('th', text)));
-  const body = points.filter(point => point.seen || point.pressed).map(point => {
-    const row = make('tr');
-    row.append(make('th', point.name.replace(/^.*?, с /, 'с ')), make('td', number(point.seen)), make('td', number(point.pressed)));
-    return row;
-  });
-  const thead = make('thead'), tbody = make('tbody');
-  thead.append(head);
-  tbody.append(...body);
-  box.replaceChildren(thead, tbody);
-  $('numbers').hidden = !body.length;
-}
-function card(title, note, rows, limit, whole) {
-  rows.sort((a, b) => b.n - a.n || (b.pressed || 0) - (a.pressed || 0) || a.name.localeCompare(b.name, 'ru'));
-  const box = make('section', undefined, 'card');
-  box.append(make('h2', title));
-  if (note) box.append(make('p', note));
-  if (!rows.length) {
-    box.append(make('p', 'Пока пусто.', 'empty'));
-    $('cards').append(box);
-    return;
-  }
-  const most = Math.max(...rows.map(row => row.n), 1);
-  const list = make('ol', undefined, 'rows');
+
+function card(title, rows, limit) {
+  if (!rows.length) return;
+  rows.sort((a, b) => b.n - a.n || a.name.localeCompare(b.name, 'ru'));
+  const box = make('section', undefined, 'card'), most = Math.max(...rows.map(row => row.n), 1), list = make('ol', undefined, 'rows');
   const line = row => {
-    const item = make('li'), head = make('div'), bar = make('span', undefined, 'bar');
+    const item = make('li'), head = make('div'), bar = make('span');
     head.append(make('strong', row.name), make('em', number(row.n)));
-    if (whole) head.append(make('span', share(row.n, whole), 'share'));
-    const pressed = row.pressed || 0;
-    for (const [n, className] of [[pressed, 'is-pressed'], [row.n - pressed, '']]) {
-      if (!n) continue;
-      const part = make('i', undefined, className);
-      part.style.width = `${n / most * 100}%`;
-      bar.append(part);
-    }
+    bar.style.width = `${row.n / most * 100}%`;
     item.append(head, bar);
     if (row.note) item.append(make('small', row.note));
     return item;
   };
   list.append(...rows.slice(0, limit).map(line));
-  box.append(list);
+  box.append(make('h2', title), list);
   if (rows.length > limit) {
     const more = make('button', `Показать ещё ${number(rows.length - limit)}`, 'all');
     more.type = 'button';
@@ -461,9 +624,10 @@ async function refresh() {
   $('board').classList.add('is-loading');
   try {
     const needed = [...new Set(spans().flat().map(monthOf))];
-    const now = monthOf(today());
-    // Прошлые месяцы уже не меняются, их хватает прочитать один раз. Первый день месяца читаем и вчерашний.
-    await Promise.all(needed.filter(month => !months.has(month) || month === now || month === monthOf(today() - 1)).map(load));
+    const t = today(), now = monthOf(t);
+    // Прошлые месяцы и дни уже не меняются, их хватает прочитать один раз.
+    await Promise.all(needed.filter(month => !months.has(month) || month === now || month === monthOf(t - 1)).map(load));
+    await Promise.all([t, t - 1].filter(day => day === t || !ways.has(day)).map(day => loadWays(day).catch(() => ways.set(day, []))));
     loadedAt = Date.now();
     memory.set('fugames.pult', String(key));
     say('');
@@ -501,6 +665,10 @@ me.checked = memory.get('fugames.no-count') === '1';
 me.addEventListener('change', () => memory.set('fugames.no-count', me.checked ? '1' : null));
 document.addEventListener('visibilitychange', () => { if (!document.hidden && key && Date.now() - loadedAt > 6e4) refresh(); });
 setInterval(() => { if (!document.hidden && key) refresh(); }, 3e5);
+addEventListener('resize', () => {
+  const width = $('flow').clientWidth;
+  if (shown && width && width !== shownWidth) drawFlow(shown);
+});
 
 addEventListener('hashchange', () => location.reload());
 if (key) refresh();
