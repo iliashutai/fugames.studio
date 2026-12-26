@@ -26,7 +26,7 @@ priv.back: Back to Europe at War
 priv.01: Privacy policy
 priv.02: This policy explains what data Europe at War (Европа в огне) uses, why, and how you can control it. The game is made by FuGames, an independent studio of Ilia Shutai in Subotica, Serbia. Questions: {mail}.
 priv.03: In short
-priv.04: Google Play Games sign-in is optional for playing and required for Robokassa orders. At sign-in we receive your player ID, name and picture. Your email and contacts stay private.
+priv.04: Google Play Games sign-in is optional for playing and required for YooKassa orders. At sign-in we receive your player ID, name and picture. Your email and contacts stay private.
 priv.05: Your save lives on your device and, if you sign in, in your own Google Play Games account.
 priv.06: Our server keeps only what is needed for purchases, rewards and the leaderboard.
 priv.07: Ads come from Unity Ads and Google AdMob; in Europe the game asks for your consent first.
@@ -34,7 +34,7 @@ priv.08: We do not sell data. We delete your game account data within 30 days of
 priv.09: What this policy covers
 priv.10: This policy covers the Europe at War Android app published on Google Play (com.heartsofworld.europeatwar). Browser versions are hosted by game platforms. There, your account, payments and platform cloud saves are handled by the platform under its own privacy policy, and this policy covers what the game itself does.
 priv.11: Signing in with Google Play Games
-priv.12: You can play without signing in. To place an order through Robokassa, sign in to Google Play Games. When you sign in, Google Play Games gives the game your Play Games player ID, display name and profile picture. We use them to recognise your game account, restore your purchases and progress, and show your name and picture on the in-game leaderboard.
+priv.12: You can play without signing in. To place an order through YooKassa, sign in to Google Play Games. When you sign in, Google Play Games gives the game your Play Games player ID, display name and profile picture. We use them to recognise your game account, restore your purchases and progress, and show your name and picture on the in-game leaderboard.
 priv.13: To confirm that a sign-in is genuine, the app receives a one-time authorization code from Google Play Games, and our server sends it to Google to verify your player ID. During sign-in, the game does not ask for your email address, contacts, Google Drive files or any other Google account data, and Google sign-in data is not used for advertising.
 priv.14: Saved games
 priv.15: Your campaign is saved on your device. If you are signed in, a copy of your save is also stored in Google Play Games Saved Games in your Google account, so you can continue on another device. You can delete it in your Google Play Games settings.
@@ -42,10 +42,10 @@ priv.16: Our game server
 priv.17: Our game server runs on Google Firebase (Cloud Functions and Cloud Firestore). Linked to your Play Games player ID, it stores your purchases and permanent unlocks, your in-game currency balance, battle pass and quest progress, rewards for watched ads, and your leaderboard entry (display name, profile picture link and score). We use this to deliver what you bought or earned, keep it after you reinstall the game, and prevent duplicate rewards and fraud.
 priv.18: Purchases
 priv.19: When you pay through Google Play, the game receives a purchase token and order details to verify the payment and deliver your purchase.
-priv.20: For a new Robokassa order on Android, the game checks that you are signed in to Google Play Games and that Google Play has confirmed Russia as your account country. The game uses your Google Play country to determine which payment method to offer.
+priv.20: For a new YooKassa order on Android, the game checks that you are signed in to Google Play Games and that Google Play has confirmed Russia as your account country. The game uses your Google Play country to determine which payment method to offer.
 priv.21: The game server on Google Firebase links your order to your Google Play Games player ID. The seller uses the order number and date, item, amount, payment, delivery and refund details to deliver or restore your purchase, process a refund or resolve a dispute. If you contact support, the seller also receives your email address and message.
-priv.22: You enter payment details on the Robokassa payment page or in your banking app. The game does not receive your card number, expiry date or security code. The payment form may ask for an email address for your receipt. Robokassa and the My Tax (Мой налог) service process receipt information to issue and send your receipt.
-priv.23: [[Robokassa purchase terms (in Russian)]].
+priv.22: You enter payment details on the YooKassa payment page or in your banking app. The game does not receive your card number, expiry date or security code. The payment form may ask for an email address for your receipt. The seller issues your receipt in the My Tax (Мой налог) service.
+priv.23: [[YooKassa purchase terms (in Russian)]].
 priv.24: Advertising
 priv.25: The game shows ads, including optional rewarded ads, through Unity Ads and Google AdMob. These services may use your device's advertising ID, IP address, device and app information and ad interactions to show, limit and measure ads and to prevent fraud. In the EEA, the UK and Switzerland ads are personalised only with your consent: the game asks for it in a separate window, and you can change your answer in the game settings. Elsewhere ads may be personalised where the law allows it. You can reset or delete your advertising ID or turn off personalised ads in your Android settings. The privacy icon on a Unity ad opens Unity's own privacy choices.
 priv.26: We also advertise the game ourselves, on Facebook and Instagram. To learn which ads bring players, the Google Play version (1.6.11+) tells Meta that the game was installed and opened, but only on phones in the United States. Meta receives your advertising ID, IP address, device and app information and how long the game was open, and never your name, saved games or purchases. In other countries the game sends nothing to Meta. You can reset or delete your advertising ID in your Android settings.
@@ -62,7 +62,7 @@ priv.36: Children
 priv.37: The game is not directed at children under 13, and we do not knowingly collect their personal data. If you believe a child has given us personal data, contact us and we will delete it.
 priv.38: Keeping and deleting your data
 priv.39: We keep game account data while you play and for a reasonable time after, so that purchases can be restored. To delete your data, email {mail} with the subject "Europe at War - data deletion request" and include your Play Games display name. We delete it within 30 days. This removes the purchases and progress stored on our server. Uninstalling the game stops all data collection by the app.
-priv.40: The seller may keep Robokassa order records after you delete your game account. The seller keeps these records for as long as needed to deliver or restore purchases, process refunds and protect both parties’ rights, and for any mandatory retention periods. To request access, correction or deletion, email {mail}.
+priv.40: The seller may keep YooKassa order records after you delete your game account. The seller keeps these records for as long as needed to deliver or restore purchases, process refunds and protect both parties’ rights, and for any mandatory retention periods. To request access, correction or deletion, email {mail}.
 priv.41: Your rights
 priv.42: You can ask us for a copy of your data, to correct or delete it, or to stop using it, and you can withdraw consent for personalised ads at any time. Write to {mail}; we answer within 30 days. You can also complain to your data protection authority; in Serbia this is the Commissioner for Information of Public Importance and Personal Data Protection.
 priv.43: Services we use
@@ -73,7 +73,7 @@ priv.47: [[Google AdMob and partner sites]]
 priv.48: [[Unity Ads privacy policy for players]]
 priv.49: [[Meta Privacy Policy]]
 priv.50: [[Firebase privacy and security]]
-priv.51: [[Robokassa]]
+priv.51: [[YooKassa]]
 priv.52: Changes to this policy
 priv.53: We update this page when the way the game handles data changes. The date below shows the current version.
 priv.54: Effective: 24 December 2026.
@@ -95,10 +95,10 @@ terms.12: You can play without an account. If you sign in with Google Play Games
 terms.13: Purchases
 terms.14: Permanent unlocks, for example additional countries, are one-time purchases, not subscriptions, and stay available on your account. Consumable items and in-game currency are used up when spent. Season passes give rewards for the season they belong to.
 terms.15: If Google Play or the platform where you play processes your purchase, its store terms apply. Contact that store for a refund.
-terms.16: On Android, the game may offer payment through Robokassa. To place a new order, sign in to the Google Play Games profile you want to use. Google Play must confirm Russia as your account country.
-terms.17: Check the item and amount in Russian rubles on the Robokassa payment page. This is a one-time payment with no subscription or automatic renewal. By paying the invoice, you accept the seller’s offer. Once the game server verifies the payment confirmation from Robokassa, you receive your purchase on the profile you used to place the order.
-terms.18: If you were charged but the purchase is missing, do not pay again. Check your profile and internet connection, then use the option to restore purchases by invoice in the game settings. If this does not help or you want a refund, email the seller at {mail}. Include the Robokassa invoice number, date and amount if available. Do not send card details, passwords or bank codes.
-terms.19: For these orders, the seller’s offer takes precedence over the general game terms for payment, delivery and refunds. See the [[Robokassa purchase terms (in Russian)]].
+terms.16: On Android, the game may offer payment through YooKassa. To place a new order, sign in to the Google Play Games profile you want to use. Google Play must confirm Russia as your account country.
+terms.17: Check the item and amount in Russian rubles on the YooKassa payment page. This is a one-time payment with no subscription or automatic renewal. By paying the invoice, you accept the seller’s offer. Once the game server verifies the payment confirmation from YooKassa, you receive your purchase on the profile you used to place the order.
+terms.18: If you were charged but the purchase is missing, do not pay again. Check your profile and internet connection, then use the option to restore purchases by invoice in the game settings. If this does not help or you want a refund, email the seller at {mail}. Include the YooKassa invoice number, date and amount if available. Do not send card details, passwords or bank codes.
+terms.19: For these orders, the seller’s offer takes precedence over the general game terms for payment, delivery and refunds. See the [[YooKassa purchase terms (in Russian)]].
 terms.20: Your rights under the consumer protection law of your country are not affected.
 terms.21: In-game currency and items
 terms.22: In-game currency and items have no monetary value outside the game. They cannot be exchanged for real money, sold or transferred to other players. As the game develops we may rebalance prices and rewards, but we do not take away permanent unlocks you bought.

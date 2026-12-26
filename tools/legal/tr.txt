@@ -26,7 +26,7 @@ priv.back: Europe at War sayfasına dön
 priv.01: Gizlilik politikası
 priv.02: Bu politika, Europe at War (Европа в огне) oyununun hangi verileri neden kullandığını ve bunları nasıl kontrol edebileceğini açıklar. Oyunu, Ilia Shutai'nin Subotica, Sırbistan'daki bağımsız stüdyosu FuGames yapıyor. Sorular için: {mail}.
 priv.03: Kısaca
-priv.04: Google Play Games ile giriş yapmak, oynamak için isteğe bağlı, Robokassa siparişleri için zorunludur. Giriş sırasında oyuncu kimliğini, adını ve resmini alırız. E-postan ve kişilerin gizli kalır.
+priv.04: Google Play Games ile giriş yapmak, oynamak için isteğe bağlı, YooKassa siparişleri için zorunludur. Giriş sırasında oyuncu kimliğini, adını ve resmini alırız. E-postan ve kişilerin gizli kalır.
 priv.05: Oyun kaydın cihazında ve giriş yaparsan kendi Google Play Games hesabında durur.
 priv.06: Sunucumuz yalnızca satın alımlar, ödüller ve liderlik tablosu için gerekenleri saklar.
 priv.07: Reklamlar Unity Ads ve Google AdMob'dan gelir; Avrupa'da oyun önce onayını ister.
@@ -34,7 +34,7 @@ priv.08: Veri satmayız. Oyun hesabı verilerini, talebinden itibaren 30 gün i�
 priv.09: Bu politika neyi kapsar
 priv.10: Bu politika, Google Play'de yayımlanan Europe at War Android uygulamasını (com.heartsofworld.europeatwar) kapsar. Tarayıcı sürümleri oyun platformlarında barındırılır. Orada hesabını, ödemelerini ve platformun bulut kayıtlarını platform kendi gizlilik politikasına göre yönetir; bu politika ise oyunun kendisinin ne yaptığını kapsar.
 priv.11: Google Play Games ile giriş
-priv.12: Giriş yapmadan oynayabilirsin. Robokassa üzerinden sipariş vermek için Google Play Games'e giriş yap. Giriş yaptığında Google Play Games oyuna Play Games oyuncu kimliğini, görünen adını ve profil resmini verir. Bunları oyun hesabını tanımak, satın alımlarını ve ilerlemeni geri yüklemek ve adını ve resmini oyun içi liderlik tablosunda göstermek için kullanırız.
+priv.12: Giriş yapmadan oynayabilirsin. YooKassa üzerinden sipariş vermek için Google Play Games'e giriş yap. Giriş yaptığında Google Play Games oyuna Play Games oyuncu kimliğini, görünen adını ve profil resmini verir. Bunları oyun hesabını tanımak, satın alımlarını ve ilerlemeni geri yüklemek ve adını ve resmini oyun içi liderlik tablosunda göstermek için kullanırız.
 priv.13: Girişin gerçek olduğunu doğrulamak için uygulama, Google Play Games'ten tek kullanımlık bir yetkilendirme kodu alır ve sunucumuz oyuncu kimliğini doğrulamak üzere bu kodu Google'a gönderir. Giriş sırasında oyun; e-posta adresini, kişilerini, Google Drive dosyalarını veya başka herhangi bir Google hesabı verisini istemez ve Google ile giriş verileri reklam için kullanılmaz.
 priv.14: Kayıtlı oyunlar
 priv.15: Seferin cihazına kaydedilir. Giriş yaptıysan, başka bir cihazda devam edebilmen için kaydının bir kopyası Google hesabında, Google Play Games Kayıtlı Oyunlar'da da saklanır. Bu kopyayı Google Play Games ayarlarından silebilirsin.
@@ -42,10 +42,10 @@ priv.16: Oyun sunucumuz
 priv.17: Oyun sunucumuz Google Firebase (Cloud Functions ve Cloud Firestore) üzerinde çalışır. Sunucu, Play Games oyuncu kimliğine bağlı olarak satın alımlarını ve kalıcı olarak açılan içeriklerini, oyun içi para bakiyeni, Savaş Bileti ve görev ilerlemeni, izlenen reklamların ödüllerini ve liderlik tablosu kaydını (görünen ad, profil resmi bağlantısı ve puan) saklar. Bunları, satın aldığın veya kazandığın şeyleri teslim etmek, oyunu yeniden yüklediğinde korumak ve mükerrer ödülleri ve dolandırıcılığı önlemek için kullanırız.
 priv.18: Satın alımlar
 priv.19: Google Play üzerinden ödeme yaptığında oyun, ödemeyi doğrulamak ve satın alımını teslim etmek için bir satın alma belirteci ve sipariş bilgilerini alır.
-priv.20: Android'de yeni bir Robokassa siparişi için oyun, Google Play Games'e giriş yaptığını ve Google Play'in hesap ülkeni Rusya olarak onayladığını kontrol eder. Oyun, hangi ödeme yöntemini sunacağını belirlemek için Google Play ülkeni kullanır.
+priv.20: Android'de yeni bir YooKassa siparişi için oyun, Google Play Games'e giriş yaptığını ve Google Play'in hesap ülkeni Rusya olarak onayladığını kontrol eder. Oyun, hangi ödeme yöntemini sunacağını belirlemek için Google Play ülkeni kullanır.
 priv.21: Google Firebase üzerindeki oyun sunucusu, siparişini Google Play Games oyuncu kimliğine bağlar. Satıcı; satın alımını teslim etmek veya geri yüklemek, para iadesini işlemek ya da bir anlaşmazlığı çözmek için sipariş numarasını ve tarihini, ürünü, tutarı ve ödeme, teslimat ve iade bilgilerini kullanır. Desteğe yazarsan satıcı, e-posta adresini ve mesajını da alır.
-priv.22: Ödeme bilgilerini Robokassa ödeme sayfasında veya banka uygulamanda girersin. Oyun kart numaranı, son kullanma tarihini veya güvenlik kodunu almaz. Ödeme formu, makbuzun için bir e-posta adresi isteyebilir. Robokassa ve Vergim (Мой налог) hizmeti, makbuzunu düzenlemek ve göndermek için makbuz bilgilerini işler.
-priv.23: [[Robokassa satın alma koşulları (Rusça)]].
+priv.22: Ödeme bilgilerini YooKassa ödeme sayfasında veya banka uygulamanda girersin. Oyun kart numaranı, son kullanma tarihini veya güvenlik kodunu almaz. Ödeme formu, makbuzun için bir e-posta adresi isteyebilir. Makbuzunu satıcı, Vergim (Мой налог) hizmetinde düzenler.
+priv.23: [[YooKassa satın alma koşulları (Rusça)]].
 priv.24: Reklamlar
 priv.25: Oyun, isteğe bağlı ödüllü reklamlar da dahil olmak üzere, Unity Ads ve Google AdMob aracılığıyla reklam gösterir. Bu hizmetler reklam göstermek, reklamları sınırlamak ve ölçmek ve dolandırıcılığı önlemek için cihazının reklam kimliğini, IP adresini, cihaz ve uygulama bilgilerini ve reklam etkileşimlerini kullanabilir. Avrupa Ekonomik Alanı'nda (AEA), Birleşik Krallık'ta ve İsviçre'de reklamlar yalnızca onayınla kişiselleştirilir: oyun onayını ayrı bir pencerede ister ve yanıtını oyun ayarlarından değiştirebilirsin. Diğer yerlerde reklamlar, yasanın izin verdiği durumlarda kişiselleştirilebilir. Android ayarlarından reklam kimliğini sıfırlayabilir veya silebilir ya da kişiselleştirilmiş reklamları kapatabilirsin. Bir Unity reklamındaki gizlilik simgesi, Unity'nin kendi gizlilik seçeneklerini açar.
 priv.26: Oyunun reklamını Facebook ve Instagram'da kendimiz de yapıyoruz. Hangi reklamların oyuncu getirdiğini öğrenmek için Google Play sürümü (1.6.11+), oyunun yüklendiğini ve açıldığını Meta'ya bildirir, ama yalnızca Amerika Birleşik Devletleri'ndeki telefonlarda. Meta reklam kimliğini, IP adresini, cihaz ve uygulama bilgilerini ve oyunun ne kadar açık kaldığını alır; adını, kayıtlı oyunlarını veya satın alımlarını asla almaz. Diğer ülkelerde oyun Meta'ya hiçbir şey göndermez. Android ayarlarından reklam kimliğini sıfırlayabilir veya silebilirsin.
@@ -62,7 +62,7 @@ priv.36: Çocuklar
 priv.37: Oyun 13 yaşından küçük çocuklara yönelik değildir ve onların kişisel verilerini bilerek toplamayız. Bir çocuğun bize kişisel veri verdiğini düşünüyorsan bize ulaş, bu verileri sileriz.
 priv.38: Verilerinin saklanması ve silinmesi
 priv.39: Oyun hesabı verilerini, satın alımlar geri yüklenebilsin diye, oynadığın sürece ve sonrasında makul bir süre saklarız. Verilerini silmek için {mail} adresine "Europe at War - data deletion request" konulu bir e-posta gönder ve Play Games görünen adını yaz. Verileri 30 gün içinde sileriz. Bu işlem, sunucumuzda saklanan satın alımları ve ilerlemeyi kaldırır. Oyunu cihazdan kaldırmak, uygulamanın tüm veri toplamasını durdurur.
-priv.40: Satıcı, oyun hesabını sildikten sonra da Robokassa sipariş kayıtlarını saklayabilir. Satıcı bu kayıtları, satın alımları teslim etmek veya geri yüklemek, para iadelerini işlemek ve iki tarafın haklarını korumak için gerektiği sürece ve zorunlu saklama süreleri boyunca saklar. Erişim, düzeltme veya silme talebi için {mail} adresine e-posta gönder.
+priv.40: Satıcı, oyun hesabını sildikten sonra da YooKassa sipariş kayıtlarını saklayabilir. Satıcı bu kayıtları, satın alımları teslim etmek veya geri yüklemek, para iadelerini işlemek ve iki tarafın haklarını korumak için gerektiği sürece ve zorunlu saklama süreleri boyunca saklar. Erişim, düzeltme veya silme talebi için {mail} adresine e-posta gönder.
 priv.41: Hakların
 priv.42: Bizden verilerinin bir kopyasını, verilerinin düzeltilmesini veya silinmesini ya da kullanımının durdurulmasını isteyebilir ve kişiselleştirilmiş reklamlar için verdiğin onayı istediğin zaman geri çekebilirsin. {mail} adresine yaz; 30 gün içinde yanıt veririz. Ayrıca veri koruma kurumuna şikâyette bulunabilirsin; Sırbistan'da bu kurum, Kamu Yararını İlgilendiren Bilgiler ve Kişisel Verilerin Korunması Komiserliğidir.
 priv.43: Kullandığımız hizmetler
@@ -73,7 +73,7 @@ priv.47: [[Google AdMob ve iş ortağı siteleri]]
 priv.48: [[Oyuncular için Unity Ads gizlilik politikası]]
 priv.49: [[Meta gizlilik politikası]]
 priv.50: [[Firebase gizlilik ve güvenlik]]
-priv.51: [[Robokassa]]
+priv.51: [[YooKassa]]
 priv.52: Bu politikadaki değişiklikler
 priv.53: Oyunun verileri işleme şekli değiştiğinde bu sayfayı güncelleriz. Aşağıdaki tarih geçerli sürümü gösterir.
 priv.54: Yürürlük tarihi: 24 Aralık 2026.
@@ -95,10 +95,10 @@ terms.12: Hesap olmadan oynayabilirsin. Google Play Games ile veya bir tarayıc�
 terms.13: Satın alımlar
 terms.14: Kalıcı içerikler, örneğin ek ülkeler, abonelik değil tek seferlik satın alımlardır ve hesabında kullanılabilir kalır. Tüketilebilir ürünler ve oyun içi para harcandığında tükenir. Sezon biletleri, ait oldukları sezonun ödüllerini verir.
 terms.15: Satın alımını Google Play veya oynadığın platform işliyorsa onun mağaza koşulları geçerlidir. Para iadesi için o mağazaya başvur.
-terms.16: Android'de oyun, Robokassa üzerinden ödeme seçeneği sunabilir. Yeni bir sipariş vermek için kullanmak istediğin Google Play Games profiline giriş yap. Google Play'in hesap ülkeni Rusya olarak onaylaması gerekir.
-terms.17: Robokassa ödeme sayfasında ürünü ve Rus rublesi cinsinden tutarı kontrol et. Bu, abonelik veya otomatik yenileme içermeyen tek seferlik bir ödemedir. Faturayı ödeyerek satıcının sözleşme teklifini kabul edersin. Oyun sunucusu Robokassa'dan gelen ödeme onayını doğruladığında, satın alımın siparişi verdiğin profile teslim edilir.
-terms.18: Senden para çekildiyse ama satın alımın görünmüyorsa tekrar ödeme yapma. Profilini ve internet bağlantını kontrol et, ardından oyun ayarlarındaki fatura ile satın alımları geri yükleme seçeneğini kullan. Bu işe yaramazsa veya para iadesi istiyorsan satıcıya {mail} adresine e-posta göndererek yaz. Varsa Robokassa fatura numarasını, tarihini ve tutarını yaz. Kart bilgilerini, şifreleri veya banka kodlarını gönderme.
-terms.19: Bu siparişlerde ödeme, teslimat ve para iadesi konularında satıcının sözleşme teklifi, oyunun genel koşullarından önce gelir. Bkz. [[Robokassa satın alma koşulları (Rusça)]].
+terms.16: Android'de oyun, YooKassa üzerinden ödeme seçeneği sunabilir. Yeni bir sipariş vermek için kullanmak istediğin Google Play Games profiline giriş yap. Google Play'in hesap ülkeni Rusya olarak onaylaması gerekir.
+terms.17: YooKassa ödeme sayfasında ürünü ve Rus rublesi cinsinden tutarı kontrol et. Bu, abonelik veya otomatik yenileme içermeyen tek seferlik bir ödemedir. Faturayı ödeyerek satıcının sözleşme teklifini kabul edersin. Oyun sunucusu YooKassa'dan gelen ödeme onayını doğruladığında, satın alımın siparişi verdiğin profile teslim edilir.
+terms.18: Senden para çekildiyse ama satın alımın görünmüyorsa tekrar ödeme yapma. Profilini ve internet bağlantını kontrol et, ardından oyun ayarlarındaki fatura ile satın alımları geri yükleme seçeneğini kullan. Bu işe yaramazsa veya para iadesi istiyorsan satıcıya {mail} adresine e-posta göndererek yaz. Varsa YooKassa fatura numarasını, tarihini ve tutarını yaz. Kart bilgilerini, şifreleri veya banka kodlarını gönderme.
+terms.19: Bu siparişlerde ödeme, teslimat ve para iadesi konularında satıcının sözleşme teklifi, oyunun genel koşullarından önce gelir. Bkz. [[YooKassa satın alma koşulları (Rusça)]].
 terms.20: Ülkenin tüketici koruma yasasından doğan hakların etkilenmez.
 terms.21: Oyun içi para ve eşyalar
 terms.22: Oyun içi paranın ve eşyaların oyun dışında parasal değeri yoktur. Gerçek parayla değiştirilemez, satılamaz veya başka oyunculara devredilemezler. Oyun geliştikçe fiyatları ve ödülleri yeniden dengeleyebiliriz, ancak satın aldığın kalıcı içerikleri geri almayız.
