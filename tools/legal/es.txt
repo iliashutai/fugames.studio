@@ -46,37 +46,40 @@ priv.20: Para un nuevo pedido de YooKassa en Android, el juego comprueba que has
 priv.21: El servidor del juego en Google Firebase vincula tu pedido a tu ID de jugador de Google Play Juegos. El vendedor usa el número y la fecha del pedido, el artículo, el importe y los datos de pago, entrega y reembolso para entregar o restaurar tu compra, tramitar un reembolso o resolver una disputa. Si escribes a soporte, el vendedor también recibe tu dirección de correo electrónico y tu mensaje.
 priv.22: Los datos de pago se introducen en la página de pago de YooKassa o en la aplicación de tu banco. El juego no recibe el número de tu tarjeta, su fecha de caducidad ni su código de seguridad. El formulario de pago puede solicitar una dirección de correo electrónico para tu recibo. El vendedor emite tu recibo en el servicio Mi impuesto (Мой налог).
 priv.23: [[Condiciones de compra de YooKassa (en ruso)]].
-priv.24: Publicidad
-priv.25: El juego muestra anuncios, incluidos anuncios opcionales con recompensa, a través de Unity Ads y Google AdMob. Estos servicios pueden usar el ID de publicidad de tu dispositivo, la dirección IP, información del dispositivo y de la aplicación y las interacciones con los anuncios para mostrar, limitar y medir los anuncios y para prevenir el fraude. En el Espacio Económico Europeo (EEE), el Reino Unido y Suiza, los anuncios se personalizan solo con tu consentimiento: el juego lo pide en una ventana aparte y puedes cambiar tu respuesta en los ajustes del juego. En otros lugares, los anuncios pueden personalizarse donde la ley lo permite. Puedes restablecer o eliminar tu ID de publicidad o desactivar los anuncios personalizados en los ajustes de Android. El icono de privacidad de un anuncio de Unity abre las opciones de privacidad propias de Unity.
-priv.26: También anunciamos el juego nosotros mismos, en Facebook e Instagram. Para saber qué anuncios traen jugadores, la versión de Google Play (1.6.11+) comunica a Meta que el juego se ha instalado y abierto, pero solo en teléfonos de Estados Unidos. Meta recibe tu ID de publicidad, la dirección IP, información del dispositivo y de la aplicación y el tiempo que el juego estuvo abierto, y nunca tu nombre, tus partidas guardadas ni tus compras. En otros países el juego no envía nada a Meta. Puedes restablecer o eliminar tu ID de publicidad en los ajustes de Android.
-priv.27: Analítica y notificaciones
-priv.28: Usamos Google Analytics for Firebase para entender cómo se juega, por ejemplo: eventos del juego, duración de la sesión, modelo del dispositivo, versión de Android y de la aplicación, y país aproximado. Firebase Cloud Messaging entrega las notificaciones del juego. Puedes desactivar las notificaciones en los ajustes de Android.
-priv.29: En las versiones de navegador, el juego puede enviar eventos de juego, como el inicio y el final de una partida, las lecciones terminadas y las visitas a la tienda, al contador de analítica de la plataforma. No les añade tu nombre, tu ID de jugador ni tu partida guardada.
-priv.30: Qué no recopilamos
-priv.31: El juego no recopila la ubicación precisa, contactos, fotos, archivos ni datos del micrófono o de la cámara. No vendemos datos personales.
-priv.32: Por qué podemos usar los datos
-priv.33: Cuando la ley exige una base jurídica, por ejemplo en la UE, el Reino Unido y Serbia: usamos los datos de la cuenta de juego, de las partidas guardadas y de las compras para ofrecerte el juego que has solicitado; la analítica, la prevención del fraude y el mantenimiento de la estabilidad del juego son nuestros intereses legítimos; los anuncios personalizados en el EEE, el Reino Unido y Suiza se basan en tu consentimiento, que puedes retirar en cualquier momento.
-priv.34: Dónde se almacenan los datos y cómo se protegen
-priv.35: Los datos de nuestro servidor se almacenan en centros de datos de Google Cloud (Firebase). Google puede tratarlos en otros países, incluido Estados Unidos, conforme a sus condiciones de tratamiento de datos. La aplicación se comunica con Google y con nuestro servidor solo mediante conexiones cifradas, las compras y las recompensas se comprueban en el servidor antes de conceder nada, y solo el desarrollador tiene acceso a los datos del servidor.
-priv.36: Niños
-priv.37: El juego no está dirigido a niños menores de 13 años y no recopilamos a sabiendas sus datos personales. Si crees que un niño nos ha facilitado datos personales, contáctanos y los eliminaremos.
-priv.38: Conservación y eliminación de tus datos
-priv.39: Conservamos los datos de la cuenta de juego mientras juegas y durante un tiempo razonable después, para que se puedan restaurar las compras. Para eliminar tus datos, escribe a {mail} con el asunto «Europe at War - data deletion request» e incluye tu nombre visible de Play Juegos. Los eliminamos en un plazo de 30 días. Esto elimina las compras y el progreso almacenados en nuestro servidor. Al desinstalar el juego se detiene toda la recopilación de datos por parte de la aplicación.
-priv.40: El vendedor puede conservar los registros de pedidos de YooKassa después de que elimines tu cuenta de juego. El vendedor conserva estos registros durante el tiempo necesario para entregar o restaurar compras, tramitar reembolsos y proteger los derechos de ambas partes, y durante los plazos de conservación obligatorios que existan. Para solicitar el acceso, la rectificación o la eliminación, escribe a {mail}.
-priv.41: Tus derechos
-priv.42: Puedes pedirnos una copia de tus datos, que los corrijamos o eliminemos, o que dejemos de usarlos, y puedes retirar el consentimiento para los anuncios personalizados en cualquier momento. Escribe a {mail}; respondemos en un plazo de 30 días. También puedes presentar una reclamación ante tu autoridad de protección de datos; en Serbia es el Comisionado para la Información de Importancia Pública y la Protección de Datos Personales.
-priv.43: Servicios que usamos
-priv.44: Estos servicios tratan los datos según sus propias políticas:
-priv.45: [[Política de privacidad de Google]]
-priv.46: [[Servicios de Google Play Juegos]]
-priv.47: [[Google AdMob y sitios asociados]]
-priv.48: [[Política de privacidad de Unity Ads para jugadores]]
-priv.49: [[Política de privacidad de Meta]]
-priv.50: [[Privacidad y seguridad en Firebase]]
-priv.51: [[YooKassa]]
-priv.52: Cambios en esta política
-priv.53: Actualizamos esta página cuando cambia la forma en que el juego trata los datos. La fecha de abajo indica la versión actual.
-priv.54: Fecha de entrada en vigor: 24 de diciembre de 2026.
+priv.24: La versión de RuStore
+priv.25: Esta política también se aplica a la versión del juego en RuStore. No requiere iniciar sesión. La primera vez que se abre, crea una clave aleatoria y la guarda en tu teléfono. Nuestro servidor reconoce tus compras por una huella de esa clave y por tu número de jugador. El número de jugador, el nombre y el progreso de esta versión se guardan en tu teléfono y en GamePush, la plataforma en la que funciona el juego. Los eventos de juego pueden enviarse al contador de analítica de la plataforma, como en las versiones de navegador.
+priv.26: En esta versión, los anuncios opcionales con recompensa los muestran Yandex Ads y Unity Ads. Pueden usar los mismos datos para los mismos fines que se describen en «Publicidad». Google Play Juegos y Meta no se usan en esta versión.
+priv.27: Publicidad
+priv.28: El juego muestra anuncios, incluidos anuncios opcionales con recompensa, a través de Unity Ads y Google AdMob. Estos servicios pueden usar el ID de publicidad de tu dispositivo, la dirección IP, información del dispositivo y de la aplicación y las interacciones con los anuncios para mostrar, limitar y medir los anuncios y para prevenir el fraude. En el Espacio Económico Europeo (EEE), el Reino Unido y Suiza, los anuncios se personalizan solo con tu consentimiento: el juego lo pide en una ventana aparte y puedes cambiar tu respuesta en los ajustes del juego. En otros lugares, los anuncios pueden personalizarse donde la ley lo permite. Puedes restablecer o eliminar tu ID de publicidad o desactivar los anuncios personalizados en los ajustes de Android. El icono de privacidad de un anuncio de Unity abre las opciones de privacidad propias de Unity.
+priv.29: También anunciamos el juego nosotros mismos, en Facebook e Instagram. Para saber qué anuncios traen jugadores, la versión de Google Play (1.6.11+) comunica a Meta que el juego se ha instalado y abierto, pero solo en teléfonos de Estados Unidos. Meta recibe tu ID de publicidad, la dirección IP, información del dispositivo y de la aplicación y el tiempo que el juego estuvo abierto, y nunca tu nombre, tus partidas guardadas ni tus compras. En otros países el juego no envía nada a Meta. Puedes restablecer o eliminar tu ID de publicidad en los ajustes de Android.
+priv.30: Analítica y notificaciones
+priv.31: Usamos Google Analytics for Firebase para entender cómo se juega, por ejemplo: eventos del juego, duración de la sesión, modelo del dispositivo, versión de Android y de la aplicación, y país aproximado. Firebase Cloud Messaging entrega las notificaciones del juego. Puedes desactivar las notificaciones en los ajustes de Android.
+priv.32: En las versiones de navegador, el juego puede enviar eventos de juego, como el inicio y el final de una partida, las lecciones terminadas y las visitas a la tienda, al contador de analítica de la plataforma. No les añade tu nombre, tu ID de jugador ni tu partida guardada.
+priv.33: Qué no recopilamos
+priv.34: El juego no recopila la ubicación precisa, contactos, fotos, archivos ni datos del micrófono o de la cámara. No vendemos datos personales.
+priv.35: Por qué podemos usar los datos
+priv.36: Cuando la ley exige una base jurídica, por ejemplo en la UE, el Reino Unido y Serbia: usamos los datos de la cuenta de juego, de las partidas guardadas y de las compras para ofrecerte el juego que has solicitado; la analítica, la prevención del fraude y el mantenimiento de la estabilidad del juego son nuestros intereses legítimos; los anuncios personalizados en el EEE, el Reino Unido y Suiza se basan en tu consentimiento, que puedes retirar en cualquier momento.
+priv.37: Dónde se almacenan los datos y cómo se protegen
+priv.38: Los datos de nuestro servidor se almacenan en centros de datos de Google Cloud (Firebase). Google puede tratarlos en otros países, incluido Estados Unidos, conforme a sus condiciones de tratamiento de datos. La aplicación se comunica con Google y con nuestro servidor solo mediante conexiones cifradas, las compras y las recompensas se comprueban en el servidor antes de conceder nada, y solo el desarrollador tiene acceso a los datos del servidor.
+priv.39: Niños
+priv.40: El juego no está dirigido a niños menores de 13 años y no recopilamos a sabiendas sus datos personales. Si crees que un niño nos ha facilitado datos personales, contáctanos y los eliminaremos.
+priv.41: Conservación y eliminación de tus datos
+priv.42: Conservamos los datos de la cuenta de juego mientras juegas y durante un tiempo razonable después, para que se puedan restaurar las compras. Para eliminar tus datos, escribe a {mail} con el asunto «Europe at War - data deletion request» e incluye tu nombre visible de Play Juegos. Los eliminamos en un plazo de 30 días. Esto elimina las compras y el progreso almacenados en nuestro servidor. Al desinstalar el juego se detiene toda la recopilación de datos por parte de la aplicación.
+priv.43: El vendedor puede conservar los registros de pedidos de YooKassa después de que elimines tu cuenta de juego. El vendedor conserva estos registros durante el tiempo necesario para entregar o restaurar compras, tramitar reembolsos y proteger los derechos de ambas partes, y durante los plazos de conservación obligatorios que existan. Para solicitar el acceso, la rectificación o la eliminación, escribe a {mail}.
+priv.44: Tus derechos
+priv.45: Puedes pedirnos una copia de tus datos, que los corrijamos o eliminemos, o que dejemos de usarlos, y puedes retirar el consentimiento para los anuncios personalizados en cualquier momento. Escribe a {mail}; respondemos en un plazo de 30 días. También puedes presentar una reclamación ante tu autoridad de protección de datos; en Serbia es el Comisionado para la Información de Importancia Pública y la Protección de Datos Personales.
+priv.46: Servicios que usamos
+priv.47: Estos servicios tratan los datos según sus propias políticas:
+priv.48: [[Política de privacidad de Google]]
+priv.49: [[Servicios de Google Play Juegos]]
+priv.50: [[Google AdMob y sitios asociados]]
+priv.51: [[Política de privacidad de Unity Ads para jugadores]]
+priv.52: [[Política de privacidad de Meta]]
+priv.53: [[Privacidad y seguridad en Firebase]]
+priv.54: [[YooKassa]]
+priv.55: Cambios en esta política
+priv.56: Actualizamos esta página cuando cambia la forma en que el juego trata los datos. La fecha de abajo indica la versión actual.
+priv.57: Fecha de entrada en vigor: 27 de diciembre de 2026.
 terms.title: Europe at War - Términos de uso
 terms.desc: Las reglas para jugar a Europe at War: cuentas, compras y moneda del juego, anuncios, juego limpio y responsabilidad.
 terms.back: Volver a Europe at War
@@ -95,7 +98,7 @@ terms.12: Puedes jugar sin cuenta. Si inicias sesión con Google Play Juegos o c
 terms.13: Compras
 terms.14: Los desbloqueos permanentes, por ejemplo países adicionales, son compras únicas, no suscripciones, y siguen disponibles en tu cuenta. Los artículos consumibles y la moneda del juego se agotan al gastarlos. Los pases de temporada dan recompensas de la temporada a la que pertenecen.
 terms.15: Si tu compra la procesa Google Play o la plataforma en la que juegas, se aplican las condiciones de su tienda. Para un reembolso, ponte en contacto con esa tienda.
-terms.16: En Android, el juego puede ofrecer el pago a través de YooKassa. Para hacer un nuevo pedido, inicia sesión en el perfil de Google Play Juegos que quieras usar. Google Play debe confirmar Rusia como país de tu cuenta.
+terms.16: En Android, el juego puede ofrecer el pago a través de YooKassa. Para hacer un nuevo pedido, inicia sesión en el perfil de Google Play Juegos que quieras usar. Google Play debe confirmar Rusia como país de tu cuenta. La versión de RuStore no requiere iniciar sesión: la compra pertenece a esta instalación del juego en tu teléfono.
 terms.17: Comprueba el artículo y el importe en rublos rusos en la página de pago de YooKassa. Es un pago único, sin suscripción ni renovación automática. Al pagar la factura, aceptas la oferta del vendedor. Una vez que el servidor del juego verifica la confirmación de pago de YooKassa, recibes tu compra en el perfil que usaste para hacer el pedido.
 terms.18: Si se te ha cobrado pero falta la compra, no vuelvas a pagar. Comprueba tu perfil y tu conexión a internet y, después, usa la opción de restaurar compras por factura en los ajustes del juego. Si esto no ayuda o quieres un reembolso, escribe al vendedor a {mail}. Incluye el número, la fecha y el importe de la factura de YooKassa, si los tienes. No envíes datos de la tarjeta, contraseñas ni códigos del banco.
 terms.19: Para estos pedidos, la oferta del vendedor prevalece sobre los términos generales del juego en lo relativo al pago, la entrega y los reembolsos. Consulta las [[condiciones de compra de YooKassa (en ruso)]].
@@ -118,5 +121,5 @@ terms.35: Privacidad
 terms.36: La forma en que el juego trata los datos se describe en la [[Política de privacidad]].
 terms.37: Contacto y cambios
 terms.38: Escribe a {mail}. Podemos actualizar estos términos cuando el juego cambie; la fecha de abajo indica la versión actual.
-terms.39: Fecha de entrada en vigor: 17 de diciembre de 2026.
+terms.39: Fecha de entrada en vigor: 27 de diciembre de 2026.
 note: Esta página es una traducción. [[Leer el original en inglés]].

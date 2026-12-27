@@ -46,37 +46,40 @@ priv.20: Android'de yeni bir YooKassa siparişi için oyun, Google Play Games'e 
 priv.21: Google Firebase üzerindeki oyun sunucusu, siparişini Google Play Games oyuncu kimliğine bağlar. Satıcı; satın alımını teslim etmek veya geri yüklemek, para iadesini işlemek ya da bir anlaşmazlığı çözmek için sipariş numarasını ve tarihini, ürünü, tutarı ve ödeme, teslimat ve iade bilgilerini kullanır. Desteğe yazarsan satıcı, e-posta adresini ve mesajını da alır.
 priv.22: Ödeme bilgilerini YooKassa ödeme sayfasında veya banka uygulamanda girersin. Oyun kart numaranı, son kullanma tarihini veya güvenlik kodunu almaz. Ödeme formu, makbuzun için bir e-posta adresi isteyebilir. Makbuzunu satıcı, Vergim (Мой налог) hizmetinde düzenler.
 priv.23: [[YooKassa satın alma koşulları (Rusça)]].
-priv.24: Reklamlar
-priv.25: Oyun, isteğe bağlı ödüllü reklamlar da dahil olmak üzere, Unity Ads ve Google AdMob aracılığıyla reklam gösterir. Bu hizmetler reklam göstermek, reklamları sınırlamak ve ölçmek ve dolandırıcılığı önlemek için cihazının reklam kimliğini, IP adresini, cihaz ve uygulama bilgilerini ve reklam etkileşimlerini kullanabilir. Avrupa Ekonomik Alanı'nda (AEA), Birleşik Krallık'ta ve İsviçre'de reklamlar yalnızca onayınla kişiselleştirilir: oyun onayını ayrı bir pencerede ister ve yanıtını oyun ayarlarından değiştirebilirsin. Diğer yerlerde reklamlar, yasanın izin verdiği durumlarda kişiselleştirilebilir. Android ayarlarından reklam kimliğini sıfırlayabilir veya silebilir ya da kişiselleştirilmiş reklamları kapatabilirsin. Bir Unity reklamındaki gizlilik simgesi, Unity'nin kendi gizlilik seçeneklerini açar.
-priv.26: Oyunun reklamını Facebook ve Instagram'da kendimiz de yapıyoruz. Hangi reklamların oyuncu getirdiğini öğrenmek için Google Play sürümü (1.6.11+), oyunun yüklendiğini ve açıldığını Meta'ya bildirir, ama yalnızca Amerika Birleşik Devletleri'ndeki telefonlarda. Meta reklam kimliğini, IP adresini, cihaz ve uygulama bilgilerini ve oyunun ne kadar açık kaldığını alır; adını, kayıtlı oyunlarını veya satın alımlarını asla almaz. Diğer ülkelerde oyun Meta'ya hiçbir şey göndermez. Android ayarlarından reklam kimliğini sıfırlayabilir veya silebilirsin.
-priv.27: İstatistikler ve bildirimler
-priv.28: Oyunun nasıl oynandığını anlamak için Google Analytics for Firebase kullanırız: örneğin oyun olayları, oturum süresi, cihaz modeli, Android ve uygulama sürümü ve yaklaşık ülke. Oyun bildirimlerini Firebase Cloud Messaging iletir. Bildirimleri Android ayarlarından kapatabilirsin.
-priv.29: Tarayıcı sürümlerinde oyun, bir karşılaşmanın başlaması ve bitmesi, tamamlanan dersler ve mağaza ziyaretleri gibi oynanış olaylarını platformun istatistik sayacına gönderebilir. Bunlara adını, oyuncu kimliğini veya oyun kaydını eklemez.
-priv.30: Neleri toplamayız
-priv.31: Oyun kesin konum, kişiler, fotoğraflar, dosyalar ya da mikrofon veya kamera verileri toplamaz. Kişisel veri satmayız.
-priv.32: Verileri kullanmamıza neden izin veriliyor
-priv.33: Yasanın hukuki dayanak istediği yerlerde, örneğin AB'de, Birleşik Krallık'ta ve Sırbistan'da: oyun hesabı, oyun kaydı ve satın alma verilerini talep ettiğin oyunu sana sunmak için kullanırız; istatistikler, dolandırıcılığın önlenmesi ve oyunun kararlı çalışmasının sağlanması meşru menfaatlerimizdir; AEA'da, Birleşik Krallık'ta ve İsviçre'de kişiselleştirilmiş reklamlar, istediğin zaman geri çekebileceğin onayına dayanır.
-priv.34: Veriler nerede saklanır ve nasıl korunur
-priv.35: Sunucumuzdaki veriler Google Cloud (Firebase) veri merkezlerinde saklanır. Google bu verileri, kendi veri işleme koşulları uyarınca Amerika Birleşik Devletleri dahil başka ülkelerde işleyebilir. Uygulama, Google ile ve sunucumuzla yalnızca şifreli bağlantılar üzerinden iletişim kurar, satın alımlar ve ödüller herhangi bir şey verilmeden önce sunucuda kontrol edilir ve sunucu verilerine yalnızca geliştirici erişebilir.
-priv.36: Çocuklar
-priv.37: Oyun 13 yaşından küçük çocuklara yönelik değildir ve onların kişisel verilerini bilerek toplamayız. Bir çocuğun bize kişisel veri verdiğini düşünüyorsan bize ulaş, bu verileri sileriz.
-priv.38: Verilerinin saklanması ve silinmesi
-priv.39: Oyun hesabı verilerini, satın alımlar geri yüklenebilsin diye, oynadığın sürece ve sonrasında makul bir süre saklarız. Verilerini silmek için {mail} adresine "Europe at War - data deletion request" konulu bir e-posta gönder ve Play Games görünen adını yaz. Verileri 30 gün içinde sileriz. Bu işlem, sunucumuzda saklanan satın alımları ve ilerlemeyi kaldırır. Oyunu cihazdan kaldırmak, uygulamanın tüm veri toplamasını durdurur.
-priv.40: Satıcı, oyun hesabını sildikten sonra da YooKassa sipariş kayıtlarını saklayabilir. Satıcı bu kayıtları, satın alımları teslim etmek veya geri yüklemek, para iadelerini işlemek ve iki tarafın haklarını korumak için gerektiği sürece ve zorunlu saklama süreleri boyunca saklar. Erişim, düzeltme veya silme talebi için {mail} adresine e-posta gönder.
-priv.41: Hakların
-priv.42: Bizden verilerinin bir kopyasını, verilerinin düzeltilmesini veya silinmesini ya da kullanımının durdurulmasını isteyebilir ve kişiselleştirilmiş reklamlar için verdiğin onayı istediğin zaman geri çekebilirsin. {mail} adresine yaz; 30 gün içinde yanıt veririz. Ayrıca veri koruma kurumuna şikâyette bulunabilirsin; Sırbistan'da bu kurum, Kamu Yararını İlgilendiren Bilgiler ve Kişisel Verilerin Korunması Komiserliğidir.
-priv.43: Kullandığımız hizmetler
-priv.44: Bu hizmetler verileri kendi politikalarına göre işler:
-priv.45: [[Google Gizlilik Politikası]]
-priv.46: [[Google Play Games Hizmetleri]]
-priv.47: [[Google AdMob ve iş ortağı siteleri]]
-priv.48: [[Oyuncular için Unity Ads gizlilik politikası]]
-priv.49: [[Meta gizlilik politikası]]
-priv.50: [[Firebase gizlilik ve güvenlik]]
-priv.51: [[YooKassa]]
-priv.52: Bu politikadaki değişiklikler
-priv.53: Oyunun verileri işleme şekli değiştiğinde bu sayfayı güncelleriz. Aşağıdaki tarih geçerli sürümü gösterir.
-priv.54: Yürürlük tarihi: 24 Aralık 2026.
+priv.24: RuStore sürümü
+priv.25: Bu politika oyunun RuStore'daki sürümü için de geçerlidir. Bu sürümde giriş yapmak gerekmez. İlk açılışta rastgele bir anahtar oluşturur ve telefonunda saklar. Sunucumuz satın alımlarını bu anahtarın parmak izinden ve oyuncu numarandan tanır. Bu sürümün oyuncu numarası, adı ve ilerlemesi telefonunda ve oyunun çalıştığı platform olan GamePush'ta saklanır. Oynanış olayları, tarayıcı sürümlerinde olduğu gibi platformun istatistik sayacına gidebilir.
+priv.26: Bu sürümde isteğe bağlı ödüllü reklamları Yandex Ads ve Unity Ads gösterir. "Reklamlar" bölümünde anlatılan aynı verileri aynı amaçlarla kullanabilirler. Google Play Games ve Meta bu sürümde kullanılmaz.
+priv.27: Reklamlar
+priv.28: Oyun, isteğe bağlı ödüllü reklamlar da dahil olmak üzere, Unity Ads ve Google AdMob aracılığıyla reklam gösterir. Bu hizmetler reklam göstermek, reklamları sınırlamak ve ölçmek ve dolandırıcılığı önlemek için cihazının reklam kimliğini, IP adresini, cihaz ve uygulama bilgilerini ve reklam etkileşimlerini kullanabilir. Avrupa Ekonomik Alanı'nda (AEA), Birleşik Krallık'ta ve İsviçre'de reklamlar yalnızca onayınla kişiselleştirilir: oyun onayını ayrı bir pencerede ister ve yanıtını oyun ayarlarından değiştirebilirsin. Diğer yerlerde reklamlar, yasanın izin verdiği durumlarda kişiselleştirilebilir. Android ayarlarından reklam kimliğini sıfırlayabilir veya silebilir ya da kişiselleştirilmiş reklamları kapatabilirsin. Bir Unity reklamındaki gizlilik simgesi, Unity'nin kendi gizlilik seçeneklerini açar.
+priv.29: Oyunun reklamını Facebook ve Instagram'da kendimiz de yapıyoruz. Hangi reklamların oyuncu getirdiğini öğrenmek için Google Play sürümü (1.6.11+), oyunun yüklendiğini ve açıldığını Meta'ya bildirir, ama yalnızca Amerika Birleşik Devletleri'ndeki telefonlarda. Meta reklam kimliğini, IP adresini, cihaz ve uygulama bilgilerini ve oyunun ne kadar açık kaldığını alır; adını, kayıtlı oyunlarını veya satın alımlarını asla almaz. Diğer ülkelerde oyun Meta'ya hiçbir şey göndermez. Android ayarlarından reklam kimliğini sıfırlayabilir veya silebilirsin.
+priv.30: İstatistikler ve bildirimler
+priv.31: Oyunun nasıl oynandığını anlamak için Google Analytics for Firebase kullanırız: örneğin oyun olayları, oturum süresi, cihaz modeli, Android ve uygulama sürümü ve yaklaşık ülke. Oyun bildirimlerini Firebase Cloud Messaging iletir. Bildirimleri Android ayarlarından kapatabilirsin.
+priv.32: Tarayıcı sürümlerinde oyun, bir karşılaşmanın başlaması ve bitmesi, tamamlanan dersler ve mağaza ziyaretleri gibi oynanış olaylarını platformun istatistik sayacına gönderebilir. Bunlara adını, oyuncu kimliğini veya oyun kaydını eklemez.
+priv.33: Neleri toplamayız
+priv.34: Oyun kesin konum, kişiler, fotoğraflar, dosyalar ya da mikrofon veya kamera verileri toplamaz. Kişisel veri satmayız.
+priv.35: Verileri kullanmamıza neden izin veriliyor
+priv.36: Yasanın hukuki dayanak istediği yerlerde, örneğin AB'de, Birleşik Krallık'ta ve Sırbistan'da: oyun hesabı, oyun kaydı ve satın alma verilerini talep ettiğin oyunu sana sunmak için kullanırız; istatistikler, dolandırıcılığın önlenmesi ve oyunun kararlı çalışmasının sağlanması meşru menfaatlerimizdir; AEA'da, Birleşik Krallık'ta ve İsviçre'de kişiselleştirilmiş reklamlar, istediğin zaman geri çekebileceğin onayına dayanır.
+priv.37: Veriler nerede saklanır ve nasıl korunur
+priv.38: Sunucumuzdaki veriler Google Cloud (Firebase) veri merkezlerinde saklanır. Google bu verileri, kendi veri işleme koşulları uyarınca Amerika Birleşik Devletleri dahil başka ülkelerde işleyebilir. Uygulama, Google ile ve sunucumuzla yalnızca şifreli bağlantılar üzerinden iletişim kurar, satın alımlar ve ödüller herhangi bir şey verilmeden önce sunucuda kontrol edilir ve sunucu verilerine yalnızca geliştirici erişebilir.
+priv.39: Çocuklar
+priv.40: Oyun 13 yaşından küçük çocuklara yönelik değildir ve onların kişisel verilerini bilerek toplamayız. Bir çocuğun bize kişisel veri verdiğini düşünüyorsan bize ulaş, bu verileri sileriz.
+priv.41: Verilerinin saklanması ve silinmesi
+priv.42: Oyun hesabı verilerini, satın alımlar geri yüklenebilsin diye, oynadığın sürece ve sonrasında makul bir süre saklarız. Verilerini silmek için {mail} adresine "Europe at War - data deletion request" konulu bir e-posta gönder ve Play Games görünen adını yaz. Verileri 30 gün içinde sileriz. Bu işlem, sunucumuzda saklanan satın alımları ve ilerlemeyi kaldırır. Oyunu cihazdan kaldırmak, uygulamanın tüm veri toplamasını durdurur.
+priv.43: Satıcı, oyun hesabını sildikten sonra da YooKassa sipariş kayıtlarını saklayabilir. Satıcı bu kayıtları, satın alımları teslim etmek veya geri yüklemek, para iadelerini işlemek ve iki tarafın haklarını korumak için gerektiği sürece ve zorunlu saklama süreleri boyunca saklar. Erişim, düzeltme veya silme talebi için {mail} adresine e-posta gönder.
+priv.44: Hakların
+priv.45: Bizden verilerinin bir kopyasını, verilerinin düzeltilmesini veya silinmesini ya da kullanımının durdurulmasını isteyebilir ve kişiselleştirilmiş reklamlar için verdiğin onayı istediğin zaman geri çekebilirsin. {mail} adresine yaz; 30 gün içinde yanıt veririz. Ayrıca veri koruma kurumuna şikâyette bulunabilirsin; Sırbistan'da bu kurum, Kamu Yararını İlgilendiren Bilgiler ve Kişisel Verilerin Korunması Komiserliğidir.
+priv.46: Kullandığımız hizmetler
+priv.47: Bu hizmetler verileri kendi politikalarına göre işler:
+priv.48: [[Google Gizlilik Politikası]]
+priv.49: [[Google Play Games Hizmetleri]]
+priv.50: [[Google AdMob ve iş ortağı siteleri]]
+priv.51: [[Oyuncular için Unity Ads gizlilik politikası]]
+priv.52: [[Meta gizlilik politikası]]
+priv.53: [[Firebase gizlilik ve güvenlik]]
+priv.54: [[YooKassa]]
+priv.55: Bu politikadaki değişiklikler
+priv.56: Oyunun verileri işleme şekli değiştiğinde bu sayfayı güncelleriz. Aşağıdaki tarih geçerli sürümü gösterir.
+priv.57: Yürürlük tarihi: 27 Aralık 2026.
 terms.title: Europe at War - Kullanım koşulları
 terms.desc: Europe at War oynama kuralları: hesaplar, satın alımlar ve oyun içi para, reklamlar, adil oyun ve sorumluluk.
 terms.back: Europe at War sayfasına dön
@@ -95,7 +98,7 @@ terms.12: Hesap olmadan oynayabilirsin. Google Play Games ile veya bir tarayıc�
 terms.13: Satın alımlar
 terms.14: Kalıcı içerikler, örneğin ek ülkeler, abonelik değil tek seferlik satın alımlardır ve hesabında kullanılabilir kalır. Tüketilebilir ürünler ve oyun içi para harcandığında tükenir. Sezon biletleri, ait oldukları sezonun ödüllerini verir.
 terms.15: Satın alımını Google Play veya oynadığın platform işliyorsa onun mağaza koşulları geçerlidir. Para iadesi için o mağazaya başvur.
-terms.16: Android'de oyun, YooKassa üzerinden ödeme seçeneği sunabilir. Yeni bir sipariş vermek için kullanmak istediğin Google Play Games profiline giriş yap. Google Play'in hesap ülkeni Rusya olarak onaylaması gerekir.
+terms.16: Android'de oyun, YooKassa üzerinden ödeme seçeneği sunabilir. Yeni bir sipariş vermek için kullanmak istediğin Google Play Games profiline giriş yap. Google Play'in hesap ülkeni Rusya olarak onaylaması gerekir. RuStore sürümünde giriş yapmak gerekmez: satın alım, oyunun telefonundaki bu kurulumuna aittir.
 terms.17: YooKassa ödeme sayfasında ürünü ve Rus rublesi cinsinden tutarı kontrol et. Bu, abonelik veya otomatik yenileme içermeyen tek seferlik bir ödemedir. Faturayı ödeyerek satıcının sözleşme teklifini kabul edersin. Oyun sunucusu YooKassa'dan gelen ödeme onayını doğruladığında, satın alımın siparişi verdiğin profile teslim edilir.
 terms.18: Senden para çekildiyse ama satın alımın görünmüyorsa tekrar ödeme yapma. Profilini ve internet bağlantını kontrol et, ardından oyun ayarlarındaki fatura ile satın alımları geri yükleme seçeneğini kullan. Bu işe yaramazsa veya para iadesi istiyorsan satıcıya {mail} adresine e-posta göndererek yaz. Varsa YooKassa fatura numarasını, tarihini ve tutarını yaz. Kart bilgilerini, şifreleri veya banka kodlarını gönderme.
 terms.19: Bu siparişlerde ödeme, teslimat ve para iadesi konularında satıcının sözleşme teklifi, oyunun genel koşullarından önce gelir. Bkz. [[YooKassa satın alma koşulları (Rusça)]].
@@ -118,5 +121,5 @@ terms.35: Gizlilik
 terms.36: Oyunun verileri nasıl işlediği [[gizlilik politikasında]] açıklanır.
 terms.37: İletişim ve değişiklikler
 terms.38: {mail} adresine yaz. Oyun değiştiğinde bu koşulları güncelleyebiliriz; aşağıdaki tarih geçerli sürümü gösterir.
-terms.39: Yürürlük tarihi: 17 Aralık 2026.
+terms.39: Yürürlük tarihi: 27 Aralık 2026.
 note: Bu sayfa bir çeviridir. [[İngilizce aslını oku]].

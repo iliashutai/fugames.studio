@@ -46,37 +46,40 @@ priv.20: Untuk pesanan YooKassa baru di Android, game memeriksa bahwa Anda sudah
 priv.21: Server game di Google Firebase menautkan pesanan Anda ke ID pemain Google Play Game Anda. Penjual menggunakan nomor dan tanggal pesanan, item, nominal, serta detail pembayaran, pengiriman, dan pengembalian dana untuk memberikan atau memulihkan pembelian Anda, memproses pengembalian dana, atau menyelesaikan sengketa. Jika Anda menghubungi dukungan, penjual juga menerima alamat email dan pesan Anda.
 priv.22: Anda memasukkan detail pembayaran di halaman pembayaran YooKassa atau di aplikasi perbankan Anda. Game tidak menerima nomor kartu, tanggal kedaluwarsa, atau kode keamanan Anda. Formulir pembayaran dapat meminta alamat email untuk tanda terima Anda. Penjual menerbitkan tanda terima Anda di layanan Pajak Saya (Мой налог).
 priv.23: [[Ketentuan pembelian YooKassa (dalam bahasa Rusia)]].
-priv.24: Iklan
-priv.25: Game menampilkan iklan, termasuk iklan berhadiah opsional, melalui Unity Ads dan Google AdMob. Layanan ini dapat menggunakan ID iklan perangkat Anda, alamat IP, informasi perangkat dan aplikasi, serta interaksi dengan iklan untuk menampilkan, membatasi, dan mengukur iklan serta untuk mencegah penipuan. Di Wilayah Ekonomi Eropa (EEA), Inggris Raya, dan Swiss, iklan dipersonalisasi hanya dengan persetujuan Anda: game memintanya di jendela terpisah, dan Anda dapat mengubah jawaban Anda di pengaturan game. Di tempat lain, iklan dapat dipersonalisasi jika hukum mengizinkannya. Anda dapat mereset atau menghapus ID iklan Anda atau menonaktifkan iklan yang dipersonalisasi di pengaturan Android Anda. Ikon privasi pada iklan Unity membuka pilihan privasi milik Unity sendiri.
-priv.26: Kami juga mengiklankan game ini sendiri, di Facebook dan Instagram. Untuk mengetahui iklan mana yang mendatangkan pemain, versi Google Play (1.6.11+) memberi tahu Meta bahwa game telah diinstal dan dibuka, tetapi hanya di ponsel di Amerika Serikat. Meta menerima ID iklan Anda, alamat IP, informasi perangkat dan aplikasi, serta berapa lama game dibuka, dan tidak pernah menerima nama, game tersimpan, atau pembelian Anda. Di negara lain, game tidak mengirim apa pun ke Meta. Anda dapat mereset atau menghapus ID iklan Anda di pengaturan Android Anda.
-priv.27: Statistik dan notifikasi
-priv.28: Kami menggunakan Google Analytics for Firebase untuk memahami bagaimana game dimainkan, misalnya peristiwa dalam game, durasi sesi, model perangkat, versi Android dan aplikasi, serta perkiraan negara. Firebase Cloud Messaging mengirimkan notifikasi game. Anda dapat menonaktifkan notifikasi di pengaturan Android Anda.
-priv.29: Di versi browser, game dapat mengirim peristiwa permainan, seperti awal dan akhir permainan, pelajaran yang diselesaikan, dan kunjungan ke toko, ke penghitung statistik milik platform. Game tidak menambahkan nama, ID pemain, atau game tersimpan Anda ke dalamnya.
-priv.30: Yang tidak kami kumpulkan
-priv.31: Game tidak mengumpulkan lokasi akurat, kontak, foto, file, atau data mikrofon maupun kamera. Kami tidak menjual data pribadi.
-priv.32: Mengapa kami boleh menggunakan data
-priv.33: Apabila undang-undang mensyaratkan dasar hukum, misalnya di Uni Eropa, Inggris Raya, dan Serbia: kami menggunakan data akun game, simpanan, dan pembelian untuk menyediakan game yang Anda minta; statistik, pencegahan penipuan, dan menjaga kestabilan game adalah kepentingan sah kami; iklan yang dipersonalisasi di EEA, Inggris Raya, dan Swiss bergantung pada persetujuan Anda, yang dapat Anda tarik kapan saja.
-priv.34: Tempat data disimpan dan cara data dilindungi
-priv.35: Data di server kami disimpan di pusat data Google Cloud (Firebase). Google dapat memprosesnya di negara lain, termasuk Amerika Serikat, berdasarkan persyaratan pemrosesan datanya. Aplikasi berkomunikasi dengan Google dan server kami hanya melalui koneksi terenkripsi, pembelian dan hadiah diperiksa di server sebelum apa pun diberikan, dan hanya pengembang yang memiliki akses ke data server.
-priv.36: Anak-anak
-priv.37: Game ini tidak ditujukan untuk anak-anak di bawah 13 tahun, dan kami tidak dengan sengaja mengumpulkan data pribadi mereka. Jika Anda yakin seorang anak telah memberikan data pribadi kepada kami, hubungi kami dan kami akan menghapusnya.
-priv.38: Penyimpanan dan penghapusan data Anda
-priv.39: Kami menyimpan data akun game selama Anda bermain dan selama waktu yang wajar setelahnya, agar pembelian dapat dipulihkan. Untuk menghapus data Anda, kirim email ke {mail} dengan subjek “Europe at War - data deletion request” dan sertakan nama tampilan Play Game Anda. Kami menghapusnya dalam waktu 30 hari. Ini menghapus pembelian dan kemajuan yang disimpan di server kami. Mencopot pemasangan game menghentikan semua pengumpulan data oleh aplikasi.
-priv.40: Penjual dapat menyimpan catatan pesanan YooKassa setelah Anda menghapus akun game Anda. Penjual menyimpan catatan ini selama diperlukan untuk memberikan atau memulihkan pembelian, memproses pengembalian dana, dan melindungi hak kedua belah pihak, serta selama jangka waktu penyimpanan wajib yang berlaku. Untuk meminta akses, koreksi, atau penghapusan, kirim email ke {mail}.
-priv.41: Hak Anda
-priv.42: Anda dapat meminta salinan data Anda kepada kami, meminta kami mengoreksi atau menghapusnya, atau meminta kami berhenti menggunakannya, dan Anda dapat menarik persetujuan untuk iklan yang dipersonalisasi kapan saja. Tulis ke {mail}; kami menjawab dalam waktu 30 hari. Anda juga dapat mengajukan keluhan kepada otoritas perlindungan data Anda; di Serbia, otoritas tersebut adalah Komisioner Informasi Kepentingan Publik dan Perlindungan Data Pribadi.
-priv.43: Layanan yang kami gunakan
-priv.44: Layanan berikut memproses data berdasarkan kebijakannya sendiri:
-priv.45: [[Kebijakan Privasi Google]]
-priv.46: [[Layanan Google Play Game]]
-priv.47: [[Google AdMob dan situs partner]]
-priv.48: [[Kebijakan privasi Unity Ads untuk pemain]]
-priv.49: [[Kebijakan Privasi Meta]]
-priv.50: [[Privasi dan keamanan Firebase]]
-priv.51: [[YooKassa]]
-priv.52: Perubahan pada kebijakan ini
-priv.53: Kami memperbarui halaman ini ketika cara game menangani data berubah. Tanggal di bawah menunjukkan versi saat ini.
-priv.54: Berlaku sejak: 24 Desember 2026.
+priv.24: Versi RuStore
+priv.25: Kebijakan ini juga berlaku untuk versi game di RuStore. Versi ini tidak memerlukan login. Saat pertama kali dibuka, game membuat kunci acak dan menyimpannya di ponsel Anda. Server kami mengenali pembelian Anda dari sidik kunci tersebut dan nomor pemain Anda. Nomor pemain, nama, dan kemajuan versi ini disimpan di ponsel Anda dan oleh GamePush, platform tempat game berjalan. Peristiwa permainan dapat dikirim ke penghitung statistik milik platform, seperti di versi browser.
+priv.26: Di versi ini, iklan berhadiah opsional ditampilkan oleh Yandex Ads dan Unity Ads. Keduanya dapat menggunakan data yang sama untuk tujuan yang sama seperti dijelaskan di bagian "Iklan". Google Play Game dan Meta tidak digunakan di versi ini.
+priv.27: Iklan
+priv.28: Game menampilkan iklan, termasuk iklan berhadiah opsional, melalui Unity Ads dan Google AdMob. Layanan ini dapat menggunakan ID iklan perangkat Anda, alamat IP, informasi perangkat dan aplikasi, serta interaksi dengan iklan untuk menampilkan, membatasi, dan mengukur iklan serta untuk mencegah penipuan. Di Wilayah Ekonomi Eropa (EEA), Inggris Raya, dan Swiss, iklan dipersonalisasi hanya dengan persetujuan Anda: game memintanya di jendela terpisah, dan Anda dapat mengubah jawaban Anda di pengaturan game. Di tempat lain, iklan dapat dipersonalisasi jika hukum mengizinkannya. Anda dapat mereset atau menghapus ID iklan Anda atau menonaktifkan iklan yang dipersonalisasi di pengaturan Android Anda. Ikon privasi pada iklan Unity membuka pilihan privasi milik Unity sendiri.
+priv.29: Kami juga mengiklankan game ini sendiri, di Facebook dan Instagram. Untuk mengetahui iklan mana yang mendatangkan pemain, versi Google Play (1.6.11+) memberi tahu Meta bahwa game telah diinstal dan dibuka, tetapi hanya di ponsel di Amerika Serikat. Meta menerima ID iklan Anda, alamat IP, informasi perangkat dan aplikasi, serta berapa lama game dibuka, dan tidak pernah menerima nama, game tersimpan, atau pembelian Anda. Di negara lain, game tidak mengirim apa pun ke Meta. Anda dapat mereset atau menghapus ID iklan Anda di pengaturan Android Anda.
+priv.30: Statistik dan notifikasi
+priv.31: Kami menggunakan Google Analytics for Firebase untuk memahami bagaimana game dimainkan, misalnya peristiwa dalam game, durasi sesi, model perangkat, versi Android dan aplikasi, serta perkiraan negara. Firebase Cloud Messaging mengirimkan notifikasi game. Anda dapat menonaktifkan notifikasi di pengaturan Android Anda.
+priv.32: Di versi browser, game dapat mengirim peristiwa permainan, seperti awal dan akhir permainan, pelajaran yang diselesaikan, dan kunjungan ke toko, ke penghitung statistik milik platform. Game tidak menambahkan nama, ID pemain, atau game tersimpan Anda ke dalamnya.
+priv.33: Yang tidak kami kumpulkan
+priv.34: Game tidak mengumpulkan lokasi akurat, kontak, foto, file, atau data mikrofon maupun kamera. Kami tidak menjual data pribadi.
+priv.35: Mengapa kami boleh menggunakan data
+priv.36: Apabila undang-undang mensyaratkan dasar hukum, misalnya di Uni Eropa, Inggris Raya, dan Serbia: kami menggunakan data akun game, simpanan, dan pembelian untuk menyediakan game yang Anda minta; statistik, pencegahan penipuan, dan menjaga kestabilan game adalah kepentingan sah kami; iklan yang dipersonalisasi di EEA, Inggris Raya, dan Swiss bergantung pada persetujuan Anda, yang dapat Anda tarik kapan saja.
+priv.37: Tempat data disimpan dan cara data dilindungi
+priv.38: Data di server kami disimpan di pusat data Google Cloud (Firebase). Google dapat memprosesnya di negara lain, termasuk Amerika Serikat, berdasarkan persyaratan pemrosesan datanya. Aplikasi berkomunikasi dengan Google dan server kami hanya melalui koneksi terenkripsi, pembelian dan hadiah diperiksa di server sebelum apa pun diberikan, dan hanya pengembang yang memiliki akses ke data server.
+priv.39: Anak-anak
+priv.40: Game ini tidak ditujukan untuk anak-anak di bawah 13 tahun, dan kami tidak dengan sengaja mengumpulkan data pribadi mereka. Jika Anda yakin seorang anak telah memberikan data pribadi kepada kami, hubungi kami dan kami akan menghapusnya.
+priv.41: Penyimpanan dan penghapusan data Anda
+priv.42: Kami menyimpan data akun game selama Anda bermain dan selama waktu yang wajar setelahnya, agar pembelian dapat dipulihkan. Untuk menghapus data Anda, kirim email ke {mail} dengan subjek “Europe at War - data deletion request” dan sertakan nama tampilan Play Game Anda. Kami menghapusnya dalam waktu 30 hari. Ini menghapus pembelian dan kemajuan yang disimpan di server kami. Mencopot pemasangan game menghentikan semua pengumpulan data oleh aplikasi.
+priv.43: Penjual dapat menyimpan catatan pesanan YooKassa setelah Anda menghapus akun game Anda. Penjual menyimpan catatan ini selama diperlukan untuk memberikan atau memulihkan pembelian, memproses pengembalian dana, dan melindungi hak kedua belah pihak, serta selama jangka waktu penyimpanan wajib yang berlaku. Untuk meminta akses, koreksi, atau penghapusan, kirim email ke {mail}.
+priv.44: Hak Anda
+priv.45: Anda dapat meminta salinan data Anda kepada kami, meminta kami mengoreksi atau menghapusnya, atau meminta kami berhenti menggunakannya, dan Anda dapat menarik persetujuan untuk iklan yang dipersonalisasi kapan saja. Tulis ke {mail}; kami menjawab dalam waktu 30 hari. Anda juga dapat mengajukan keluhan kepada otoritas perlindungan data Anda; di Serbia, otoritas tersebut adalah Komisioner Informasi Kepentingan Publik dan Perlindungan Data Pribadi.
+priv.46: Layanan yang kami gunakan
+priv.47: Layanan berikut memproses data berdasarkan kebijakannya sendiri:
+priv.48: [[Kebijakan Privasi Google]]
+priv.49: [[Layanan Google Play Game]]
+priv.50: [[Google AdMob dan situs partner]]
+priv.51: [[Kebijakan privasi Unity Ads untuk pemain]]
+priv.52: [[Kebijakan Privasi Meta]]
+priv.53: [[Privasi dan keamanan Firebase]]
+priv.54: [[YooKassa]]
+priv.55: Perubahan pada kebijakan ini
+priv.56: Kami memperbarui halaman ini ketika cara game menangani data berubah. Tanggal di bawah menunjukkan versi saat ini.
+priv.57: Berlaku sejak: 27 Desember 2026.
 terms.title: Europe at War - Ketentuan penggunaan
 terms.desc: Aturan bermain Europe at War: akun, pembelian dan mata uang dalam game, iklan, permainan jujur, dan tanggung jawab.
 terms.back: Kembali ke Europe at War
@@ -95,7 +98,7 @@ terms.12: Anda dapat bermain tanpa akun. Jika Anda login dengan Google Play Game
 terms.13: Pembelian
 terms.14: Konten yang dibuka secara permanen, misalnya negara tambahan, adalah pembelian satu kali, bukan langganan, dan tetap tersedia di akun Anda. Item habis pakai dan mata uang dalam game akan habis ketika digunakan. Season pass memberikan hadiah untuk musim yang bersangkutan.
 terms.15: Jika Google Play atau platform tempat Anda bermain memproses pembelian Anda, ketentuan tokonya berlaku. Hubungi toko tersebut untuk pengembalian dana.
-terms.16: Di Android, game dapat menawarkan pembayaran melalui YooKassa. Untuk membuat pesanan baru, login ke profil Google Play Game yang ingin Anda gunakan. Google Play harus mengonfirmasi Rusia sebagai negara akun Anda.
+terms.16: Di Android, game dapat menawarkan pembayaran melalui YooKassa. Untuk membuat pesanan baru, login ke profil Google Play Game yang ingin Anda gunakan. Google Play harus mengonfirmasi Rusia sebagai negara akun Anda. Versi dari RuStore tidak memerlukan login: pembelian menjadi milik instalasi game ini di ponsel Anda.
 terms.17: Periksa item dan nominal dalam rubel Rusia di halaman pembayaran YooKassa. Ini adalah pembayaran satu kali tanpa langganan atau perpanjangan otomatis. Dengan membayar invoice, Anda menyetujui penawaran penjual. Setelah server game memverifikasi konfirmasi pembayaran dari YooKassa, Anda menerima pembelian Anda di profil yang Anda gunakan untuk membuat pesanan.
 terms.18: Jika dana Anda sudah terpotong tetapi pembelian tidak muncul, jangan membayar lagi. Periksa profil dan koneksi internet Anda, lalu gunakan opsi untuk memulihkan pembelian berdasarkan invoice di pengaturan game. Jika ini tidak membantu atau Anda menginginkan pengembalian dana, kirim email ke penjual di {mail}. Sertakan nomor, tanggal, dan nominal invoice YooKassa jika tersedia. Jangan mengirim detail kartu, kata sandi, atau kode bank.
 terms.19: Untuk pesanan ini, penawaran penjual lebih diutamakan daripada ketentuan umum game dalam hal pembayaran, pengiriman, dan pengembalian dana. Lihat [[ketentuan pembelian YooKassa (dalam bahasa Rusia)]].
@@ -118,5 +121,5 @@ terms.35: Privasi
 terms.36: Cara game menangani data dijelaskan dalam [[Kebijakan privasi]].
 terms.37: Kontak dan perubahan
 terms.38: Tulis ke {mail}. Kami dapat memperbarui ketentuan ini ketika game berubah; tanggal di bawah menunjukkan versi saat ini.
-terms.39: Berlaku sejak: 17 Desember 2026.
+terms.39: Berlaku sejak: 27 Desember 2026.
 note: Halaman ini adalah terjemahan. [[Baca versi asli dalam bahasa Inggris]].
