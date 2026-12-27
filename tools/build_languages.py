@@ -20,7 +20,7 @@ from site_texts_games_2 import GAMES as FOURTH
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://fugames.studio"
-VERSION = "2612a"
+VERSION = "2712a"
 NAMES = {
     "en": "English", "ru": "Русский", "de": "Deutsch", "es": "Español", "fr": "Français", "it": "Italiano",
     "pt": "Português", "tr": "Türkçe", "id": "Bahasa Indonesia", "ar": "العربية", "hi": "हिन्दी",
@@ -31,7 +31,7 @@ LOCALES = {
     "tr": "tr_TR", "id": "id_ID", "ar": "ar_AR", "hi": "hi_IN", "ja": "ja_JP", "ko": "ko_KR", "zh": "zh_CN",
 }
 SCRIPTS = {"ar": "tall", "hi": "tall", "ja": "cjk", "ko": "cjk", "zh": "cjk"}
-HOME, GAME, BERRY, LOST = "/", "/games/europe-at-war/", "/games/sweet-raspberry/", "/404.html"
+HOME, GAME, VILLAGE, BERRY, LOST = "/", "/games/europe-at-war/", "/games/raspberry-village/", "/games/sweet-raspberry/", "/404.html"
 # Адрес: номер игры (он же в ключах g2, d2, 2s...) и название.
 OTHERS = {
     "/games/frontline-defense/": ("2", "WW2 Frontline Defense"), "/games/steel-skirmish/": ("3", "Steel Skirmish"),
@@ -40,10 +40,10 @@ OTHERS = {
     "/games/juicy-apple/": ("8", "Juicy Apple"), "/games/sins-and-desires/": ("9", "Sins and Desires"),
 }
 LEGAL = {page: name for name, page in legal_pages.PAGES.items()}
-PAGES = (HOME, GAME, BERRY, *OTHERS, *LEGAL, LOST)
+PAGES = (HOME, GAME, VILLAGE, BERRY, *OTHERS, *LEGAL, LOST)
 # Имя страницы для счётчика (assets/pult.js), на пульте оно переводится обратно в название.
 COUNTED = {HOME: "home", LOST: "404", "/privacy/": "site-privacy", "/games/europe-at-war/privacy/": "game-privacy",
-           "/games/europe-at-war/terms/": "game-terms", **{page: page.split("/")[2] for page in (GAME, BERRY, *OTHERS)}}
+           "/games/europe-at-war/terms/": "game-terms", **{page: page.split("/")[2] for page in (GAME, VILLAGE, BERRY, *OTHERS)}}
 
 # Человек пришёл извне на английскую страницу, а браузер у него на другом языке: открываем его язык.
 # Переход внутри сайта не трогаем, иначе английский нельзя было бы выбрать в меню.
@@ -129,6 +129,7 @@ def shared(text, lang, page, label):
 def translate(text, lang, page, t):
     """Английская страница -> язык lang."""
     e = {key: html.escape(value, quote=False) for key, value in t.items()}
+    e |= {key: html.escape(GAME_TEXTS[lang][key], quote=False) for key in ("gv", "dv")}  # карточка «Деревни»
     new_tab = f'<span class="sr-only"> {e["tab"]}</span>'
     if page in LEGAL:
         text = legal_pages.render(LEGAL[page], text, legal_pages.load(lang), e["tab"])
@@ -172,7 +173,7 @@ def translate(text, lang, page, t):
         "Steel Skirmish": ("Tank action · Arcade", "3"), "Zombie Auto Defense": ("Idle · Wave defense", "4"),
         "Farm Match": ("Memory puzzle · Farm management", "5"), "Flip &amp; Match": ("Memory puzzle · Medieval", "6"),
         "Sweet Raspberry": ("Arcade · Winter farm", "7"), "Juicy Apple": ("Ball shooter · Casual", "8"),
-        "Sins and Desires": ("Visual novel · Mystery &amp; romance", "9"),
+        "Sins and Desires": ("Visual novel · Mystery &amp; romance", "9"), "Raspberry Village": ("Farm Tycoon", "v"),
     }
     shown = [name for name in cards if f'translate="no">{name}</a></h3>' in text]
     for name in shown:
@@ -187,6 +188,8 @@ def translate(text, lang, page, t):
     text = re.sub(r'href="/(games/|privacy/|")', rf'href="/{lang}/\1', text)
     if page in OTHERS:
         return other(text, lang, page, e)
+    if page == VILLAGE:
+        return village(text, lang, e)
     if page == BERRY:
         return berry(text, lang, e)
     if page in LEGAL:
@@ -271,6 +274,45 @@ def berry(text, lang, e):
     return swap(text, "Need a hand with Sweet Raspberry?", e["needh"].replace("Europe at War", "Sweet Raspberry"), 1)
 
 
+def village(text, lang, e):
+    """Страница «Малиновой деревни»: устроена как у «Ягодок», слова с карточек площадок."""
+    english = {key: html.escape(value, quote=False) for key, value in GAME_TEXTS["en"].items()}
+    e = {**e, **{key: html.escape(value, quote=False) for key, value in GAME_TEXTS[lang].items()}}
+    text = swap(text, f'{english["vn"]} - Play Free Online', f'{e["vn"]} | FuGames', 3)
+    text = re.sub(r'(<meta (?:name|property)="(?:og:|twitter:)?description" content=")[^"]*', lambda m: m[1] + e["dv"], text)
+    plain = html.unescape(e["dv"]).replace('"', '\\"')
+    text, done = re.subn(r'("@type":"VideoGame".*?"description":")[^"]*(","url":")[^"]*(".*?"genre":")[^"]*(".*?"inLanguage":")en',
+                         lambda m: m[1] + plain + m[2] + SITE + address(lang, VILLAGE) + m[3] + html.unescape(e["gv"]) + m[4] + lang, text, count=1, flags=re.S)
+    if done != 1:
+        raise SystemExit("Нет описания «Деревни» для поисковиков")
+    text = re.sub(r"(/assets/village/(?:giant|jam|village|flight|og))-en\.(webp|jpg)", rf"\1-{lang}.\2", text)
+    text = swap(text, 'href="/#games"><span aria-hidden="true">←</span> All games', f'href="/{lang}/#games"><span aria-hidden="true">←</span> {e["all"]}', 1)
+    text = swap(text, f'<p class="game-subtitle">{english["gv"]}', f'<p class="game-subtitle">{e["gv"]}', 1)
+    text = swap(text, 'aria-label="Play Raspberry Village"', 'aria-label="Raspberry Village"', 1)
+    text = swap(text, "<strong>Play in your browser</strong>", f'<strong>{e["web"]}</strong>', 1)
+    text = swap(text, "No download<", f'{e["nodl"]}<', 1)
+    text = swap(text, 'alt="QR code for the Raspberry Village page"', 'alt="QR: Raspberry Village"', 1)
+    text = swap(text, "<strong>Play on your phone</strong>Point your camera here to open this page with the right button for your phone.", f'<strong>{e["qr"]}</strong>{e["qrt"]}', 1)
+    text = swap(text, 'data-pause="Pause trailer" data-play="Play trailer" aria-label="Play trailer"', f'data-pause="{e["pause"]}" data-play="{e["play"]}" aria-label="{e["play"]}"', 1)
+    text = swap(text, 'data-on="Turn sound on" data-off="Turn sound off" aria-label="Turn sound on"', f'data-on="{e["on"]}" data-off="{e["off"]}" aria-label="{e["on"]}"', 1)
+    text = swap(text, f'Raspberry Village. {english["vs"]}', f'Raspberry Village. {e["vs"]}', 2)
+    for key in ("vg", "vh1", "vh2", "vh3"):
+        text = swap(text, f'aria-label="Open in a new tab. {english[key]}"', f'aria-label="{e[key]} {e["tab"]}"', 1)
+        text = swap(text, f'alt="{english[key]}"', f'alt="{e[key]}"', 1)
+    for key in ("vs", "vb", "vh1", "vp1", "vh2", "vp2", "vh3", "vp3"):
+        text = swap(text, f">{english[key]}<", f">{e[key]}<", 1)
+    for old, new in (("Made by FuGames", "made"), ("Inside the game", "inside"), ("Keep exploring", "keep"), ("All FuGames games", "allg"), ("Contact player support", "support")):
+        text = swap(text, old, e[new], 1)
+    text = swap(text, 'href="/#games"', f'href="/{lang}/#games"')
+    return swap(text, "Need a hand with Raspberry Village?", e["needh"].replace("Europe at War", "Raspberry Village"), 1)
+
+
+def named(text, lang):
+    """У «Малиновой деревни» имя и обложка на каждом языке свои."""
+    text = text.replace("/assets/village/cover-en.webp", f"/assets/village/cover-{lang}.webp")
+    return text.replace("Raspberry Village", html.escape(GAME_TEXTS[lang]["nv"], quote=False))
+
+
 def lost(text, e):
     """Страница 404."""
     english = GAME_TEXTS["en"]
@@ -294,8 +336,8 @@ def home(text, lang, t, e):
     text = swap(text, "Find your next game", e["find"], 1)
     text = swap(text, "Meet us on YouTube", e["yt"], 1)
     text = swap(text, ' aria-roledescription="carousel" aria-label="Featured games"', f' aria-label="{e["featured"]}"', 1)
-    text = swap(text, ' aria-roledescription="slide"', "", 9)
-    text = re.sub(r'aria-label="(\d) of 9: ', r'aria-label="\1 / 9: ', text)
+    text = swap(text, ' aria-roledescription="slide"', "", 10)
+    text = re.sub(r'aria-label="(\d+) of 10: ', r'aria-label="\1 / 10: ', text)
     text = swap(text, "</span> In the spotlight</span>", f'</span> {e["spot"]}</span>', 1)
     text = swap(text, "Previous game", e["prev"], 1)
     text = swap(text, "Next game", e["next"], 1)
@@ -310,7 +352,7 @@ def home(text, lang, t, e):
     text = swap(text, ">Strategy &amp; action<", f'>{e["c1"]}<', 1)
     text = swap(text, ">Puzzles &amp; arcade<", f'>{e["c2"]}<', 1)
     text = swap(text, ">Stories<", f'>{e["c3"]}<', 1)
-    text = swap(text, 'aria-atomic="true">9 games to explore<', f'aria-atomic="true" data-count="{e["count"]}">{e["count"].format(n=9)}<', 1)
+    text = swap(text, 'aria-atomic="true">10 games to explore<', f'aria-atomic="true" data-count="{e["count"]}">{e["count"].format(n=10)}<', 1)
     text = between(text, "<noscript>", "</noscript>", "")
     text = swap(text, "Independent game studio<br>Subotica, Serbia", f'{e["indie"]}<br>{e["place"]}', 1)
     text = swap(text, "02 / The studio", f'02 / {e["studio"]}', 1)
@@ -422,7 +464,7 @@ def main():
         for lang, t in TEXTS.items():
             path = file(lang, page)
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(shared(translate(english, lang, page, t), lang, page, t["lang"]), encoding="utf-8", newline="\n")
+            path.write_text(shared(named(translate(english, lang, page, t), lang), lang, page, t["lang"]), encoding="utf-8", newline="\n")
     print("Страниц:", len(PAGES) * len(NAMES), "| адресов в sitemap было и стало:", *sitemap())
 
 

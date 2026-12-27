@@ -1,7 +1,7 @@
 """Страницы восьми игр: de es fr it pt tr. Строка = ключ: текст.
 
 Цифра в ключе - номер игры, как в site_texts_1.py (g2, d2): 2 Frontline, 3 Steel, 4 Zombie, 5 Farm, 6 Flip, 7 Raspberry,
-8 Apple, 9 Sins. s - подзаголовок, b - об игре, h1-h3 - заголовки трёх карточек, p1-p3 - их тексты. У «Ягодок» (7) ещё подписи к картинкам: v - городок, c - кот, и o - ссылка на первую версию. nf - страница ошибки 404.
+8 Apple, 9 Sins, v Village (nv - имя, gv - жанр, vn - имя целиком, dv - описание, vg - подпись к гигантской малине). s - подзаголовок, b - об игре, h1-h3 - заголовки трёх карточек, p1-p3 - их тексты. У «Ягодок» (7) ещё подписи к картинкам: v - городок, c - кот, и o - ссылка на первую версию. nf - страница ошибки 404.
 """
 
 # Английский слепок: по этим строкам сборщик ищет места на английских страницах.
@@ -87,6 +87,19 @@ nfa: LET’S GET YOU
 nfb: BACK IN THE GAME
 nfp: This page could not be found. Your next game is still waiting.
 nfh: Back to FuGames
+nv: Raspberry Village
+gv: Farm Tycoon
+vn: Raspberry Village: Farm Tycoon
+dv: A cozy third-person farm simulator and idle tycoon. You start with snow, one berry bed, and an empty kettle. Everything else is yours to build!
+vs: Pick raspberries, make jam and build a snowy village with a cat!
+vb: You start with snow, one berry bed, and an empty kettle. Everything else is yours to build!
+vh1: Jam shoots sky-high!
+vp1: Pick raspberries, make jam, and sell it to your neighbors. Sometimes a giant raspberry grows in the snow: lift it over your head, carry it to the kettle, and watch the jam shoot up like a fountain.
+vh2: Build a whole village!
+vp2: The village grows before your eyes: a market, a greenhouse, a bridge over the river, a pier, and a railway. Varya cooks the jam, Roman bakes pies, Captain Makar ships berries on his boat, and Merchant Prokhor flies in on a sleigh pulled by a winged pony.
+vh3: Ginger flies to space!
+vp3: Love cat games? Ginger is always by your side. Pet him, feed him cream, and send him in a rocket to his grandma on Alpha Centauri. He’ll come back with gifts!
+vg: Lift a giant raspberry!
 """
 
 DE = """
@@ -171,6 +184,19 @@ nfa: ZURÜCK
 nfb: INS SPIEL
 nfp: Diese Seite gibt es nicht. Ihr nächstes Spiel wartet trotzdem.
 nfh: Zurück zu FuGames
+nv: Himbeerdorf
+gv: Bauernhof-Tycoon
+vn: Himbeerdorf: Bauernhof-Tycoon
+dv: Ein gemütliches Bauernhof-Spiel und Tycoon aus der Third-Person-Perspektive. Am Anfang gibt es nur Schnee, ein Beet und einen leeren Kessel. Alles andere baust du selbst!
+vs: Pflück Himbeeren, koch Marmelade und bau dein Dorf im Schnee!
+vb: Am Anfang gibt es nur Schnee, ein Beet und einen leeren Kessel. Alles andere baust du selbst!
+vh1: Marmelade als Fontäne!
+vp1: Pflück Himbeeren, koch Marmelade und verkauf sie den Nachbarn. Manchmal wächst im Schnee eine Riesenhimbeere: Stemm sie über den Kopf, trag sie zum Kessel, und die Marmelade schießt als Fontäne hoch.
+vh2: Bau ein ganzes Dorf!
+vp2: Das Dorf wächst vor deinen Augen: Markt, Lager, Gewächshaus, Brücke, Anleger und Eisenbahn. Varya kocht Marmelade, Roman backt Kuchen, Kapitän Makar liefert Beeren mit dem Boot, und Händler Prokhor kommt im Schlitten angeflogen.
+vh3: Fuchsi fliegt ins All!
+vp3: Du magst Katzenspiele? Kater Fuchsi ist immer dabei. Streichle ihn, gib ihm Sahne und schick ihn mit der Rakete zu seiner Oma auf Alpha Centauri. Er kommt mit Geschenken zurück!
+vg: Stemm die Riesenhimbeere!
 """
 
 ES = """
@@ -255,6 +281,19 @@ nfa: VOLVAMOS
 nfb: AL JUEGO
 nfp: No hemos encontrado esta página. Tu próximo juego te sigue esperando.
 nfh: Volver a FuGames
+nv: Villa Frambuesa
+gv: Granja Tycoon
+vn: Villa Frambuesa: Granja Tycoon
+dv: Un simulador de granja acogedor y un tycoon en tercera persona. Al principio solo hay nieve, un bancal y una olla vacía. ¡Todo lo demás lo construyes tú!
+vs: ¡Recoge frambuesas, haz mermelada y levanta un pueblo nevado!
+vb: Al principio solo hay nieve, un bancal y una olla vacía. ¡Todo lo demás lo construyes tú!
+vh1: ¡Mermelada a chorros!
+vp1: Recoge frambuesas, haz mermelada y véndela a tus vecinos. A veces crece en la nieve una frambuesa gigante: levántala sobre la cabeza, llévala a la olla y la mermelada saldrá como una fuente.
+vh2: ¡Construye un pueblo!
+vp2: El pueblo crece ante tus ojos: mercado, almacén, invernadero, puente sobre el río, muelle y ferrocarril. Varya hace la mermelada, Roman hornea pasteles, el capitán Makar lleva las bayas en barco y Prokhor, el mercader, llega volando en trineo.
+vh3: ¡Canelo vuela al espacio!
+vp3: ¿Te gustan los juegos de gatos? Canelo siempre va contigo. Acarícialo, dale nata y mándalo en cohete a ver a su abuela en Alfa Centauri. ¡Volverá con regalos!
+vg: ¡Levanta la frambuesa gigante!
 """
 
 FR = """
@@ -339,6 +378,19 @@ nfa: RETOUR
 nfb: AU JEU
 nfp: Cette page est introuvable. Votre prochain jeu vous attend toujours.
 nfh: Retour à FuGames
+nv: Village Framboise
+gv: Ferme Tycoon
+vn: Village Framboise : Ferme Tycoon
+dv: Un simulateur de ferme tout doux et un tycoon à la troisième personne. Au départ : de la neige, un carré de framboisiers et une marmite vide. Tout le reste, c’est toi qui le construis !
+vs: Cueille des framboises et bâtis un village enneigé avec ton chat !
+vb: Au départ : de la neige, un carré de framboisiers et une marmite vide. Tout le reste, c’est toi qui le construis !
+vh1: De la confiture en fontaine !
+vp1: Cueille des framboises, fais de la confiture et vends-la à tes voisins. Parfois, une framboise géante pousse dans la neige : soulève-la, porte-la à la marmite, et la confiture jaillit en fontaine.
+vh2: Bâtis tout un village !
+vp2: Le village grandit sous tes yeux : marché, réserve, serre, pont, ponton et chemin de fer. Varya prépare la confiture, Roman cuit des tartes, le capitaine Makar livre les baies en bateau et Prokhor le marchand arrive en traîneau volant.
+vh3: Rouquin file dans l’espace !
+vp3: Tu aimes les jeux de chat ? Rouquin ne te quitte pas. Caresse-le, donne-lui de la crème et envoie-le en fusée chez sa mamie sur Alpha du Centaure. Il reviendra avec des cadeaux !
+vg: Soulève la framboise géante !
 """
 
 IT = """
@@ -423,6 +475,19 @@ nfa: TORNIAMO
 nfb: IN GIOCO
 nfp: Questa pagina non esiste. Il tuo prossimo gioco ti aspetta ancora.
 nfh: Torna a FuGames
+nv: Villaggio dei Lamponi
+gv: Fattoria Tycoon
+vn: Villaggio dei Lamponi: Fattoria Tycoon
+dv: Un simulatore di fattoria accogliente e un tycoon in terza persona. All’inizio ci sono neve, un’aiuola di lamponi e una pentola vuota. Tutto il resto lo costruisci tu!
+vs: Raccogli lamponi e costruisci un villaggio innevato con il tuo gatto!
+vb: All’inizio ci sono neve, un’aiuola di lamponi e una pentola vuota. Tutto il resto lo costruisci tu!
+vh1: Marmellata a fontana!
+vp1: Raccogli lamponi, prepara la marmellata e vendila ai vicini. Ogni tanto nella neve cresce un lampone gigante: sollevalo sopra la testa, portalo alla pentola e la marmellata schizzerà come una fontana.
+vh2: Costruisci un villaggio!
+vp2: Il villaggio cresce sotto i tuoi occhi: mercato, magazzino, serra, ponte sul fiume, molo e ferrovia. Varya cuoce la marmellata, Roman sforna torte, capitan Makar porta le bacche in barca e il mercante Prokhor arriva in volo su una slitta.
+vh3: Rossino vola nello spazio!
+vp3: Ti piacciono i giochi di gatti? Rossino è sempre con te. Accarezzalo, dagli la panna e mandalo in razzo dalla nonna su Alfa Centauri. Tornerà con dei regali!
+vg: Solleva il lampone gigante!
 """
 
 PT = """
@@ -507,6 +572,19 @@ nfa: DE VOLTA
 nfb: AO JOGO
 nfp: Não encontramos esta página. Seu próximo jogo continua esperando.
 nfh: Voltar para FuGames
+nv: Vila das Framboesas
+gv: Fazenda Tycoon
+vn: Vila das Framboesas: Fazenda Tycoon
+dv: Um simulador de fazenda aconchegante e um tycoon 3D em terceira pessoa. No começo há só neve, um canteiro e um tacho vazio. Todo o resto você constrói!
+vs: Colha framboesas, faça geleia e construa uma vila na neve!
+vb: No começo há só neve, um canteiro e um tacho vazio. Todo o resto você constrói!
+vh1: Geleia em fonte!
+vp1: Colha framboesas, faça geleia e venda aos vizinhos. Às vezes nasce na neve uma framboesa gigante: erga-a acima da cabeça, leve-a ao tacho e a geleia vai jorrar como uma fonte.
+vh2: Construa uma vila inteira!
+vp2: A vila cresce diante dos seus olhos: feira, depósito, estufa, ponte sobre o rio, píer e ferrovia. Varya faz a geleia, Roman assa tortas, o capitão Makar leva as frutas de barco, e o mercador Prokhor chega voando de trenó.
+vh3: Ruivo vai ao espaço!
+vp3: Gosta de jogos de gato? O Ruivo está sempre ao seu lado. Faça carinho nele, dê creme de leite e mande-o de foguete para a casa da avó, em Alfa Centauri. Ele volta com presentes!
+vg: Erga a framboesa gigante!
 """
 
 TR = """
@@ -591,6 +669,19 @@ nfa: HADİ
 nfb: OYUNA DÖNELİM
 nfp: Bu sayfa bulunamadı. Sıradaki oyunun hâlâ seni bekliyor.
 nfh: FuGames'e dön
+nv: Ahududu Köyü
+gv: Çiftlik Tycoon
+vn: Ahududu Köyü: Çiftlik Tycoon
+dv: Sıcacık bir çiftlik oyunu ve üçüncü şahıs bakış açılı bir tycoon. Başta sadece kar, tek bir tarh ve boş bir kazan var. Geri kalan her şeyi sen kuracaksın!
+vs: Ahududu topla, reçel yap, kedinle karlı bir köy kur!
+vb: Başta sadece kar, tek bir tarh ve boş bir kazan var. Geri kalan her şeyi sen kuracaksın!
+vh1: Reçel fışkırıyor!
+vp1: Ahududu topla, reçel pişir ve komşulara sat. Bazen karın içinde dev bir ahududu büyür: onu başının üstüne kaldır, kazana taşı, reçel fıskiye gibi fışkırsın.
+vh2: Koca bir köy kur!
+vp2: Köy gözünün önünde büyür: pazar, depo, sera, nehrin üstünde köprü, iskele ve demiryolu. Varya reçel pişirir, Roman börek yapar, Kaptan Makar meyveyi teknesiyle taşır, Tüccar Prokhor da kanatlı midillinin çektiği kızakla uçarak gelir.
+vh3: Tarçın uzaya uçuyor!
+vp3: Kedi oyunlarını sever misin? Tarçın hep yanında. Onu sev, kaymak ver ve roketle Alfa Centauri'deki ninesine gönder. Hediyelerle döner!
+vg: Dev ahududuyu kaldır!
 """
 
 GAMES = {"en": EN, "de": DE, "es": ES, "fr": FR, "it": IT, "pt": PT, "tr": TR}

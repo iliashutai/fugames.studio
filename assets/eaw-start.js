@@ -1,11 +1,11 @@
-/* Страницы «Европы в огне» и «Ягодок»: какие кнопки показать и какой ролик включить.
+/* Страницы «Европы в огне», «Малиновой деревни» и «Ягодок»: какие кнопки показать и какой ролик включить.
    Подключается в <head> без defer, а части страницы вызывают window.eawStart сразу под собой, поэтому ничего не мигает.
    Правила Ильи от 22.12.2026:
    - Android: Google Play первым, игра в браузере второй;
    - iPhone и iPad: только браузер, пока игры нет в App Store;
    - компьютер: браузер первым, рядом Google Play и QR для телефона;
    - браузер: в России и Беларуси Яндекс Игры, всем остальным Playhop (те же Яндекс Игры для Запада).
-   У «Ягодок» пока только браузер: Playgama и GamePix, всем одинаково. */
+   У «Ягодок» пока только браузер: Playgama и GamePix, всем одинаково. У «Деревни» с 27.12 одна Playgama. */
 (() => {
   'use strict';
   const root = document.documentElement;
@@ -44,15 +44,16 @@
     const figure = document.querySelector('[data-eaw-video]');
     const player = figure.querySelector('video');
     const folder = `/assets/${figure.dataset.eawVideo || 'eaw'}`;
+    const lang = figure.dataset.eawLang || root.lang; // у «Деревни» ролик без слов, один на все языки
     const controls = figure.querySelector('[data-eaw-controls]');
     const pause = controls.querySelector('[data-eaw-pause]');
     const sound = controls.querySelector('[data-eaw-sound]');
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
     let stopped = Boolean(calm);
 
-    player.poster = `${folder}/poster-${root.lang}.webp`;
+    player.poster = `${folder}/poster-${lang}.webp`;
     player.preload = calm ? 'none' : 'metadata';
-    player.src = `${folder}/trailer-${root.lang}-${matchMedia('(max-width: 760px)').matches ? 854 : 1280}.mp4`;
+    player.src = `${folder}/trailer-${lang}-${matchMedia('(max-width: 760px)').matches ? 854 : 1280}.mp4`;
     controls.hidden = false;
 
     function label() {
