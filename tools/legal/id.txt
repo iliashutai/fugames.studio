@@ -29,7 +29,7 @@ priv.03: Ringkasnya
 priv.04: Login ke Google Play Game bersifat opsional untuk bermain dan wajib untuk pesanan melalui YooKassa. Saat login, kami menerima ID pemain, nama, dan gambar Anda. Email dan kontak Anda tetap privat.
 priv.05: Data simpanan game Anda berada di perangkat Anda dan, jika Anda login, di akun Google Play Game Anda sendiri.
 priv.06: Server kami hanya menyimpan yang diperlukan untuk pembelian, hadiah, dan papan peringkat.
-priv.07: Iklan berasal dari Unity Ads dan Google AdMob; di Eropa, game meminta persetujuan Anda terlebih dahulu.
+priv.07: Iklan berasal dari Unity Ads, Yandex Ads, dan Google AdMob; di Eropa, game meminta persetujuan Anda terlebih dahulu.
 priv.08: Kami tidak menjual data. Kami menghapus data akun game Anda dalam waktu 30 hari sejak permintaan Anda. Catatan pembayaran memiliki jangka waktu penyimpanan tersendiri.
 priv.09: Cakupan kebijakan ini
 priv.10: Kebijakan ini mencakup aplikasi Android Europe at War yang diterbitkan di Google Play (com.heartsofworld.europeatwar). Versi browser dihosting oleh platform game. Di sana, akun, pembayaran, dan simpanan cloud platform Anda ditangani oleh platform tersebut berdasarkan kebijakan privasinya sendiri, dan kebijakan ini mencakup apa yang dilakukan oleh game itu sendiri.
@@ -50,7 +50,7 @@ priv.24: Versi RuStore
 priv.25: Kebijakan ini juga berlaku untuk versi game di RuStore. Versi ini tidak memerlukan login. Saat pertama kali dibuka, game membuat kunci acak dan menyimpannya di ponsel Anda. Server kami mengenali pembelian Anda dari sidik kunci tersebut dan nomor pemain Anda. Nomor pemain, nama, dan kemajuan versi ini disimpan di ponsel Anda dan oleh GamePush, platform tempat game berjalan. Peristiwa permainan dapat dikirim ke penghitung statistik milik platform, seperti di versi browser.
 priv.26: Di versi ini, iklan berhadiah opsional ditampilkan oleh Yandex Ads dan Unity Ads. Keduanya dapat menggunakan data yang sama untuk tujuan yang sama seperti dijelaskan di bagian "Iklan". Google Play Game dan Meta tidak digunakan di versi ini.
 priv.27: Iklan
-priv.28: Game menampilkan iklan, termasuk iklan berhadiah opsional, melalui Unity Ads dan Google AdMob. Layanan ini dapat menggunakan ID iklan perangkat Anda, alamat IP, informasi perangkat dan aplikasi, serta interaksi dengan iklan untuk menampilkan, membatasi, dan mengukur iklan serta untuk mencegah penipuan. Di Wilayah Ekonomi Eropa (EEA), Inggris Raya, dan Swiss, iklan dipersonalisasi hanya dengan persetujuan Anda: game memintanya di jendela terpisah, dan Anda dapat mengubah jawaban Anda di pengaturan game. Di tempat lain, iklan dapat dipersonalisasi jika hukum mengizinkannya. Anda dapat mereset atau menghapus ID iklan Anda atau menonaktifkan iklan yang dipersonalisasi di pengaturan Android Anda. Ikon privasi pada iklan Unity membuka pilihan privasi milik Unity sendiri.
+priv.28: Game menampilkan iklan, termasuk iklan berhadiah opsional, melalui Unity Ads, Yandex Ads, dan Google AdMob. Unity LevelPlay mengadakan lelang di antara mereka untuk setiap iklan. Layanan ini dapat menggunakan ID iklan perangkat Anda, alamat IP, informasi perangkat dan aplikasi, serta interaksi dengan iklan untuk menampilkan, membatasi, dan mengukur iklan serta untuk mencegah penipuan. Di Wilayah Ekonomi Eropa (EEA), Inggris Raya, dan Swiss, iklan dipersonalisasi hanya dengan persetujuan Anda: game memintanya di jendela terpisah, dan Anda dapat mengubah jawaban Anda di pengaturan game. Yandex Ads tidak digunakan di sana maupun di Kanada. Di tempat lain, iklan dapat dipersonalisasi jika hukum mengizinkannya. Anda dapat mereset atau menghapus ID iklan Anda atau menonaktifkan iklan yang dipersonalisasi di pengaturan Android Anda. Ikon privasi pada iklan Unity membuka pilihan privasi milik Unity sendiri.
 priv.29: Kami juga mengiklankan game ini sendiri, di Facebook dan Instagram. Untuk mengetahui iklan mana yang mendatangkan pemain, versi Google Play (1.6.11+) memberi tahu Meta bahwa game telah diinstal dan dibuka, tetapi hanya di ponsel di Amerika Serikat. Meta menerima ID iklan Anda, alamat IP, informasi perangkat dan aplikasi, serta berapa lama game dibuka, dan tidak pernah menerima nama, game tersimpan, atau pembelian Anda. Di negara lain, game tidak mengirim apa pun ke Meta. Anda dapat mereset atau menghapus ID iklan Anda di pengaturan Android Anda.
 priv.30: Statistik dan notifikasi
 priv.31: Kami menggunakan Google Analytics for Firebase untuk memahami bagaimana game dimainkan, misalnya peristiwa dalam game, durasi sesi, model perangkat, versi Android dan aplikasi, serta perkiraan negara. Firebase Cloud Messaging mengirimkan notifikasi game. Anda dapat menonaktifkan notifikasi di pengaturan Android Anda.
@@ -74,12 +74,13 @@ priv.48: [[Kebijakan Privasi Google]]
 priv.49: [[Layanan Google Play Game]]
 priv.50: [[Google AdMob dan situs partner]]
 priv.51: [[Kebijakan privasi Unity Ads untuk pemain]]
-priv.52: [[Kebijakan Privasi Meta]]
-priv.53: [[Privasi dan keamanan Firebase]]
-priv.54: [[YooKassa]]
-priv.55: Perubahan pada kebijakan ini
-priv.56: Kami memperbarui halaman ini ketika cara game menangani data berubah. Tanggal di bawah menunjukkan versi saat ini.
-priv.57: Berlaku sejak: 27 Desember 2026.
+priv.52: [[Kebijakan Privasi Yandex]]
+priv.53: [[Kebijakan Privasi Meta]]
+priv.54: [[Privasi dan keamanan Firebase]]
+priv.55: [[YooKassa]]
+priv.56: Perubahan pada kebijakan ini
+priv.57: Kami memperbarui halaman ini ketika cara game menangani data berubah. Tanggal di bawah menunjukkan versi saat ini.
+priv.58: Berlaku sejak: 29 Desember 2026.
 terms.title: Europe at War - Ketentuan penggunaan
 terms.desc: Aturan bermain Europe at War: akun, pembelian dan mata uang dalam game, iklan, permainan jujur, dan tanggung jawab.
 terms.back: Kembali ke Europe at War

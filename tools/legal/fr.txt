@@ -29,7 +29,7 @@ priv.03: En bref
 priv.04: La connexion à Google Play Jeux est facultative pour jouer et requise pour les commandes YooKassa. Lors de la connexion, nous recevons votre identifiant de joueur, votre nom et votre image. Votre adresse e-mail et vos contacts restent privés.
 priv.05: Votre sauvegarde se trouve sur votre appareil et, si vous vous connectez, dans votre propre compte Google Play Jeux.
 priv.06: Notre serveur ne conserve que ce qui est nécessaire pour les achats, les récompenses et le classement.
-priv.07: Les publicités proviennent d’Unity Ads et de Google AdMob ; en Europe, le jeu vous demande d’abord votre consentement.
+priv.07: Les publicités proviennent d’Unity Ads, de Yandex Ads et de Google AdMob ; en Europe, le jeu vous demande d’abord votre consentement.
 priv.08: Nous ne vendons pas de données. Nous supprimons les données de votre compte de jeu dans les 30 jours suivant votre demande. Les documents relatifs aux paiements ont des durées de conservation distinctes.
 priv.09: Ce que couvre cette politique
 priv.10: Cette politique couvre l’application Android Europe at War publiée sur Google Play (com.heartsofworld.europeatwar). Les versions pour navigateur sont hébergées par des plateformes de jeux. Sur celles-ci, votre compte, vos paiements et les sauvegardes dans le cloud de la plateforme sont gérés par la plateforme selon sa propre politique de confidentialité, et la présente politique couvre ce que fait le jeu lui-même.
@@ -50,7 +50,7 @@ priv.24: La version RuStore
 priv.25: Cette politique s’applique aussi à la version du jeu disponible sur RuStore. Elle ne demande aucune connexion. Au premier lancement, elle crée une clé aléatoire et la conserve sur votre téléphone. Notre serveur reconnaît vos achats grâce à une empreinte de cette clé et à votre numéro de joueur. Le numéro de joueur, le nom et la progression de cette version sont conservés sur votre téléphone et par GamePush, la plateforme sur laquelle fonctionne le jeu. Des événements de jeu peuvent être envoyés au compteur statistique de la plateforme, comme dans les versions pour navigateur.
 priv.26: Dans cette version, les publicités facultatives avec récompense sont diffusées par Yandex Ads et Unity Ads. Ils peuvent utiliser les mêmes données aux mêmes fins que celles décrites dans « Publicité ». Google Play Jeux et Meta ne sont pas utilisés dans cette version.
 priv.27: Publicité
-priv.28: Le jeu affiche des publicités, y compris des publicités facultatives avec récompense, via Unity Ads et Google AdMob. Ces services peuvent utiliser l’identifiant publicitaire de votre appareil, l’adresse IP, des informations sur l’appareil et l’application et les interactions avec les publicités pour afficher, limiter et mesurer les publicités et pour prévenir la fraude. Dans l’EEE, au Royaume-Uni et en Suisse, les publicités ne sont personnalisées qu’avec votre consentement : le jeu vous le demande dans une fenêtre séparée, et vous pouvez modifier votre réponse dans les paramètres du jeu. Ailleurs, les publicités peuvent être personnalisées lorsque la loi le permet. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire, ou désactiver les publicités personnalisées, dans les paramètres Android. L’icône de confidentialité sur une publicité Unity ouvre les choix de confidentialité propres à Unity.
+priv.28: Le jeu affiche des publicités, y compris des publicités facultatives avec récompense, via Unity Ads, Yandex Ads et Google AdMob. Unity LevelPlay organise entre eux une enchère pour chaque publicité. Ces services peuvent utiliser l’identifiant publicitaire de votre appareil, l’adresse IP, des informations sur l’appareil et l’application et les interactions avec les publicités pour afficher, limiter et mesurer les publicités et pour prévenir la fraude. Dans l’EEE, au Royaume-Uni et en Suisse, les publicités ne sont personnalisées qu’avec votre consentement : le jeu vous le demande dans une fenêtre séparée, et vous pouvez modifier votre réponse dans les paramètres du jeu. Yandex Ads n’y est pas utilisé, pas plus qu’au Canada. Ailleurs, les publicités peuvent être personnalisées lorsque la loi le permet. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire, ou désactiver les publicités personnalisées, dans les paramètres Android. L’icône de confidentialité sur une publicité Unity ouvre les choix de confidentialité propres à Unity.
 priv.29: Nous faisons aussi nous-mêmes la publicité du jeu, sur Facebook et Instagram. Pour savoir quelles publicités amènent des joueurs, la version Google Play (1.6.11+) indique à Meta que le jeu a été installé et ouvert, mais uniquement sur les téléphones aux États-Unis. Meta reçoit votre identifiant publicitaire, l’adresse IP, des informations sur l’appareil et l’application et la durée pendant laquelle le jeu est resté ouvert, et jamais votre nom, vos sauvegardes ni vos achats. Dans les autres pays, le jeu n’envoie rien à Meta. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres Android.
 priv.30: Statistiques et notifications
 priv.31: Nous utilisons Google Analytics for Firebase pour comprendre comment le jeu est joué, par exemple à travers les événements de jeu, la durée des sessions, le modèle de l’appareil, la version d’Android et de l’application et le pays approximatif. Firebase Cloud Messaging envoie les notifications du jeu. Vous pouvez désactiver les notifications dans les paramètres Android.
@@ -74,12 +74,13 @@ priv.48: [[Règles de confidentialité de Google]]
 priv.49: [[Services de jeux Google Play]]
 priv.50: [[Google AdMob et sites partenaires]]
 priv.51: [[Politique de confidentialité d’Unity Ads pour les joueurs]]
-priv.52: [[Politique de confidentialité de Meta]]
-priv.53: [[Confidentialité et sécurité dans Firebase]]
-priv.54: [[YooKassa]]
-priv.55: Modifications de cette politique
-priv.56: Nous mettons à jour cette page lorsque la manière dont le jeu traite les données change. La date ci-dessous indique la version actuelle.
-priv.57: Date d’entrée en vigueur : 27 décembre 2026.
+priv.52: [[Politique de confidentialité de Yandex]]
+priv.53: [[Politique de confidentialité de Meta]]
+priv.54: [[Confidentialité et sécurité dans Firebase]]
+priv.55: [[YooKassa]]
+priv.56: Modifications de cette politique
+priv.57: Nous mettons à jour cette page lorsque la manière dont le jeu traite les données change. La date ci-dessous indique la version actuelle.
+priv.58: Date d’entrée en vigueur : 29 décembre 2026.
 terms.title: Europe at War - Conditions d’utilisation
 terms.desc: Les règles pour jouer à Europe at War : comptes, achats et monnaie du jeu, publicités, jeu loyal et responsabilité.
 terms.back: Retour à Europe at War

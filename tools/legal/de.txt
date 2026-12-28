@@ -29,7 +29,7 @@ priv.03: Kurz gefasst
 priv.04: Die Anmeldung mit Google Play Spiele ist zum Spielen optional und für Bestellungen über YooKassa erforderlich. Bei der Anmeldung erhalten wir Ihre Spieler-ID, Ihren Namen und Ihr Bild. Ihre E-Mail-Adresse und Ihre Kontakte bleiben privat.
 priv.05: Ihr Spielstand liegt auf Ihrem Gerät und, wenn Sie sich anmelden, in Ihrem eigenen Konto bei Google Play Spiele.
 priv.06: Unser Server speichert nur, was für Käufe, Belohnungen und die Bestenliste nötig ist.
-priv.07: Die Werbung kommt von Unity Ads und Google AdMob; in Europa fragt das Spiel Sie zuerst nach Ihrer Einwilligung.
+priv.07: Die Werbung kommt von Unity Ads, Yandex Ads und Google AdMob; in Europa fragt das Spiel Sie zuerst nach Ihrer Einwilligung.
 priv.08: Wir verkaufen keine Daten. Die Daten Ihres Spielkontos löschen wir innerhalb von 30 Tagen nach Ihrer Anfrage. Für Zahlungsunterlagen gelten gesonderte Aufbewahrungsfristen.
 priv.09: Wofür diese Datenschutzerklärung gilt
 priv.10: Diese Datenschutzerklärung gilt für die bei Google Play veröffentlichte Android-App Europe at War (com.heartsofworld.europeatwar). Browserversionen werden von Spieleplattformen gehostet. Dort werden Ihr Konto, Ihre Zahlungen und die Cloud-Spielstände der Plattform von der Plattform nach deren eigener Datenschutzerklärung verarbeitet, und die vorliegende Datenschutzerklärung gilt für das, was das Spiel selbst tut.
@@ -50,7 +50,7 @@ priv.24: Die Version aus RuStore
 priv.25: Diese Erklärung gilt auch für die Version des Spiels in RuStore. Sie erfordert keine Anmeldung. Beim ersten Start erzeugt sie einen zufälligen Schlüssel und speichert ihn auf Ihrem Telefon. Unser Server erkennt Ihre Käufe an einem Fingerabdruck dieses Schlüssels und an Ihrer Spielernummer. Spielernummer, Name und Fortschritt dieser Version werden auf Ihrem Telefon und bei GamePush gespeichert, der Plattform, auf der das Spiel läuft. Spielereignisse können wie in den Browserversionen an den Analysezähler der Plattform gehen.
 priv.26: Freiwillige Werbung mit Belohnung zeigen in dieser Version Yandex Ads und Unity Ads. Sie können dieselben Daten für dieselben Zwecke verwenden, die unter „Werbung“ beschrieben sind. Google Play Spiele und Meta werden in dieser Version nicht verwendet.
 priv.27: Werbung
-priv.28: Das Spiel zeigt über Unity Ads und Google AdMob Werbung, darunter optionale Werbung mit Belohnung. Diese Dienste können die Werbe-ID Ihres Geräts, die IP-Adresse, Geräte- und App-Informationen sowie Interaktionen mit Werbung verwenden, um Werbung anzuzeigen, zu begrenzen und zu messen und um Betrug zu verhindern. Im EWR, im Vereinigten Königreich und in der Schweiz wird Werbung nur mit Ihrer Einwilligung personalisiert: Das Spiel fragt in einem separaten Fenster danach, und Sie können Ihre Antwort in den Spieleinstellungen ändern. Anderswo kann Werbung personalisiert werden, soweit das Gesetz es erlaubt. In den Android-Einstellungen können Sie Ihre Werbe-ID zurücksetzen oder löschen oder personalisierte Werbung ausschalten. Das Datenschutzsymbol auf einer Unity-Werbung öffnet die eigenen Datenschutzoptionen von Unity.
+priv.28: Das Spiel zeigt über Unity Ads, Yandex Ads und Google AdMob Werbung, darunter optionale Werbung mit Belohnung. Unity LevelPlay führt für jede Anzeige eine Auktion zwischen ihnen durch. Diese Dienste können die Werbe-ID Ihres Geräts, die IP-Adresse, Geräte- und App-Informationen sowie Interaktionen mit Werbung verwenden, um Werbung anzuzeigen, zu begrenzen und zu messen und um Betrug zu verhindern. Im EWR, im Vereinigten Königreich und in der Schweiz wird Werbung nur mit Ihrer Einwilligung personalisiert: Das Spiel fragt in einem separaten Fenster danach, und Sie können Ihre Antwort in den Spieleinstellungen ändern. Yandex Ads wird dort und in Kanada nicht verwendet. Anderswo kann Werbung personalisiert werden, soweit das Gesetz es erlaubt. In den Android-Einstellungen können Sie Ihre Werbe-ID zurücksetzen oder löschen oder personalisierte Werbung ausschalten. Das Datenschutzsymbol auf einer Unity-Werbung öffnet die eigenen Datenschutzoptionen von Unity.
 priv.29: Wir werben auch selbst für das Spiel, auf Facebook und Instagram. Um zu erfahren, welche Werbung Spieler bringt, teilt die Google-Play-Version (1.6.11+) Meta mit, dass das Spiel installiert und geöffnet wurde, aber nur auf Telefonen in den Vereinigten Staaten. Meta erhält Ihre Werbe-ID, die IP-Adresse, Geräte- und App-Informationen und die Zeit, in der das Spiel geöffnet war, aber niemals Ihren Namen, Ihre Spielstände oder Ihre Käufe. In anderen Ländern sendet das Spiel nichts an Meta. Ihre Werbe-ID können Sie in den Android-Einstellungen zurücksetzen oder löschen.
 priv.30: Analyse und Benachrichtigungen
 priv.31: Wir verwenden Google Analytics for Firebase, um zu verstehen, wie das Spiel gespielt wird, zum Beispiel anhand von Spielereignissen, Sitzungsdauer, Gerätemodell, Android- und App-Version und ungefährem Land. Firebase Cloud Messaging stellt die Benachrichtigungen des Spiels zu. Sie können Benachrichtigungen in den Android-Einstellungen ausschalten.
@@ -74,12 +74,13 @@ priv.48: [[Datenschutzerklärung von Google]]
 priv.49: [[Google Play-Spieldienste]]
 priv.50: [[Google AdMob und Partnerwebsites]]
 priv.51: [[Datenschutzerklärung von Unity Ads für Spieler]]
-priv.52: [[Datenschutzrichtlinie von Meta]]
-priv.53: [[Datenschutz und Sicherheit bei Firebase]]
-priv.54: [[YooKassa]]
-priv.55: Änderungen dieser Datenschutzerklärung
-priv.56: Wir aktualisieren diese Seite, wenn sich der Umgang des Spiels mit Daten ändert. Das Datum unten zeigt die aktuelle Fassung.
-priv.57: Gültig ab: 27. Dezember 2026.
+priv.52: [[Datenschutzrichtlinie von Yandex]]
+priv.53: [[Datenschutzrichtlinie von Meta]]
+priv.54: [[Datenschutz und Sicherheit bei Firebase]]
+priv.55: [[YooKassa]]
+priv.56: Änderungen dieser Datenschutzerklärung
+priv.57: Wir aktualisieren diese Seite, wenn sich der Umgang des Spiels mit Daten ändert. Das Datum unten zeigt die aktuelle Fassung.
+priv.58: Gültig ab: 29. Dezember 2026.
 terms.title: Europe at War - Nutzungsbedingungen
 terms.desc: Die Regeln für das Spielen von Europe at War: Konten, Käufe und Spielwährung, Werbung, faires Spiel und Haftung.
 terms.back: Zurück zu Europe at War

@@ -29,7 +29,7 @@ priv.03: In short
 priv.04: Google Play Games sign-in is optional for playing and required for YooKassa orders. At sign-in we receive your player ID, name and picture. Your email and contacts stay private.
 priv.05: Your save lives on your device and, if you sign in, in your own Google Play Games account.
 priv.06: Our server keeps only what is needed for purchases, rewards and the leaderboard.
-priv.07: Ads come from Unity Ads and Google AdMob; in Europe the game asks for your consent first.
+priv.07: Ads come from Unity Ads, Yandex Ads and Google AdMob; in Europe the game asks for your consent first.
 priv.08: We do not sell data. We delete your game account data within 30 days of your request. Payment records have separate retention periods.
 priv.09: What this policy covers
 priv.10: This policy covers the Europe at War Android app published on Google Play (com.heartsofworld.europeatwar). Browser versions are hosted by game platforms. There, your account, payments and platform cloud saves are handled by the platform under its own privacy policy, and this policy covers what the game itself does.
@@ -50,7 +50,7 @@ priv.24: The RuStore version
 priv.25: This policy also covers the version of the game in RuStore. It needs no sign-in. On first launch it creates a random key and keeps it on your phone. Our server recognises your purchases by a fingerprint of this key and by your player number. The player number, name and progress of this version are stored on your phone and by GamePush, the platform the game runs on. Gameplay events may go to the analytics counter of the platform, as in browser versions.
 priv.26: Optional rewarded ads in this version are shown by Yandex Ads and Unity Ads. They may use the same data for the same purposes as described under “Advertising”. Google Play Games and Meta are not used in this version.
 priv.27: Advertising
-priv.28: The game shows ads, including optional rewarded ads, through Unity Ads and Google AdMob. These services may use your device's advertising ID, IP address, device and app information and ad interactions to show, limit and measure ads and to prevent fraud. In the EEA, the UK and Switzerland ads are personalised only with your consent: the game asks for it in a separate window, and you can change your answer in the game settings. Elsewhere ads may be personalised where the law allows it. You can reset or delete your advertising ID or turn off personalised ads in your Android settings. The privacy icon on a Unity ad opens Unity's own privacy choices.
+priv.28: The game shows ads, including optional rewarded ads, through Unity Ads, Yandex Ads and Google AdMob. Unity LevelPlay runs an auction between them for each ad. These services may use your device's advertising ID, IP address, device and app information and ad interactions to show, limit and measure ads and to prevent fraud. In the EEA, the UK and Switzerland ads are personalised only with your consent: the game asks for it in a separate window, and you can change your answer in the game settings. Yandex Ads are not used there or in Canada. Elsewhere ads may be personalised where the law allows it. You can reset or delete your advertising ID or turn off personalised ads in your Android settings. The privacy icon on a Unity ad opens Unity's own privacy choices.
 priv.29: We also advertise the game ourselves, on Facebook and Instagram. To learn which ads bring players, the Google Play version (1.6.11+) tells Meta that the game was installed and opened, but only on phones in the United States. Meta receives your advertising ID, IP address, device and app information and how long the game was open, and never your name, saved games or purchases. In other countries the game sends nothing to Meta. You can reset or delete your advertising ID in your Android settings.
 priv.30: Analytics and notifications
 priv.31: We use Google Analytics for Firebase to understand how the game is played, for example game events, session length, device model, Android and app version, and approximate country. Firebase Cloud Messaging delivers game notifications. You can turn notifications off in your Android settings.
@@ -74,12 +74,13 @@ priv.48: [[Google Privacy Policy]]
 priv.49: [[Google Play Games Services]]
 priv.50: [[Google AdMob and partner sites]]
 priv.51: [[Unity Ads privacy policy for players]]
-priv.52: [[Meta Privacy Policy]]
-priv.53: [[Firebase privacy and security]]
-priv.54: [[YooKassa]]
-priv.55: Changes to this policy
-priv.56: We update this page when the way the game handles data changes. The date below shows the current version.
-priv.57: Effective: 27 December 2026.
+priv.52: [[Yandex Privacy Policy]]
+priv.53: [[Meta Privacy Policy]]
+priv.54: [[Firebase privacy and security]]
+priv.55: [[YooKassa]]
+priv.56: Changes to this policy
+priv.57: We update this page when the way the game handles data changes. The date below shows the current version.
+priv.58: Effective: 29 December 2026.
 terms.title: Europe at War - Terms of Use
 terms.desc: The rules for playing Europe at War: accounts, purchases and in-game currency, ads, fair play and liability.
 terms.back: Back to Europe at War

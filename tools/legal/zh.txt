@@ -29,7 +29,7 @@ priv.03: 概要
 priv.04: 登录 Google Play 游戏对于玩游戏是可选的，对于 YooKassa 订单则是必需的。登录时，我们会收到你的玩家 ID、名称和头像。你的电子邮件地址和联系人保持私密。
 priv.05: 你的存档保存在你的设备上；如果你登录，还会保存在你自己的 Google Play 游戏账号中。
 priv.06: 我们的服务器只保存购买、奖励和排行榜所需的信息。
-priv.07: 广告来自 Unity Ads 和 Google AdMob；在欧洲，游戏会先征求你的同意。
+priv.07: 广告来自 Unity Ads、Yandex Ads 和 Google AdMob；在欧洲，游戏会先征求你的同意。
 priv.08: 我们不出售数据。我们会在你提出请求后30天内删除你的游戏账号数据。付款记录另有单独的保存期限。
 priv.09: 本政策的适用范围
 priv.10: 本政策适用于在 Google Play 上发布的 Europe at War Android 应用（com.heartsofworld.europeatwar）。浏览器版本由游戏平台托管。在这些平台上，你的账号、付款和平台云存档由平台按照其自身的隐私政策处理，而本政策适用于游戏本身所做的处理。
@@ -50,7 +50,7 @@ priv.24: RuStore 版本
 priv.25: 本政策也适用于 RuStore 上的游戏版本。该版本无需登录。首次启动时，它会生成一个随机密钥并保存在你的手机上。我们的服务器通过该密钥的指纹和你的玩家编号来识别你的购买。该版本的玩家编号、名称和进度保存在你的手机上以及游戏所运行的平台 GamePush 中。与浏览器版本一样，游戏过程中的事件可能会发送到平台的统计计数器。
 priv.26: 在该版本中，可选的奖励广告由 Yandex Ads 和 Unity Ads 展示。它们可能会出于“广告”一节所述的相同目的使用相同的数据。该版本不使用 Google Play 游戏和 Meta。
 priv.27: 广告
-priv.28: 游戏通过 Unity Ads 和 Google AdMob 展示广告，包括可选的激励广告。这些服务可能会使用你设备的广告 ID、IP 地址、设备和应用信息以及广告互动信息，来展示、限制和衡量广告并防止欺诈。在欧洲经济区（EEA）、英国和瑞士，只有在你同意的情况下，广告才会个性化：游戏会在单独的窗口中征求你的同意，你可以在游戏设置中更改你的回答。在其他地区，在法律允许的情况下，广告可能会个性化。你可以在 Android 设置中重置或删除广告 ID，或关闭个性化广告。点击 Unity 广告上的隐私图标会打开 Unity 自己的隐私选项。
+priv.28: 游戏通过 Unity Ads、Yandex Ads 和 Google AdMob 展示广告，包括可选的激励广告。Unity LevelPlay 会为每个广告在它们之间进行竞价。这些服务可能会使用你设备的广告 ID、IP 地址、设备和应用信息以及广告互动信息，来展示、限制和衡量广告并防止欺诈。在欧洲经济区（EEA）、英国和瑞士，只有在你同意的情况下，广告才会个性化：游戏会在单独的窗口中征求你的同意，你可以在游戏设置中更改你的回答。在这些地区以及加拿大不使用 Yandex Ads。在其他地区，在法律允许的情况下，广告可能会个性化。你可以在 Android 设置中重置或删除广告 ID，或关闭个性化广告。点击 Unity 广告上的隐私图标会打开 Unity 自己的隐私选项。
 priv.29: 我们自己也在 Facebook 和 Instagram 上为游戏投放广告。为了了解哪些广告带来了玩家，Google Play 版本 (1.6.11+)会告知 Meta 游戏已安装并打开，但仅限于位于美国的手机。Meta 会收到你的广告 ID、IP 地址、设备和应用信息以及游戏打开的时长，绝不会收到你的姓名、存档或购买记录。在其他国家和地区，游戏不会向 Meta 发送任何内容。你可以在 Android 设置中重置或删除广告 ID。
 priv.30: 统计分析与通知
 priv.31: 我们使用 Google Analytics for Firebase 来了解玩家如何玩游戏，例如游戏事件、会话时长、设备型号、Android 和应用版本以及大致所在国家。Firebase Cloud Messaging 负责发送游戏通知。你可以在 Android 设置中关闭通知。
@@ -74,12 +74,13 @@ priv.48: [[Google 隐私政策]]
 priv.49: [[Google Play 游戏服务]]
 priv.50: [[Google AdMob 与合作伙伴网站]]
 priv.51: [[面向玩家的 Unity Ads 隐私政策]]
-priv.52: [[Meta 隐私政策]]
-priv.53: [[Firebase 隐私与安全]]
-priv.54: [[YooKassa]]
-priv.55: 本政策的变更
-priv.56: 当游戏处理数据的方式发生变化时，我们会更新本页面。下方日期表示当前版本。
-priv.57: 生效日期：2026年12月27日。
+priv.52: [[Yandex 隐私政策]]
+priv.53: [[Meta 隐私政策]]
+priv.54: [[Firebase 隐私与安全]]
+priv.55: [[YooKassa]]
+priv.56: 本政策的变更
+priv.57: 当游戏处理数据的方式发生变化时，我们会更新本页面。下方日期表示当前版本。
+priv.58: 生效日期：2026年12月29日。
 terms.title: Europe at War - 使用条款
 terms.desc: 玩 Europe at War 的规则：账号、购买和游戏内货币、广告、公平游戏和责任。
 terms.back: 返回 Europe at War
