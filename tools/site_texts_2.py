@@ -81,6 +81,7 @@ k2: SOAL GAME
 q1: Ada pertanyaan tentang game?
 q2: Ada tawaran penerbitan atau ide?
 qh: Untuk bantuan, tuliskan nama game dan platform tempat Anda bermain.
+soc: Ikuti kami
 title: Strategi giliran Perang Dunia 2
 desc: Mainkan Europe at War gratis di browser atau Android. Pimpin sebuah negara sejak 1936, buat garis front, dan perdagangkan sumber daya: 81 negara di satu peta dunia.
 sub: Strategi giliran · 1936
@@ -202,6 +203,7 @@ k2: しましょう
 q1: ゲームについてのご質問は？
 q2: 配信のご提案やアイデアは？
 qh: サポートをご希望の方は、ゲーム名と遊んでいるプラットフォームをお書きください。
+soc: 公式SNS
 title: 第二次世界大戦のターン制戦略ゲーム
 desc: Europe at War をブラウザや Android で無料でプレイ。1936年から国を率い、戦線を引き、資源を取引しましょう。ひとつの世界地図に81か国。
 sub: ターン制戦略 · 1936年
@@ -323,6 +325,7 @@ k2: 나눠요
 q1: 게임에 대해 궁금한 점이 있나요?
 q2: 퍼블리싱 제안이나 아이디어가 있나요?
 qh: 도움이 필요하면 게임 이름과 이용 중인 플랫폼을 적어 주세요.
+soc: 공식 SNS
 title: 2차 세계대전 턴제 전략 게임
 desc: Europe at War를 브라우저나 Android에서 무료로 즐기세요. 1936년부터 한 나라를 이끌고, 전선을 만들고, 자원을 거래하세요. 하나의 세계 지도에 81개국.
 sub: 턴제 전략 · 1936년
@@ -444,6 +447,7 @@ k2: 游戏吧
 q1: 对游戏有疑问？
 q2: 有发行合作或好点子？
 qh: 如需帮助，请写明游戏名称和你使用的平台。
+soc: 关注我们
 title: 二战回合制策略游戏
 desc: 在浏览器或 Android 上免费畅玩 Europe at War。从1936年起执掌一个国家，划定战线，交易资源：一张世界地图，81个国家。
 sub: 回合制策略 · 1936年
@@ -565,6 +569,7 @@ k2: बात करें
 q1: किसी गेम के बारे में सवाल है?
 q2: प्रकाशन का प्रस्ताव या कोई विचार है?
 qh: मदद के लिए गेम का नाम और अपना प्लेटफ़ॉर्म ज़रूर लिखें।
+soc: हमें फ़ॉलो करें
 title: द्वितीय विश्व युद्ध की टर्न आधारित रणनीति
 desc: Europe at War ब्राउज़र या Android पर मुफ़्त खेलें। 1936 से एक देश की कमान संभालें, मोर्चे बनाएँ और संसाधनों का व्यापार करें: एक विश्व नक्शे पर 81 देश।
 sub: टर्न आधारित रणनीति · 1936
@@ -686,6 +691,7 @@ k2: عن الألعاب
 q1: لديك سؤال عن لعبة؟
 q2: لديك عرض نشر أو فكرة؟
 qh: للحصول على الدعم، اذكر اسم اللعبة والمنصة التي تلعب عليها.
+soc: تابعنا
 title: استراتيجية بالأدوار عن الحرب العالمية الثانية
 desc: العب Europe at War مجاناً في المتصفح أو على Android. قُد دولة من عام 1936، وارسم الجبهات، وتاجر بالموارد: 81 دولة على خريطة عالم واحدة.
 sub: استراتيجية بالأدوار · 1936

@@ -81,6 +81,7 @@ k2: ÜBER SPIELE
 q1: Eine Frage zu einem Spiel?
 q2: Ein Publishing-Angebot oder eine Idee?
 qh: Wenn Sie Hilfe zu einem Spiel brauchen, nennen Sie bitte das Spiel und die Plattform.
+soc: Folgen Sie uns
 title: Rundenbasierte WW2-Strategie für Android und Browser
 desc: Spielen Sie Europe at War kostenlos im Browser oder auf Android. Führen Sie ab 1936 eine Nation, ziehen Sie Fronten, handeln Sie mit Ressourcen: 81 Länder.
 sub: Rundenbasierte Strategie · 1936
@@ -202,6 +203,7 @@ k2: DE JUEGOS
 q1: ¿Una pregunta sobre un juego?
 q2: ¿Una propuesta de publicación o una idea?
 qh: Si necesitas ayuda, escribe el nombre del juego y la plataforma en la que juegas.
+soc: Síguenos
 title: Estrategia por turnos de la Segunda Guerra Mundial
 desc: Juega gratis a Europe at War en el navegador o en Android. Dirige una nación desde 1936, traza frentes y comercia con recursos: 81 países en un mapa del mundo.
 sub: Estrategia por turnos · 1936
@@ -323,6 +325,7 @@ k2: JEUX
 q1: Une question sur un jeu ?
 q2: Une proposition d'édition ou une idée à partager ?
 qh: Pour obtenir de l'aide, indiquez le nom du jeu et la plateforme sur laquelle vous jouez.
+soc: Suivez-nous
 title: Stratégie au tour par tour, Seconde Guerre mondiale
 desc: Jouez gratuitement à Europe at War dans le navigateur ou sur Android. Dirigez une nation dès 1936, tracez des fronts, échangez des ressources : 81 pays.
 sub: Stratégie au tour par tour · 1936
@@ -444,6 +447,7 @@ k2: DI GIOCHI
 q1: Una domanda su un gioco?
 q2: Una proposta editoriale o un'idea?
 qh: Se ti serve aiuto, indica il nome del gioco e la piattaforma su cui giochi.
+soc: Seguici
 title: Strategia a turni sulla Seconda guerra mondiale
 desc: Gioca gratis a Europe at War nel browser o su Android. Guida una nazione dal 1936, traccia i fronti e scambia risorse: 81 paesi su una mappa del mondo.
 sub: Strategia a turni · 1936
@@ -565,6 +569,7 @@ k2: DE JOGOS
 q1: Uma pergunta sobre um jogo?
 q2: Uma proposta de publicação ou uma ideia?
 qh: Se precisar de ajuda, informe o nome do jogo e a plataforma em que você joga.
+soc: Siga a gente
 title: Estratégia por turnos da Segunda Guerra Mundial
 desc: Jogue Europe at War grátis no navegador ou no Android. Comande uma nação a partir de 1936, trace frentes e negocie recursos: 81 países em um mapa-múndi.
 sub: Estratégia por turnos · 1936
@@ -686,6 +691,7 @@ k2: KONUŞALIM
 q1: Bir oyunla ilgili sorun mu var?
 q2: Yayıncılık teklifin ya da bir fikrin mi var?
 qh: Destek için lütfen oyunun adını ve oynadığın platformu yaz.
+soc: Bizi takip et
 title: Sıra tabanlı 2. Dünya Savaşı stratejisi
 desc: Europe at War'ı tarayıcıda ya da Android'de ücretsiz oyna. 1936'dan itibaren bir ulusu yönet, cepheler kur ve kaynak ticareti yap: tek dünya haritasında 81 ülke.
 sub: Sıra tabanlı strateji · 1936

@@ -20,7 +20,7 @@ from site_texts_games_2 import GAMES as FOURTH
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://fugames.studio"
-VERSION = "2712a"
+VERSION = "2912a"
 NAMES = {
     "en": "English", "ru": "Русский", "de": "Deutsch", "es": "Español", "fr": "Français", "it": "Italiano",
     "pt": "Português", "tr": "Türkçe", "id": "Bahasa Indonesia", "ar": "العربية", "hi": "हिन्दी",
@@ -369,6 +369,7 @@ def home(text, lang, t, e):
     text = swap(text, "03 / Get in touch", f'03 / {e["contact"]}', 1)
     text = swap(text, 'LET’S TALK<br><span class="accent">GAMES</span>', f'{e["k1"]}<br><span class="accent">{e["k2"]}</span>', 1)
     text = swap(text, "A question about a game?<br>A publishing opportunity or an idea to share?", f'{e["q1"]}<br>{e["q2"]}', 1)
+    text = swap(text, ">Follow us<", f'>{e["soc"]}<', 1)
     return swap(text, "For player support, please include the game title and the platform you’re playing on.", e["qh"], 1)
 
 

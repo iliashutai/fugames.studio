@@ -92,7 +92,7 @@
   const marks = {
     '[data-language-link]': 'language', '[data-eaw-sound]': 'sound', '[data-eaw-shot]': 'shot', '.more-platforms summary': 'more',
   };
-  const notGames = /(^|\.)(youtube\.com|github\.io|policies\.google\.com)$/;
+  const notGames = /(^|\.)(youtube\.com|x\.com|discord\.gg|linkedin\.com|tiktok\.com|vk\.ru|t\.me|github\.io|policies\.google\.com)$/;
   const pressed = new Set();
   let played = false;
   let staying = false;  // уходит на другую нашу страницу, а не с сайта
